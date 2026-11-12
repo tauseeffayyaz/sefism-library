@@ -2,15 +2,15 @@
 
 [← Back to the Sefism Library](README.md)
 
-223 real questions developers ask about starting out, learning, job hunting and growing a career, each with a written answer. Anonymised: no names, universities or employers.
+290 real questions developers ask about starting out, learning, job hunting and growing a career, each with a written answer. Anonymised: no names, universities or employers.
 
 Browse them all at [sefism.com/questions](https://www.sefism.com/questions/).
 
-- [Starting out](#starting-out) (40)
-- [Switching into tech](#switching-into-tech) (7)
-- [Job search](#job-search) (44)
-- [Learning and skills](#learning-and-skills) (52)
-- [Career growth](#career-growth) (54)
+- [Starting out](#starting-out) (43)
+- [Switching into tech](#switching-into-tech) (8)
+- [Job search](#job-search) (55)
+- [Learning and skills](#learning-and-skills) (98)
+- [Career growth](#career-growth) (60)
 - [Confidence and consistency](#confidence-and-consistency) (26)
 
 ## Starting out
@@ -39,6 +39,7 @@ _Students and fresh graduates working out the first step._
 - [Should I do a CS degree, a bootcamp or teach myself to code?](https://www.sefism.com/questions/cs-degree-vs-bootcamp-vs-self-taught/) · asked 9 times
 - [Should I focus on getting good grades or on building real-world skills?](https://www.sefism.com/questions/should-i-focus-on-grades-or-real-world-skills/) · asked 9 times
 - [Which is better for a career: BSCS, BSSE or BS AI?](https://www.sefism.com/questions/bscs-vs-bsse-vs-bs-ai/) · asked 9 times
+- [BSCS or BSIT: which is better for a software job in Pakistan?](https://www.sefism.com/questions/bscs-or-bsit-which-is-better-for-a-software-job/) · asked 8 times
 - [How do I build a developer portfolio as a beginner with nothing to show?](https://www.sefism.com/questions/how-to-build-a-developer-portfolio-as-a-beginner/) · asked 8 times
 - [How do I choose between a software house and a product company for my first job?](https://www.sefism.com/questions/software-house-or-product-company-for-first-job/) · asked 8 times
 - [My university teaches outdated technologies. How do I become job-ready without ignoring my degree?](https://www.sefism.com/questions/university-teaches-outdated-technologies-how-to-become-job-ready/) · asked 8 times
@@ -47,6 +48,8 @@ _Students and fresh graduates working out the first step._
 - [I have too many interests in tech. How do I choose one path without feeling like I am closing other doors?](https://www.sefism.com/questions/how-to-choose-one-path-when-you-have-too-many-interests-in-tech/) · asked 7 times
 - [Should I learn TypeScript or Python first in 2026?](https://www.sefism.com/questions/should-i-learn-typescript-or-python-first/) · asked 7 times
 - [Should I specialise early or stay a generalist while I am still a student?](https://www.sefism.com/questions/should-i-specialise-early-or-be-a-generalist-as-a-student/) · asked 7 times
+- [What does an AI consultant do, and can a fresher become one?](https://www.sefism.com/questions/what-does-an-ai-consultant-do-and-can-a-fresher-become-one/) · asked 7 times
+- [What should I do in winter break as a CS student?](https://www.sefism.com/questions/what-to-do-in-winter-break-as-a-cs-student/) · asked 7 times
 - [Which final year project will actually help me get a job?](https://www.sefism.com/questions/which-final-year-project-helps-you-get-a-job/) · asked 7 times
 - [How do I get into AI security as a student or junior engineer?](https://www.sefism.com/questions/how-to-get-into-ai-security/) · asked 6 times
 - [I enjoy technology but hate competitive programming. Does that mean software engineering is not for me?](https://www.sefism.com/questions/i-enjoy-technology-but-hate-competitive-programming/) · asked 6 times
@@ -68,6 +71,7 @@ _Coming from another degree, another field, or a long break._
 - [How do I recover when I realise I chose the wrong career path?](https://www.sefism.com/questions/how-to-recover-after-choosing-the-wrong-career-path/) · asked 7 times
 - [How do I switch from data analyst to data engineer?](https://www.sefism.com/questions/data-analyst-to-data-engineer/) · asked 7 times
 - [Can I get into tech without a computer science degree?](https://www.sefism.com/questions/can-i-get-into-tech-without-a-computer-science-degree/) · asked 5 times
+- [Is data center technician a good tech job without a CS degree?](https://www.sefism.com/questions/is-data-center-technician-a-good-tech-job-without-a-cs-degree/) · asked 4 times
 - [How do I get back into software engineering after a long career break?](https://www.sefism.com/questions/how-to-return-to-software-engineering-after-a-career-break/) · asked 2 times
 
 ## Job search
@@ -81,35 +85,46 @@ _Applications, shortlisting, technical rounds and remote work._
 - [How do I get a developer job with no experience when every job asks for experience?](https://www.sefism.com/questions/how-to-get-a-developer-job-with-no-experience/) · asked 13 times
 - [Where are the junior developer jobs in 2026 if entry-level roles are shrinking?](https://www.sefism.com/questions/where-are-junior-developer-jobs-in-2026/) · asked 13 times
 - [Can I go to Germany for work without IELTS?](https://www.sefism.com/questions/can-i-work-in-germany-without-ielts/) · asked 12 times
+- [Do I need TypeScript to get a developer job?](https://www.sefism.com/questions/do-i-need-typescript-to-get-a-developer-job/) · asked 12 times
 - [How do I answer "what are your salary expectations" for my first developer job in Pakistan?](https://www.sefism.com/questions/how-to-answer-salary-expectations-first-job-pakistan/) · asked 12 times
 - [How do I find companies that sponsor visas for software engineers?](https://www.sefism.com/questions/how-to-find-companies-that-sponsor-visas/) · asked 12 times
 - [How do I find remote internships that are real?](https://www.sefism.com/questions/how-to-find-real-remote-internships/) · asked 12 times
 - [How do I get my first order on Fiverr?](https://www.sefism.com/questions/how-to-get-your-first-order-on-fiverr/) · asked 12 times
+- [Is Python enough to get a job in 2026?](https://www.sefism.com/questions/is-python-enough-to-get-a-job-in-2026/) · asked 12 times
 - [Can a fresher get a cloud engineering job, or do I need to start in support or DevOps first?](https://www.sefism.com/questions/can-a-fresher-get-a-cloud-engineer-job/) · asked 11 times
 - [Can I get a software job in Germany without speaking German?](https://www.sefism.com/questions/software-job-in-germany-without-german/) · asked 11 times
 - [How can I get a software engineering job abroad from Pakistan with visa sponsorship?](https://www.sefism.com/questions/how-to-get-a-software-job-abroad-from-pakistan/) · asked 11 times
 - [How do I answer "tell me about yourself" in a software engineering interview?](https://www.sefism.com/questions/how-to-answer-tell-me-about-yourself-in-a-tech-interview/) · asked 11 times
 - [How do I check if a job offer from abroad is a scam?](https://www.sefism.com/questions/how-to-check-if-a-job-offer-from-abroad-is-a-scam/) · asked 11 times
 - [How many internships should I apply to before I hear back?](https://www.sefism.com/questions/how-many-internships-to-apply-to-before-hearing-back/) · asked 11 times
+- [Is JavaScript enough to get a job in 2026?](https://www.sefism.com/questions/is-javascript-enough-to-get-a-job-in-2026/) · asked 11 times
+- [Is Unity and C# enough to get a game developer job?](https://www.sefism.com/questions/is-unity-and-csharp-enough-to-get-a-game-developer-job/) · asked 11 times
 - [How do I know when I am actually ready to apply for software engineering jobs?](https://www.sefism.com/questions/how-to-know-when-you-are-ready-to-apply-for-jobs/) · asked 10 times
 - [How long does it take to get a first developer job after graduating or learning to code?](https://www.sefism.com/questions/how-long-does-it-take-to-find-a-first-developer-job/) · asked 10 times
+- [Is FastAPI enough to get a backend job?](https://www.sefism.com/questions/is-fastapi-enough-to-get-a-backend-job/) · asked 10 times
 - [When do summer internships open, and how early should I apply?](https://www.sefism.com/questions/when-do-summer-internships-open/) · asked 10 times
+- [Can I use AI in a coding interview or online assessment?](https://www.sefism.com/questions/can-i-use-ai-in-a-coding-interview-or-online-assessment/) · asked 9 times
 - [Do Gulf companies prefer hiring nationals over foreigners?](https://www.sefism.com/questions/do-gulf-companies-prefer-hiring-nationals/) · asked 9 times
 - [How do I cold message recruiters and engineers on LinkedIn and ask for a referral without being ignored?](https://www.sefism.com/questions/how-to-cold-message-recruiters-and-ask-for-referrals-on-linkedin/) · asked 9 times
 - [I failed an interview and now I am scared to apply again. How do I recover?](https://www.sefism.com/questions/how-to-recover-after-failing-a-technical-interview/) · asked 9 times
+- [Is an Upwork recruiter on WhatsApp or Telegram a scam?](https://www.sefism.com/questions/is-an-upwork-recruiter-on-whatsapp-or-telegram-a-scam/) · asked 9 times
 - [Should I take the first job I get, or wait for a role closer to the career I actually want?](https://www.sefism.com/questions/should-i-take-the-first-job-offer-or-wait-for-the-right-role/) · asked 9 times
 - [What should I do if my job offer's joining date keeps getting delayed?](https://www.sefism.com/questions/job-offer-joining-date-keeps-getting-delayed/) · asked 9 times
 - [Why is my resume not getting shortlisted for software engineering roles?](https://www.sefism.com/questions/why-is-my-resume-not-getting-shortlisted/) · asked 9 times
+- [How do I get a data analyst internship with no experience?](https://www.sefism.com/questions/how-to-get-a-data-analyst-internship-with-no-experience/) · asked 8 times
 - [How do I get paid from Upwork in Nigeria or Egypt?](https://www.sefism.com/questions/how-to-get-paid-from-upwork-in-nigeria-or-egypt/) · asked 8 times
 - [How do off-campus drives work, and are they worth it?](https://www.sefism.com/questions/how-off-campus-drives-work/) · asked 8 times
 - [How many jobs should I apply to per day as a junior developer?](https://www.sefism.com/questions/how-many-jobs-should-i-apply-to-per-day/) · asked 8 times
 - [I am a fresh graduate applying everywhere and hearing nothing back. What am I doing wrong?](https://www.sefism.com/questions/applying-to-jobs-as-a-fresh-graduate-and-hearing-nothing-back/) · asked 8 times
 - [How do I get a cybersecurity job in Saudi Arabia?](https://www.sefism.com/questions/cybersecurity-jobs-in-saudi-arabia/) · asked 7 times
+- [How do I get a software job in Saudi Arabia from Pakistan or Egypt?](https://www.sefism.com/questions/how-to-get-a-software-job-in-saudi-arabia-from-pakistan-or-egypt/) · asked 7 times
 - [I get interviews but keep failing the technical round. How do I fix that?](https://www.sefism.com/questions/i-get-interviews-but-keep-failing-the-technical-round/) · asked 7 times
 - [Is an unpaid internship worth it?](https://www.sefism.com/questions/is-an-unpaid-internship-worth-it/) · asked 7 times
+- [Where can I find embedded systems and IoT internships in Pakistan?](https://www.sefism.com/questions/where-to-find-embedded-and-iot-internships-in-pakistan/) · asked 7 times
 - [Are there good tech jobs in tier-2 cities in India?](https://www.sefism.com/questions/tech-jobs-in-tier-2-cities-in-india/) · asked 6 times
 - [Can I get a junior backend job with Rust, or should I learn it as a second language?](https://www.sefism.com/questions/can-i-get-a-junior-backend-job-with-rust/) · asked 6 times
 - [Can I get a remote data engineering job from Africa?](https://www.sefism.com/questions/remote-data-engineering-jobs-from-africa/) · asked 6 times
+- [Government IT job or software house in Pakistan: which is better?](https://www.sefism.com/questions/government-it-job-or-software-house-in-pakistan/) · asked 6 times
 - [How do I approach a take-home coding assignment for a job interview?](https://www.sefism.com/questions/how-to-approach-a-take-home-coding-assignment/) · asked 6 times
 - [How important is the company name on my first software engineering job?](https://www.sefism.com/questions/how-important-is-the-company-name-on-your-first-job/) · asked 6 times
 - [Should I join a trainee program or a direct junior role?](https://www.sefism.com/questions/trainee-program-or-direct-junior-role/) · asked 6 times
@@ -123,14 +138,23 @@ _Applications, shortlisting, technical rounds and remote work._
 
 _What to learn, in what order, and how to learn it properly._
 
+- [Is React still worth learning in 2026?](https://www.sefism.com/questions/is-react-still-worth-learning-in-2026/) · asked 14 times
 - [Which AI tools do employers expect junior developers to know in 2026?](https://www.sefism.com/questions/which-ai-tools-should-junior-developers-know-in-2026/) · asked 14 times
+- [Do I need a Mac to learn Swift and iOS development?](https://www.sefism.com/questions/do-i-need-a-mac-to-learn-swift-and-ios-development/) · asked 13 times
+- [How long does it take to learn C#?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-csharp/) · asked 13 times
 - [I understand tutorials but cannot build anything myself. Why does coding feel so different when I am alone?](https://www.sefism.com/questions/can-follow-tutorials-but-cannot-build-anything-alone/) · asked 13 times
 - [Is DSA still worth learning when AI can write code?](https://www.sefism.com/questions/is-dsa-still-worth-learning-with-ai/) · asked 13 times
+- [Is Flutter worth learning in 2026 for a job?](https://www.sefism.com/questions/is-flutter-worth-learning-in-2026/) · asked 13 times
+- [Is Java worth learning in 2026?](https://www.sefism.com/questions/is-java-worth-learning-in-2026/) · asked 13 times
+- [Is Node.js still worth learning for backend in 2026?](https://www.sefism.com/questions/is-nodejs-worth-learning-for-backend-in-2026/) · asked 13 times
 - [Should I learn Python or JavaScript first?](https://www.sefism.com/questions/should-i-learn-python-or-javascript-first/) · asked 13 times
 - [How do I know if code written by an AI tool is actually correct?](https://www.sefism.com/questions/how-to-check-if-ai-generated-code-is-correct/) · asked 12 times
 - [How do I use AI to become a better engineer instead of becoming dependent on it?](https://www.sefism.com/questions/how-to-use-ai-to-become-a-better-engineer/) · asked 12 times
 - [How many hours a day should I code to become a software engineer?](https://www.sefism.com/questions/how-many-hours-a-day-should-i-code/) · asked 12 times
 - [How many LeetCode problems are enough, and how do I practise them properly?](https://www.sefism.com/questions/how-many-leetcode-problems-are-enough/) · asked 12 times
+- [Is C++ worth learning in 2026?](https://www.sefism.com/questions/is-cpp-worth-learning-in-2026/) · asked 12 times
+- [Is Go worth learning in 2026?](https://www.sefism.com/questions/is-go-worth-learning-in-2026/) · asked 12 times
+- [Is Kotlin worth learning in 2026?](https://www.sefism.com/questions/is-kotlin-worth-learning-in-2026/) · asked 12 times
 - [My machine learning projects never leave a Jupyter notebook. How do I learn to deploy a model?](https://www.sefism.com/questions/how-to-deploy-a-machine-learning-model-from-a-notebook/) · asked 12 times
 - [Should I start embedded systems with Arduino, ESP32, STM32 or Raspberry Pi?](https://www.sefism.com/questions/arduino-esp32-stm32-or-raspberry-pi-which-board-to-start-with/) · asked 12 times
 - [Should I use PostgreSQL or MongoDB for my project?](https://www.sefism.com/questions/postgres-or-mongodb-for-my-project/) · asked 12 times
@@ -140,40 +164,77 @@ _What to learn, in what order, and how to learn it properly._
 - [How do I learn low level design and design patterns as a student?](https://www.sefism.com/questions/how-to-learn-low-level-design-and-design-patterns/) · asked 11 times
 - [How do I start competitive programming, and what should I learn at each Codeforces rating?](https://www.sefism.com/questions/how-to-start-competitive-programming-and-what-to-learn-at-each-rating/) · asked 11 times
 - [How do I start learning AI agents as a software engineer?](https://www.sefism.com/questions/how-to-start-learning-ai-agents/) · asked 11 times
+- [How much JavaScript do I need before learning React?](https://www.sefism.com/questions/how-much-javascript-do-i-need-before-learning-react/) · asked 11 times
 - [I am constantly studying but feel like I am making no progress. How can I tell whether I am actually improving?](https://www.sefism.com/questions/how-to-tell-if-you-are-actually-improving-as-a-programmer/) · asked 11 times
 - [I keep changing the technology I want to learn. How do I finally commit to one path?](https://www.sefism.com/questions/how-to-stop-switching-technologies-and-commit-to-one-path/) · asked 11 times
 - [Is a DigiSkills course enough to start freelancing?](https://www.sefism.com/questions/is-digiskills-enough-to-start-freelancing/) · asked 11 times
+- [Is Angular worth learning in 2026?](https://www.sefism.com/questions/is-angular-worth-learning-in-2026/) · asked 11 times
+- [Is Django worth learning in 2026?](https://www.sefism.com/questions/is-django-worth-learning-in-2026/) · asked 11 times
+- [Is Next.js worth learning in 2026?](https://www.sefism.com/questions/is-nextjs-worth-learning-in-2026/) · asked 11 times
+- [Is Rust worth learning in 2026?](https://www.sefism.com/questions/is-rust-worth-learning-in-2026/) · asked 11 times
+- [Is Swift worth learning in 2026?](https://www.sefism.com/questions/is-swift-worth-learning-in-2026/) · asked 11 times
+- [PHP or Node.js for my first backend job?](https://www.sefism.com/questions/php-or-nodejs-for-my-first-backend-job/) · asked 11 times
+- [Should I learn Dart before Flutter, or learn both together?](https://www.sefism.com/questions/should-i-learn-dart-before-flutter/) · asked 11 times
 - [What is the best way to learn coding for free?](https://www.sefism.com/questions/best-way-to-learn-coding-for-free/) · asked 11 times
 - [When should I stop taking courses and start building things?](https://www.sefism.com/questions/when-to-stop-taking-courses-and-start-building/) · asked 11 times
 - [Do I need Docker and Kubernetes as a junior developer?](https://www.sefism.com/questions/do-junior-developers-need-docker-and-kubernetes/) · asked 10 times
 - [How do I learn system design as a student or junior developer?](https://www.sefism.com/questions/how-to-learn-system-design-as-a-junior-developer/) · asked 10 times
+- [How long does it take to learn Spring Boot well enough for a job?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-spring-boot-for-a-job/) · asked 10 times
+- [Riverpod or Bloc: which Flutter state management should I learn first?](https://www.sefism.com/questions/riverpod-or-bloc-which-flutter-state-management-should-i-learn/) · asked 10 times
 - [Should I use Firebase or Supabase for my app?](https://www.sefism.com/questions/firebase-or-supabase/) · asked 10 times
 - [Are certifications like AWS or Google Cloud worth it for getting a tech job?](https://www.sefism.com/questions/are-certifications-like-aws-and-google-cloud-worth-it/) · asked 9 times
 - [Do I need a vector database for my AI project?](https://www.sefism.com/questions/do-i-need-a-vector-database/) · asked 9 times
 - [How do I learn to read a large codebase when I can handle small projects but get lost in real ones?](https://www.sefism.com/questions/how-to-read-and-understand-a-large-codebase/) · asked 9 times
 - [How do I practise on AWS, Azure or Google Cloud without getting a surprise bill?](https://www.sefism.com/questions/how-do-i-practise-aws-azure-or-google-cloud-without-a-surprise-bill/) · asked 9 times
 - [How do I start DSA when I cannot solve problems and never know which approach to use?](https://www.sefism.com/questions/how-to-start-dsa-when-you-cannot-solve-problems/) · asked 9 times
+- [How long does it take to learn Python?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-python/) · asked 9 times
 - [Is .NET worth learning in 2026?](https://www.sefism.com/questions/is-dotnet-worth-learning-in-2026/) · asked 9 times
 - [Is CCNA still worth it for a fresh graduate?](https://www.sefism.com/questions/is-ccna-still-worth-it-for-a-fresh-graduate/) · asked 9 times
+- [Is React Native worth learning in 2026?](https://www.sefism.com/questions/is-react-native-worth-learning-in-2026/) · asked 9 times
 - [Should I learn AI and machine learning, or become a strong software engineer first?](https://www.sefism.com/questions/should-i-learn-ai-ml-or-software-engineering-first/) · asked 9 times
 - [Should I learn LangGraph, CrewAI or the OpenAI Agents SDK first, or build AI agents without a framework?](https://www.sefism.com/questions/should-i-learn-an-agent-framework-or-build-agents-from-scratch/) · asked 9 times
+- [Should I learn plain PHP before Laravel?](https://www.sefism.com/questions/should-i-learn-plain-php-before-laravel/) · asked 9 times
+- [Should I use C++ or Python for DSA and LeetCode?](https://www.sefism.com/questions/should-i-use-cpp-or-python-for-dsa/) · asked 9 times
 - [What is vibe coding, and can it get me a job?](https://www.sefism.com/questions/what-is-vibe-coding-and-can-it-get-me-a-job/) · asked 9 times
 - [How can students benefit from Pakistan's National AI Policy?](https://www.sefism.com/questions/how-to-benefit-from-pakistans-national-ai-policy/) · asked 8 times
 - [How do I choose which LLM to use for my project?](https://www.sefism.com/questions/how-to-choose-an-llm-for-my-project/) · asked 8 times
 - [How do I get better at debugging instead of immediately asking AI or another developer?](https://www.sefism.com/questions/how-to-get-better-at-debugging-without-asking-ai-first/) · asked 8 times
+- [How do I get better at JavaScript after learning the basics?](https://www.sefism.com/questions/how-to-get-better-at-javascript-after-the-basics/) · asked 8 times
 - [How do I learn Git and GitHub properly instead of just copying commands?](https://www.sefism.com/questions/how-to-learn-git-and-github-properly/) · asked 8 times
+- [How long does it take to learn Django well enough to get a job?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-django-for-a-job/) · asked 8 times
+- [How long does it take to learn Go?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-go/) · asked 8 times
+- [How much of my code should AI write as a junior developer?](https://www.sefism.com/questions/how-much-of-my-code-should-ai-write-as-a-junior-developer/) · asked 8 times
 - [I can build projects with AI, but I do not understand everything it generates. Am I actually learning?](https://www.sefism.com/questions/am-i-learning-if-i-do-not-understand-ai-generated-code/) · asked 8 times
+- [Is Dart worth learning in 2026, or is it only useful for Flutter?](https://www.sefism.com/questions/is-dart-worth-learning-in-2026/) · asked 8 times
+- [Is Vue worth learning in 2026?](https://www.sefism.com/questions/is-vue-worth-learning-in-2026/) · asked 8 times
+- [Should I learn Express or NestJS for my first Node.js backend job?](https://www.sefism.com/questions/express-or-nestjs-for-first-nodejs-backend-job/) · asked 8 times
+- [Should I learn FastAPI in 2026?](https://www.sefism.com/questions/should-i-learn-fastapi-in-2026/) · asked 8 times
 - [Should I learn Python or R for data science?](https://www.sefism.com/questions/should-i-learn-python-or-r-for-data-science/) · asked 8 times
 - [What is MCP, and do I need to learn it?](https://www.sefism.com/questions/what-is-mcp-and-do-i-need-to-learn-it/) · asked 8 times
+- [Which Java version should I learn in 2026: 8, 17, 21 or 25?](https://www.sefism.com/questions/which-java-version-should-i-learn-in-2026/) · asked 8 times
 - [Can I learn programming with an old laptop or slow internet?](https://www.sefism.com/questions/how-to-learn-programming-with-a-weak-laptop-or-slow-internet/) · asked 7 times
 - [Everyone talks about agents, RAG, MCP and LLMs. How do I know what is actually worth learning?](https://www.sefism.com/questions/which-ai-topics-are-worth-learning-agents-rag-mcp-llms/) · asked 7 times
+- [Flask or FastAPI: which should I learn in 2026?](https://www.sefism.com/questions/flask-or-fastapi-which-should-i-learn/) · asked 7 times
+- [How do I get better at Python after learning the basics?](https://www.sefism.com/questions/how-to-get-better-at-python-after-learning-the-basics/) · asked 7 times
 - [How do I learn system design for AI applications?](https://www.sefism.com/questions/how-to-learn-system-design-for-ai-applications/) · asked 7 times
+- [Is Kotlin only for Android, or can I use it for backend too?](https://www.sefism.com/questions/is-kotlin-only-for-android/) · asked 7 times
+- [My university taught old PHP. How do I learn modern PHP?](https://www.sefism.com/questions/how-to-learn-modern-php-after-old-university-php/) · asked 7 times
+- [Should I learn Spring or Spring Boot first?](https://www.sefism.com/questions/should-i-learn-spring-or-spring-boot-first/) · asked 7 times
+- [Why is Rust so hard to learn, and how do I get past the borrow checker?](https://www.sefism.com/questions/why-is-rust-so-hard-to-learn/) · asked 7 times
+- [Can I deploy Next.js without Vercel?](https://www.sefism.com/questions/can-i-deploy-nextjs-without-vercel/) · asked 6 times
+- [Do I need to learn RxJS for Angular in 2026?](https://www.sefism.com/questions/do-i-need-to-learn-rxjs-for-angular-in-2026/) · asked 6 times
+- [How do I move from React web development to React Native?](https://www.sefism.com/questions/how-to-move-from-react-web-to-react-native/) · asked 6 times
 - [How do I prove my AI agent project actually works before I show it to anyone?](https://www.sefism.com/questions/how-to-prove-an-ai-agent-project-works/) · asked 6 times
 - [How do I take notes and actually remember what I learn in programming?](https://www.sefism.com/questions/how-to-take-notes-and-remember-what-you-learn-in-programming/) · asked 6 times
+- [How long does it take to learn TypeScript if I already know JavaScript?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-typescript-if-i-know-javascript/) · asked 6 times
 - [Is ICPC worth it if my university team will probably never reach the World Finals?](https://www.sefism.com/questions/is-icpc-worth-it-if-you-will-not-reach-world-finals/) · asked 6 times
+- [Livewire or Inertia for a Laravel app?](https://www.sefism.com/questions/livewire-or-inertia-for-a-laravel-app/) · asked 6 times
 - [Should I learn Rust or Go in 2026?](https://www.sefism.com/questions/should-i-learn-rust-or-go/) · asked 6 times
+- [Can I run a coding AI model on my own laptop?](https://www.sefism.com/questions/can-i-run-a-coding-ai-model-on-my-own-laptop/) · asked 5 times
+- [Should I learn Nuxt after Vue, or is Vue enough?](https://www.sefism.com/questions/should-i-learn-nuxt-after-vue/) · asked 5 times
 - [What is platform engineering, and how is it different from DevOps?](https://www.sefism.com/questions/platform-engineering-vs-devops/) · asked 5 times
 - [Is it bad that I rely on ChatGPT or Cursor and cannot write code from scratch?](https://www.sefism.com/questions/is-it-bad-to-rely-on-chatgpt-or-cursor-to-write-code/) · asked 4 times
+- [What is AI agent sandboxing, and do I need to learn it?](https://www.sefism.com/questions/what-is-ai-agent-sandboxing-and-do-i-need-to-learn-it/) · asked 4 times
 - [What should I learn to become a web developer, and in what order?](https://www.sefism.com/questions/what-to-learn-to-become-a-web-developer-and-in-what-order/) · asked 4 times
 
 ## Career growth
@@ -192,6 +253,7 @@ _Changing direction, changing companies, and what comes next._
 - [Should I do a master's abroad or get work experience first?](https://www.sefism.com/questions/should-i-do-a-masters-abroad-or-get-work-experience-first/) · asked 10 times
 - [How do I ask for a raise as a software engineer?](https://www.sefism.com/questions/how-to-ask-for-a-raise-as-a-software-engineer/) · asked 9 times
 - [How do I become an MLOps engineer?](https://www.sefism.com/questions/how-to-become-an-mlops-engineer/) · asked 9 times
+- [How do I get a job at Google or Microsoft from Pakistan?](https://www.sefism.com/questions/how-to-get-a-job-at-google-or-microsoft-from-pakistan/) · asked 9 times
 - [How do I go from mid-level to senior software engineer?](https://www.sefism.com/questions/how-to-go-from-mid-level-to-senior-software-engineer/) · asked 9 times
 - [How do I learn to write clean code as a junior developer?](https://www.sefism.com/questions/how-to-learn-to-write-clean-code-as-a-junior-developer/) · asked 9 times
 - [Is data annotation a real career or just gig work?](https://www.sefism.com/questions/is-data-annotation-a-real-career/) · asked 9 times
@@ -202,15 +264,18 @@ _Changing direction, changing companies, and what comes next._
 - [How do I move into AI engineering, data science or DevOps?](https://www.sefism.com/questions/how-to-move-into-ai-data-science-or-devops/) · asked 8 times
 - [How do I survive my first 90 days in a new developer job?](https://www.sefism.com/questions/first-90-days-in-a-new-developer-job/) · asked 8 times
 - [What is the difference between an SDE 1 and SDE 2?](https://www.sefism.com/questions/sde-1-vs-sde-2/) · asked 8 times
+- [Will OPT really cost $70,000? What the DHS fee proposal means for students](https://www.sefism.com/questions/will-opt-cost-70000-dhs-fee-proposal/) · asked 8 times
 - [I was laid off from my developer job. What should I do now?](https://www.sefism.com/questions/laid-off-as-a-software-engineer-what-to-do-next/) · asked 7 times
 - [Is a sales engineer or solutions engineer job a step down for a software engineer?](https://www.sefism.com/questions/is-sales-engineer-or-solutions-engineer-a-step-down-from-software-engineering/) · asked 7 times
 - [Is it better to work abroad or work remotely from home?](https://www.sefism.com/questions/work-abroad-or-work-remotely-from-home/) · asked 7 times
 - [What does an AI evals engineer do?](https://www.sefism.com/questions/what-does-an-ai-evals-engineer-do/) · asked 7 times
+- [AI agent engineer vs AI engineer: what is the difference?](https://www.sefism.com/questions/ai-agent-engineer-vs-ai-engineer/) · asked 6 times
 - [How do I deal with a toxic manager or workplace as a developer?](https://www.sefism.com/questions/how-to-deal-with-a-toxic-manager-as-a-developer/) · asked 6 times
 - [How do I get promoted faster in a GCC or large company?](https://www.sefism.com/questions/how-to-get-promoted-faster-in-a-large-company/) · asked 6 times
 - [How do I move from a NOC job to a network engineer role?](https://www.sefism.com/questions/how-to-move-from-noc-to-network-engineer/) · asked 6 times
 - [How do I move from DevOps to site reliability engineering?](https://www.sefism.com/questions/how-to-move-from-devops-to-site-reliability-engineering/) · asked 6 times
 - [How do I move from QA to software development?](https://www.sefism.com/questions/how-to-move-from-qa-to-software-development/) · asked 6 times
+- [How do I review a pull request written by an AI agent?](https://www.sefism.com/questions/how-to-review-a-pull-request-written-by-an-ai-agent/) · asked 6 times
 - [I am quiet in meetings and rarely speak up. Will that hurt my software engineering career?](https://www.sefism.com/questions/will-being-quiet-in-meetings-hurt-my-engineering-career/) · asked 6 times
 - [I started coding before AI became popular. Do I need to completely change my career plan now?](https://www.sefism.com/questions/do-i-need-to-change-my-career-plan-because-of-ai/) · asked 6 times
 - [What does an AI governance job involve?](https://www.sefism.com/questions/what-does-an-ai-governance-job-involve/) · asked 6 times
@@ -220,6 +285,7 @@ _Changing direction, changing companies, and what comes next._
 - [I am technically strong but struggle to explain my ideas to other engineers. How do I improve?](https://www.sefism.com/questions/how-to-explain-technical-ideas-to-other-engineers/) · asked 5 times
 - [I have years of experience as a developer but feel lost. What should I do next?](https://www.sefism.com/questions/experienced-developer-feeling-lost-about-what-to-do-next/) · asked 5 times
 - [Should I become a tech lead or engineering manager, or stay an individual contributor?](https://www.sefism.com/questions/tech-lead-engineering-manager-or-individual-contributor/) · asked 5 times
+- [What does a context engineer do, and is it a real job?](https://www.sefism.com/questions/what-does-a-context-engineer-do/) · asked 5 times
 - [What does a forward deployed engineer do, and is it a good career?](https://www.sefism.com/questions/what-does-a-forward-deployed-engineer-do/) · asked 5 times
 - [What does being a good software engineer actually mean beyond writing code?](https://www.sefism.com/questions/what-makes-a-good-software-engineer-beyond-writing-code/) · asked 5 times
 - [What is FinOps, and is it a good career?](https://www.sefism.com/questions/what-is-finops-and-is-it-a-good-career/) · asked 5 times
@@ -230,6 +296,7 @@ _Changing direction, changing companies, and what comes next._
 - [How do I negotiate a relocation package?](https://www.sefism.com/questions/how-to-negotiate-a-relocation-package/) · asked 4 times
 - [How do I start thinking like an engineer instead of just completing assigned tasks?](https://www.sefism.com/questions/how-to-think-like-an-engineer-instead-of-just-completing-tasks/) · asked 4 times
 - [How do I switch from a service-based company to a product-based company?](https://www.sefism.com/questions/how-to-switch-from-a-service-based-to-a-product-based-company/) · asked 4 times
+- [What is an agent ops engineer, and how do I become one?](https://www.sefism.com/questions/what-is-an-agent-ops-engineer/) · asked 4 times
 - [How do I contribute when I work with someone much more experienced who makes me afraid to speak up?](https://www.sefism.com/questions/afraid-to-contribute-around-a-much-more-experienced-teammate/) · asked 3 times
 - [I made a mistake in production. Should I tell my manager immediately or try to fix it first?](https://www.sefism.com/questions/made-a-mistake-in-production-tell-your-manager-or-fix-it-first/) · asked 3 times
 - [What should I do when I finish my assigned work but do not know what to do next?](https://www.sefism.com/questions/what-to-do-when-you-finish-your-work-and-do-not-know-what-next/) · asked 3 times
@@ -268,6 +335,6 @@ _Staying on track, and the feeling of not being good enough._
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

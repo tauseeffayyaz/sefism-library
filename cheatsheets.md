@@ -2,12 +2,14 @@
 
 [← Back to the Sefism Library](README.md)
 
-76 cheat sheets. Every sheet has a public page on [sefism.com/cheatsheets](https://www.sefism.com/cheatsheets/) with its first chapters open and the rest listed. A member keeps a sheet for 2 credits, and a sheet comes with its roadmap.
+98 cheat sheets. Every sheet has a public page on [sefism.com/cheatsheets](https://www.sefism.com/cheatsheets/) with its first chapters open and the rest listed. A member keeps a sheet for 2 credits, and a sheet comes with its roadmap.
 
 Each cheat sheet puts the key concepts of a topic on a few pages, with code and the common mistakes, and is written to go with the matching roadmap. Sheets with a language or framework choice have one edition per option.
 
-- [Foundations](#foundations) (13)
+- [Foundations](#foundations) (12)
+- [Languages](#languages) (12)
 - [Build products](#build-products) (13)
+- [Frameworks](#frameworks) (11)
 - [Specialise](#specialise) (32)
 - [Career](#career) (12)
 - [Earn independently](#earn-independently) (6)
@@ -99,13 +101,6 @@ For developers. Queries, design, indexes, transactions.
 
 **Chapters:** Relational model and your setup · Querying one table · Joins and set operations · Aggregation, subqueries and windows · Schema design · Changing data safely · Indexes and query plans · SQL in applications and operations · NoSQL and MongoDB
 
-### [TypeScript](https://www.sefism.com/cheatsheets/typescript/)
-
-For developers. Types, inference, narrowing, generics, type-level tools and strict configuration for real TypeScript codebases.
-
-
-**Chapters:** Types and the compiler · Inference and assignability · Unions and narrowing · Generics · Built-in utility types · Type-level tools · Interfaces, classes and enums · Modules, tsconfig and strictness · JavaScript libraries and runtime data
-
 ### [University to job-ready](https://www.sefism.com/cheatsheets/job-ready/)
 
 For students. Semester by semester plan for CS students.
@@ -113,6 +108,92 @@ For students. Semester by semester plan for CS students.
 **Editions:** [First or second year](https://www.sefism.com/cheatsheets/job-ready/) · [Third year](https://www.sefism.com/cheatsheets/job-ready/middle/) · [Final year or graduated](https://www.sefism.com/cheatsheets/job-ready/final/)
 
 **Chapters:** Programming and object-oriented design · Software engineering practice and Git · Data structures and algorithms · Database management systems · Operating systems · Computer networks and the web · Projects and portfolio · Choosing a direction and going deeper · Resume, network and the hiring process
+
+## Languages
+
+### [C#](https://www.sefism.com/cheatsheets/csharp/)
+
+For developers. Modern C#, LINQ, async and the .NET runtime.
+
+
+**Chapters:** The SDK, projects and how C# runs · Types and core semantics · Modern idioms: patterns, unions and functions · Generics, collections and LINQ · Errors, interfaces and organising code · Async and concurrency · Memory, the runtime and performance · Testing and tooling · Where C# runs: services, desktop, games and tools
+
+### [C++](https://www.sefism.com/cheatsheets/cpp/)
+
+For developers. Modern C++, memory, the STL and CMake.
+
+
+**Chapters:** Toolchain, builds and the standards · Types, values and core semantics · Classes, RAII and operators · Ownership, moves and lifetimes · Containers, iterators and algorithms · Ranges, vocabulary types and everyday headers · Templates, lambdas and compile-time code · Errors, undefined behaviour and the tools that catch it · Builds, packages and testing · Concurrency and performance
+
+### [Dart](https://www.sefism.com/cheatsheets/dart/)
+
+For developers. Sound null safety, async and the road to Flutter.
+
+
+**Chapters:** Toolchain: the SDK, the dart command and pub · Basics: variables, types and functions · Sound null safety · Classes and constructors · Inheritance, mixins and extensions · Records, patterns and sealed types · Collections and the core libraries · Errors, generics and libraries · Async Dart: the event loop, Futures and Streams · Isolates, memory and compile targets · Testing, tooling and Dart beyond Flutter
+
+### [Go](https://www.sefism.com/cheatsheets/go/)
+
+For developers. Simple code, goroutines and fast services.
+
+
+**Chapters:** The toolchain, modules and layout · Types, values and core semantics · Slices, maps and iterators · Structs, methods and interfaces · Generics · Errors as values · Goroutines, channels and select · context, sync and the memory model · Testing, benchmarks and fuzzing · net/http services · Tooling, profiling and shipping
+
+### [Java](https://www.sefism.com/cheatsheets/java/)
+
+For developers. Modern Java, collections, streams and the JVM.
+
+
+**Chapters:** The JDK and syntax essentials · Classes, records, enums and sealed types · Pattern matching and generics · Collections · Lambdas, streams and Optional · Exceptions, files, dates and logging · Builds, modules and tests · The JVM underneath · Concurrency and virtual threads · Debugging, profiling and upgrades
+
+### [JavaScript](https://www.sefism.com/cheatsheets/javascript/)
+
+For developers. The language of the web, browser to Node.js.
+
+
+**Chapters:** Values, types and coercion · Scope, closures and `this` · Objects, prototypes and classes · Collections and the standard library · Errors, clean-up and gotchas · Modules, npm and packages · The event loop and async code · JavaScript in the browser · Runtimes and Node.js · Testing, tooling and performance
+
+### [Kotlin](https://www.sefism.com/cheatsheets/kotlin/)
+
+For developers. Null safety, coroutines and Android-ready code.
+
+
+**Chapters:** Basics: values, types and functions · Null safety · Control flow and when · Classes, data and sealed types · Lambdas, extensions and scope functions · Collections and the standard library · Generics, delegation, DSLs and errors · Coroutines and Flow · Gradle, testing and tooling · Compose, Ktor, Spring and Multiplatform
+
+### [PHP](https://www.sefism.com/cheatsheets/php/)
+
+For developers. Modern PHP 8, Composer and secure web code.
+
+
+**Chapters:** Setup, versions and the command line · Syntax, types and comparisons · Functions and closures · Arrays, iterators and generators · Classes, interfaces, enums and attributes · Errors, dates and JSON · Composer, namespaces and the PSR standards · Requests, PDO and sessions · Security for PHP web apps · Testing, static analysis and debugging · Performance, deployment and legacy code
+
+### [Python](https://www.sefism.com/cheatsheets/python/)
+
+For developers. Clean code, the standard library and packaging.
+
+
+**Chapters:** Setup and toolchain · Names, objects and values · Idioms and the standard collections · Classes and the data model · Iterators, functions, context managers and errors · Type hints and type checkers · Modules, packaging and dependencies · Testing with pytest · Concurrency: threads, processes and asyncio · Performance, scripts and the ecosystem
+
+### [Rust](https://www.sefism.com/cheatsheets/rust/)
+
+For developers. Ownership, borrowing and fearless concurrency.
+
+
+**Chapters:** Setup, cargo and the toolchain · Language basics the Rust way · Ownership, borrowing and lifetimes · Structs, enums and pattern matching · Traits and generics · Error handling and collections · Iterators, closures and smart pointers · Concurrency and async with Tokio · Testing, tooling and unsafe · The crates ecosystem and shipping
+
+### [Swift](https://www.sefism.com/cheatsheets/swift/)
+
+For developers. The Swift language, concurrency and SwiftUI.
+
+
+**Chapters:** Toolchain and basics · Optionals · Control flow and pattern matching · Structs, classes and enums · Functions, closures and collections · Protocols, extensions and generics · Errors, ARC and memory · Concurrency: async/await, actors and Swift 6 · Packages, testing and tooling · SwiftUI basics and Swift beyond iOS
+
+### [TypeScript](https://www.sefism.com/cheatsheets/typescript/)
+
+For developers. Types for JavaScript, from basics to generics.
+
+
+**Chapters:** Types and the compiler · Inference and assignability · Unions and narrowing · Functions, interfaces, classes and enums · Generics · Built-in utility types · Type-level tools · tsconfig, modules and declarations · Builds, runtimes and TypeScript 7 · Typing real applications and libraries
 
 ## Build products
 
@@ -215,6 +296,85 @@ For site builders. Business sites and online stores.
 **Editions:** [WordPress](https://www.sefism.com/cheatsheets/cms-sites/) · [Shopify](https://www.sefism.com/cheatsheets/cms-sites/shopify/) · [Webflow](https://www.sefism.com/cheatsheets/cms-sites/webflow/)
 
 **Chapters:** Web basics for site builders · Your platform · Custom code · Building a client site · Online stores · Performance, SEO and accessibility · Security, backups and care · Selling the work
+
+## Frameworks
+
+### [Angular](https://www.sefism.com/cheatsheets/angular/)
+
+For developers. Standalone components, signals and RxJS.
+
+
+**Chapters:** Components and the app shell · Templates and control flow · Signals, resources and component APIs · Change detection, zoneless and @defer · Dependency injection, state and architecture · Routing · Forms: Signal Forms and reactive forms · HttpClient, RxJS, auth and errors · Testing · Server rendering, production and shipping
+
+### [Django](https://www.sefism.com/cheatsheets/django/)
+
+For developers. Models, admin, auth and Django REST Framework.
+
+
+**Chapters:** Projects, apps and settings · URLs, views and templates · Models, migrations and integrity · ORM queries and performance · The admin, forms and uploads · Users, authentication and permissions · Django REST Framework · Middleware, caching, async and background work · Testing Django applications · Security settings and deployment
+
+### [FastAPI](https://www.sefism.com/cheatsheets/fastapi/)
+
+For developers. Typed Python APIs with Pydantic and async.
+
+
+**Chapters:** Setup, path operations and parameters · Pydantic v2 models and validation · Responses and errors · Dependencies, lifespan and app structure · Async, concurrency and outside calls · Databases with SQLModel and SQLAlchemy · Authentication, authorisation and limits · Background work, streaming and AI backends · Testing FastAPI applications · Larger apps and production
+
+### [Flutter](https://www.sefism.com/cheatsheets/flutter/)
+
+For developers. Widgets, state, navigation and the app stores.
+
+
+**Chapters:** Setup, toolchain and the Dart you need · How widgets work: elements, context and keys · Layout, slivers, theming and adaptive screens · State management and app architecture · Navigation, forms and input · Networking, JSON and local storage · Plugins, platform channels and native code · Testing Flutter apps · Performance, accessibility and polish · Building and releasing
+
+### [Laravel](https://www.sefism.com/cheatsheets/laravel/)
+
+For developers. Eloquent, Blade, queues and testing.
+
+
+**Chapters:** Setup, structure and the service container · Routing, controllers, middleware and Blade · Eloquent, migrations and the database · Forms, validation and file uploads · Authentication and authorisation · Queues, jobs, events and scheduling · APIs with API resources and Sanctum · Testing Laravel applications · Front ends: Blade, Livewire and Inertia · Production, deployment and growing the app
+
+### [Next.js](https://www.sefism.com/cheatsheets/nextjs/)
+
+For developers. App Router, Server Components and deploying.
+
+
+**Chapters:** Setup, App Router and routing · Server and Client Components · Fetching data and streaming · Caching and revalidation · Rendering: static, dynamic and streaming · Server Functions and Route Handlers · Proxy, config and security · Databases and authentication · Styling, metadata, images and scripts · Testing and CI · Errors, building and deployment
+
+### [Node.js](https://www.sefism.com/cheatsheets/nodejs/)
+
+For developers. Event loop, Express and production APIs.
+
+
+**Chapters:** The runtime and your setup · The event loop and async code · Modules, npm and packages · Files, buffers and streams · HTTP, Express 5 and routing · Middleware and one error shape · Validation and databases · Authentication and security · Errors, logging and testing · Performance, deployment and production
+
+### [React](https://www.sefism.com/cheatsheets/react/)
+
+For developers. Components, hooks, state and data fetching.
+
+
+**Chapters:** Setup, components and JSX · State and events · Rendering and reconciliation · Hooks · Effects done right · Data fetching and state management · Routing, forms and auth · Component patterns, styling and accessibility · Performance · Testing React apps
+
+### [React Native](https://www.sefism.com/cheatsheets/react-native/)
+
+For developers. Expo, native features and store releases.
+
+
+**Chapters:** Expo and project setup · How it runs: the New Architecture · Core components and styling · Navigation with Expo Router · State, data and platform differences · Device APIs, native modules and storage · Push notifications and background work · Performance and animation · Debugging and testing · EAS: build, submit and update
+
+### [Spring Boot](https://www.sefism.com/cheatsheets/spring-boot/)
+
+For developers. Spring, JPA, security and production services.
+
+
+**Chapters:** Spring Boot 4 essentials and auto-configuration · Dependency injection, beans and proxies · Configuration and profiles · Spring MVC and REST APIs · Validation and error handling · Data with Spring Data JPA, JDBC and Flyway · Transactions and consistency · Spring Security · Testing Spring Boot applications · Production-ready Spring Boot
+
+### [Vue](https://www.sefism.com/cheatsheets/vue/)
+
+For developers. Composition API, Pinia, Vue Router and Nuxt.
+
+
+**Chapters:** Vue today, the toolchain and templates · Reactivity · Component contracts and built-ins · Composables and reusable logic · Vue Router 5 · State management with Pinia · Data, forms, auth and errors · Testing with Vitest, Vue Test Utils and Playwright · Server rendering with Nuxt 4 · Performance, security and shipping
 
 ## Specialise
 
@@ -604,6 +764,6 @@ For remote job seekers. Work for companies in other countries.
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

@@ -2,11 +2,11 @@
 
 [← Back to the Sefism Library](README.md)
 
-507 companies hiring software engineers: 308 Pakistani and 199 top global tech companies. Each page on Sefism covers interview stages, reported pay ranges, perks and the careers page link, and labels every claim with its source.
+509 companies hiring software engineers: 310 Pakistani and 199 top global tech companies. Each page on Sefism covers interview stages, reported pay ranges, perks and the careers page link, and labels every claim with its source.
 
 Browse [Pakistan](https://www.sefism.com/companies/) or [Global](https://www.sefism.com/companies/?scope=global) on sefism.com. Pakistan by city: [Karachi](https://www.sefism.com/companies/?city=karachi) · [Lahore](https://www.sefism.com/companies/?city=lahore) · [Islamabad](https://www.sefism.com/companies/?city=islamabad) · [Rawalpindi](https://www.sefism.com/companies/?city=rawalpindi) · [Faisalabad](https://www.sefism.com/companies/?city=faisalabad) · [Multan](https://www.sefism.com/companies/?city=multan) · [Peshawar](https://www.sefism.com/companies/?city=peshawar) · [Jhelum](https://www.sefism.com/companies/?city=jhelum) · [Remote (Pakistan)](https://www.sefism.com/companies/?city=remote)
 
-- [Pakistan](#pakistan) (308)
+- [Pakistan](#pakistan) (310)
 - [Global](#global) (199)
 
 ## Pakistan
@@ -94,6 +94,7 @@ Browse [Pakistan](https://www.sefism.com/companies/) or [Global](https://www.sef
 | [NetSol Innovation](https://www.sefism.com/companies/netsol-innovation/) | Lahore |
 | [Nextbridge](https://www.sefism.com/companies/nextbridge/) | Lahore, Islamabad, Multan |
 | [Nexus Group](https://www.sefism.com/companies/nexus-group/) | Karachi |
+| [Nisum](https://www.sefism.com/companies/nisum/) | Karachi, Lahore, Islamabad |
 | [NITB](https://www.sefism.com/companies/nitb/) | Islamabad |
 | [Panacloud](https://www.sefism.com/companies/panacloud/) | Karachi |
 | [PITB](https://www.sefism.com/companies/pitb/) | Lahore |
@@ -126,6 +127,7 @@ Browse [Pakistan](https://www.sefism.com/companies/) or [Global](https://www.sef
 | [Tech Nerds](https://www.sefism.com/companies/tech-nerds/) | Lahore |
 | [Techanzy](https://www.sefism.com/companies/techanzy/) | Lahore |
 | [Techlogix](https://www.sefism.com/companies/techlogix/) | Lahore, Islamabad, Karachi |
+| [Technexia](https://www.sefism.com/companies/technexia/) | Karachi |
 | [Techverx](https://www.sefism.com/companies/techverx/) | Lahore |
 | [TekRevol](https://www.sefism.com/companies/tekrevol/) | Karachi |
 | [Tekxai](https://www.sefism.com/companies/tekxai/) | Lahore |
@@ -653,6 +655,6 @@ Browse [Pakistan](https://www.sefism.com/companies/) or [Global](https://www.sef
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

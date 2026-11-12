@@ -2,7 +2,7 @@
 
 [← Back to the Sefism Library](../README.md)
 
-368 resources, each with a short review on Sefism explaining who it is for.
+370 resources, each with a short review on Sefism explaining who it is for.
 
 [← All resource categories](README.md) · [This category on sefism.com](https://www.sefism.com/resources/?category=career)
 
@@ -12,7 +12,7 @@
 - [Guide](#guide) (78)
 - [Cheat sheet](#cheat-sheet) (19)
 - [Best practices](#best-practices) (12)
-- [Checklist](#checklist) (17)
+- [Checklist](#checklist) (19)
 - [Platform](#platform) (44)
 - [Tool](#tool) (29)
 - [GitHub repo](#github-repo) (4)
@@ -226,10 +226,12 @@
 - [First 90 Days in a New Developer Job: Checklist](https://www.sefism.com/resources/sefism-first-90-days-developer-checklist/) · Sefism · Free
 - [Freelance Developer Client Checklist](https://www.sefism.com/resources/sefism-freelance-developer-client-checklist/) · Sefism · Free
 - [Freelance Platform Profile Checklist](https://www.sefism.com/resources/sefism-freelance-platform-profile-checklist/) · Sefism · Free
+- [Fresh Graduate Job Search Checklist for Developers](https://www.sefism.com/resources/sefism-fresh-graduate-job-search-checklist/) · Sefism · Free
 - [FYP Team and Supervisor Checklist](https://www.sefism.com/resources/sefism-fyp-team-and-supervisor-checklist/) · Sefism · Free
 - [Getting Paid Internationally Checklist for Freelancers](https://www.sefism.com/resources/sefism-getting-paid-internationally-checklist/) · Sefism · Free
 - [GitHub Profile Checklist for Developers](https://www.sefism.com/resources/sefism-github-profile-checklist/) · Sefism · Free
 - [Indie Product Launch Checklist for Developers](https://www.sefism.com/resources/sefism-indie-product-launch-checklist/) · Sefism · Free
+- [Internship Application Checklist for CS and IT Students](https://www.sefism.com/resources/sefism-internship-application-checklist/) · Sefism · Free
 - [Job Offer Evaluation Checklist for Developers](https://www.sefism.com/resources/sefism-job-offer-evaluation-checklist/) · Sefism · Free
 - [Layoff Preparedness Checklist for Developers](https://www.sefism.com/resources/sefism-layoff-preparedness-checklist/) · Sefism · Free
 - [LinkedIn Profile Checklist for Developers](https://www.sefism.com/resources/sefism-linkedin-profile-checklist/) · Sefism · Free
@@ -443,6 +445,6 @@
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

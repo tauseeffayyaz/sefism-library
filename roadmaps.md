@@ -2,7 +2,7 @@
 
 [← Back to the Sefism Library](README.md)
 
-64 roadmaps. Every roadmap has a public page on [sefism.com/roadmaps](https://www.sefism.com/roadmaps/) with its first stages open and the rest listed. [Join Sefism](https://www.sefism.com/auth/signup/) to follow one: your first roadmap is free, and each one after that is 3 credits.
+87 roadmaps. Every roadmap has a public page on [sefism.com/roadmaps](https://www.sefism.com/roadmaps/) with its first stages open and the rest listed. [Join Sefism](https://www.sefism.com/auth/signup/) to follow one: each roadmap is 3 credits, and you start with 15.
 
 Every roadmap puts the concepts in a clear order, so you always know what to learn next and why it comes before the next thing. They are built for **AI-assisted learning**: you learn with AI, but it does not do the work for you.
 
@@ -11,14 +11,16 @@ Every roadmap puts the concepts in a clear order, so you always know what to lea
 - **AI study prompts that test you.** Paste a stage's prompt into any AI assistant and it quizzes you, from easy to hard, and explains only what you got wrong.
 - **Picked resources, not a pile.** Each stage has at most a few: one to learn from (always with a free option), one to practise on, one to keep open as a reference.
 - **Checklists and projects.** Doing stages come with concrete checklists, and every roadmap ends in real projects from the FYP library.
-- **Your pace, your budget.** Set your hours per week and the plan turns into weeks. Choose free-only and paid picks are hidden. Follow up to 65 roadmaps at once and tick off stages as you go.
+- **Your pace, your budget.** Set your hours per week and the plan turns into weeks. Choose free-only and paid picks are hidden. Follow up to 88 roadmaps at once and tick off stages as you go.
 
 A real stage prompt:
 
 > I am learning Git and the command line. Give me 8 short scenarios one at a time, such as "you committed to main by mistake" or "you want to see which files changed", from easy to hard. Wait for me to type the commands I would run, then tell me what would actually happen and correct only what I got wrong.
 
 - [Foundations](#foundations) (10)
+- [Languages](#languages) (12)
 - [Build products](#build-products) (11)
+- [Frameworks](#frameworks) (11)
 - [Specialise](#specialise) (17)
 - [Career](#career) (12)
 - [Earn independently](#earn-independently) (6)
@@ -307,6 +309,379 @@ For students and early-career engineers who want to be at home in a Unix shell, 
 - Use Git and GitHub like a team member: small commits, branches, pull requests, conflict resolution and undoing mistakes safely
 - Write a checked Bash script, schedule it with cron and run it on a small Linux server you reach over SSH with keys
 - Debug a broken environment methodically: read the error, check PATH, permissions, processes, ports and logs
+
+</details>
+
+## Languages
+
+_Go deep in one programming language._
+
+### [JavaScript](https://www.sefism.com/roadmaps/javascript/)
+
+For people who can already write basic programs and want to master JavaScript itself: the language under every framework, in the browser and on Node.js. By the end you can explain what your code does at the level of closures, prototypes, the event loop and modules, test and profile it, and ship a published package and a real project in plain JavaScript.
+
+**Inside:** 10 stages · about 265 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Setup, runtimes and the core semantics**: Engines, runtimes and the yearly standard, Installing Node.js and a working toolchain, Values, types and coercion, precisely, Numbers, BigInt and money, Strings and Unicode
+2. **Functions, closures, this and prototypes**: Functions as values and higher-order functions, Closures in depth, The rules for this, plus call, apply and bind, Objects and the prototype chain, Classes and what they really create
+3. **Collections and the standard library**: Arrays: methods, mutation and copies, Map, Set, WeakMap and WeakRef, Iterators, generators and iterator helpers, JSON and structured data, Dates, Intl and Temporal
+4. **Errors, modules and packages**: Errors in depth, Where to handle failure, ES modules properly, CommonJS and interop in Node.js, npm, versions and lockfiles
+5. **The event loop and asynchronous JavaScript**: The event loop: stack, tasks and microtasks, Promises in depth, async/await patterns, Cancellation and timeouts with AbortController, Limiting concurrency
+6. **JavaScript in the browser, beyond the basics**: The DOM and the cost of rendering, Events in depth, fetch done carefully, Storage: cookies, localStorage and IndexedDB, Web Workers and off-main-thread work
+7. **JavaScript on the server with Node.js**: How Node.js is built, Core modules: fs, path, url and process, Streams and backpressure, A raw HTTP server, and why frameworks exist, Worker threads, child processes and cluster
+8. **Testing, tooling and debugging**: The built-in Node.js test runner, Vitest for larger projects, Testing async code, time and randomness, Linting with ESLint, Formatting and editor setup
+9. **Memory, performance and the engine**: The memory model and garbage collection, Finding and fixing memory leaks, What helps the engine, and what does not, Profiling CPU and measuring time, Loading cost: bundles, splitting and tree-shaking
+10. **The ecosystem and a capstone**: Where JavaScript is used, and the jobs behind it, Node.js, Deno or Bun, Keeping up with the language, Reading other people's JavaScript, The capstone project
+
+**By the end you can:**
+
+- Predict what JavaScript code does: coercion, scope and the temporal dead zone, closures, `this`, prototypes and classes
+- Use the modern standard library well: array methods that copy, Map and Set, iterators and generators, Intl, JSON and regular expressions
+- Reason about the event loop, promises, async/await, cancellation with AbortController and concurrency limits, in the browser and in Node.js
+- Structure code as ES modules, understand CommonJS interop, manage npm dependencies safely and publish a package with an `exports` map
+- Use Node.js directly: core modules, streams with backpressure, a raw HTTP server, worker threads and the permission model
+- Test with node:test or Vitest, lint with ESLint flat config, debug with breakpoints and profile CPU and memory instead of guessing
+- Find and fix memory leaks and slow code paths with DevTools, heap snapshots and CPU profiles
+- Choose where JavaScript fits a job (browser, server, desktop, mobile, edge) and move into TypeScript or a framework without confusing language problems with framework ones
+
+</details>
+
+### [TypeScript](https://www.sefism.com/roadmaps/typescript/)
+
+For JavaScript developers who want to master TypeScript itself: the type system, narrowing, generics, type-level programming, tsconfig and typing real applications and libraries, on TypeScript 7. By the end you can type a production codebase or a published package precisely, migrate JavaScript safely and explain every type decision you made.
+
+**Inside:** 9 stages · about 235 hours · 9 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Setup, the compiler and everyday types**: What TypeScript is, and what it is not, Installing TypeScript and running it, Reading compiler errors and using the editor, Everyday types: primitives, arrays, tuples and objects, Inference: when to annotate and when not to
+2. **Unions and narrowing**: Union types and literal unions, Narrowing with ordinary checks, Discriminated unions, Exhaustiveness checks with never, Type predicates and assertion functions
+3. **Typing functions, objects and classes**: Function types and overloads, Object types, index signatures and structural compatibility, readonly, as const and immutable data, Classes in TypeScript, Enums and their alternatives
+4. **Generics**: Generic functions and inference, Constraints and keyof, Generic types, interfaces and defaults, const type parameters and literal inference, Variance and the known unsound corners
+5. **Type operators, utility, mapped and conditional types**: keyof, typeof and indexed access types, The built-in utility types, Mapped types and key remapping, Conditional types and infer, Template literal types
+6. **tsconfig, modules and builds**: The tsconfig options that matter, Strictness beyond strict, Modules: ESM output, extensions and verbatimModuleSyntax, Declaration files and @types, Project references and monorepos
+7. **Typing real applications**: Runtime validation at the boundaries, Typed API clients, Typing errors and results, Branded types for ids and units, Typing the DOM, Node.js and environment variables
+8. **Libraries, migration and large codebases**: Migrating JavaScript to TypeScript, Publishing a typed package, Testing types, Keeping the compiler and editor fast, Conventions for a TypeScript team
+9. **The ecosystem and a capstone**: Where TypeScript is used, and what employers expect, How TypeScript runs in 2026, Keeping up with TypeScript, The capstone project, Explaining your type decisions
+
+**By the end you can:**
+
+- Explain how TypeScript works: structural typing, inference, erased types and what the compiler can and cannot prove
+- Model data with unions, discriminated unions and literal types, and narrow them safely without `as` or `!`
+- Write generic functions and types with sensible constraints, and read complex library signatures
+- Use keyof, indexed access, mapped, conditional and template literal types, and know when to stop
+- Configure tsconfig for Node.js, bundlers and libraries on TypeScript 7, including module settings and strictness flags
+- Type real applications: runtime validation with Zod at the boundaries, typed API clients, branded ids and typescript-eslint
+- Migrate a JavaScript codebase to strict TypeScript and publish a typed package that works for ESM and CommonJS users
+
+</details>
+
+### [Python](https://www.sefism.com/roadmaps/python/)
+
+For people who can already write basic programs and want to master Python itself: its object model, idioms, typing, packaging, testing, concurrency and performance, on Python 3.14 and 3.15. By the end you write Python that experienced reviewers call idiomatic, ship it as a tested, typed, installable package, and know which part of the ecosystem to reach for in web, data, automation or AI work.
+
+**Inside:** 10 stages · about 262 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Modern Python setup and toolchain**: Python versions and which one to use, Installing Python and projects with uv, Virtual environments and site-packages, Running code: scripts, modules and the REPL, Formatting and linting with Ruff
+2. **Core semantics: names, objects and values**: Names, objects and identity, Mutability, aliasing and copies, Scope, closures, global and nonlocal, Numbers: int, float, Decimal and Fraction, Text, bytes and encodings
+3. **Idiomatic Python and the standard collections**: Comprehensions and generator expressions, Dicts and sets used well, The collections module, Sorting, itertools and functools, Dataclasses and enums
+4. **The data model: classes, dunder methods and protocols**: Classes, instances and attribute lookup, __repr__, __str__, __eq__ and __hash__, Operator overloading and NotImplemented, Container and iteration protocols, Properties and descriptors
+5. **Iterators, generators, decorators and context managers**: The iteration protocol, Generators and lazy pipelines, First-class functions, lambdas and arguments, Decorators, Context managers
+6. **Type hints and type checkers**: Why gradual typing, and what it does not do, Annotating functions, collections and optional values, Generics with the modern syntax, Protocol, TypedDict and structural types, Narrowing, overloads and casting
+7. **Modules, packaging and testing**: Modules, packages and the import system, pyproject.toml and the src layout, Dependencies, version ranges and lock files, Building and publishing a package, pytest: tests, assertions and fixtures
+8. **Concurrency: threads, processes, asyncio and the GIL**: I/O-bound versus CPU-bound work, The GIL and the free-threaded build, Threads, locks and concurrent.futures, Processes and ProcessPoolExecutor, asyncio: the event loop, coroutines and await
+9. **Performance and profiling**: Measure first: timeit and benchmarks, CPU profilers: cProfile, Tachyon and py-spy, Memory: object sizes, tracemalloc and leaks, Algorithmic and data structure wins, Vectorising and pushing hot loops to native code
+10. **The ecosystem and a capstone**: Python for the web: Django, FastAPI and Flask, Python for data: notebooks, pandas and Polars, Automation, scripting and CLIs, Python for AI: models, LLM APIs and agents, Reading real codebases and contributing
+
+**By the end you can:**
+
+- Set up a modern Python toolchain with uv, Ruff, a type checker, pytest and a debugger, and explain what each one does
+- Explain names, objects, mutability and scope well enough to predict what tricky code prints before running it
+- Write idiomatic Python with comprehensions, the collections module, dataclasses, generators, decorators and context managers
+- Design classes that behave like built-in types through dunder methods, properties, protocols and the data model
+- Add type hints that a checker such as mypy or pyright verifies, including generics, Protocol and narrowing
+- Package a project with pyproject.toml and a lock file, test it with pytest and Hypothesis, and run it in CI
+- Choose between threads, processes, asyncio and the free-threaded build for a given workload, and measure the result
+- Profile slow code, fix the real bottleneck, and pick the right library for web, data, automation or AI work
+
+</details>
+
+### [Java](https://www.sefism.com/roadmaps/java/)
+
+For people who can already write basic programs and want to master modern Java: the language up to Java 25, its standard library, the JVM, concurrency with virtual threads, builds, testing and profiling. By the end you can write idiomatic, tested, fast Java, explain what the JVM is doing underneath, and show a finished project that proves it.
+
+**Inside:** 10 stages · about 260 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **The JDK, the toolchain and modern Java basics**: Which JDK and which Java version, javac, java, jar and jshell, Primitives, references and equality, Strings, text blocks and formatting, var, switch expressions and modern control flow
+2. **Classes, interfaces, records, enums and sealed types**: Classes, constructors and encapsulation, Interfaces, default methods and polymorphism, Composition over inheritance, Records for data, Enums with behaviour
+3. **Pattern matching, generics and Optional**: Pattern matching with instanceof, Switch with patterns and exhaustiveness, Record patterns and data-oriented programming, Generic classes and methods, Wildcards, PECS and type erasure
+4. **Collections, streams and the standard library**: Choosing List, Set, Map and Deque, How HashMap works, and immutable collections, Sequenced collections, sorting and comparators, Lambdas, functional interfaces and method references, Streams: map, filter, reduce and laziness
+5. **Exceptions, files, logging and modules**: Checked and unchecked exceptions, try-with-resources, wrapping and custom exceptions, Files and paths with java.nio, Logging that helps at 2 am, Jars, the classpath and the module system
+6. **Maven, Gradle and testing with JUnit**: Maven: the POM, lifecycle and dependencies, Gradle: build scripts, tasks and the wrapper, Dependency conflicts and supply chain hygiene, Unit tests with JUnit, Test doubles with Mockito
+7. **The JVM: memory, class loading, the JIT and garbage collection**: Bytecode and class loading, Heap, stacks and metaspace, The JIT, warmup and startup, How garbage collection works, G1, ZGC, Parallel and choosing a collector
+8. **Concurrency, virtual threads and the Java memory model**: Threads, races and the Java memory model, synchronized, locks and atomics, Executors and concurrent collections, CompletableFuture and asynchronous pipelines, Virtual threads
+9. **Debugging, profiling and performance**: Using the debugger properly, jcmd, thread dumps and JDK diagnostics, JDK Flight Recorder and Mission Control, async-profiler and flame graphs, Honest microbenchmarks with JMH
+10. **The Java ecosystem, upgrades and a capstone**: Where Java is used, and what to learn next, Libraries every Java developer meets, Upgrading across LTS versions, Packaging: executable jars, jlink and containers, Reading large codebases and contributing
+
+**By the end you can:**
+
+- Set up a JDK 25 toolchain with Maven or Gradle and an IDE, and know which Java version a project should target and why
+- Model data the modern way with records, sealed interfaces, enums and pattern matching, and write generic code that reads cleanly
+- Choose the right collection, transform data with streams and collectors, and handle errors, files and dates correctly
+- Explain the JVM memory model, class loading, the JIT and garbage collection, and pick and tune a collector from evidence
+- Write correct concurrent code with executors, CompletableFuture, virtual threads and scoped values, and find races before users do
+- Test with JUnit and Mockito, and profile with JFR, Mission Control and async-profiler instead of guessing
+- Ship one capstone project with a clean build, tests, a container image and a README that explains every trade-off
+
+</details>
+
+### [C#](https://www.sefism.com/roadmaps/csharp/)
+
+For people who can already program and want to master C# itself: the type system, modern idioms, LINQ, async, memory and the .NET runtime, testing and tooling. By the end you can write idiomatic, fast and well-tested C# 15 on .NET 11 or .NET 10, and you know where to take it next, from ASP.NET Core APIs to desktop apps and Unity games.
+
+**Inside:** 9 stages · about 240 hours · 9 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Setup, the toolchain and how C# runs**: C#, .NET and which version to use, The SDK and the dotnet CLI, Projects, solutions and the .csproj file, From source to IL, JIT and AOT, Editors: Visual Studio, VS Code and Rider
+2. **Types and core semantics**: Value types and reference types, Classes, properties and object initialisation, Structs, boxing and when a struct is right, Records and value equality, Equality, hashing and comparison
+3. **Modern C# idioms: patterns, unions and functions**: Pattern matching and switch expressions, Union types and closed hierarchies (C# 15), Primary constructors and collection expressions, Extension methods and extension members, Delegates, lambdas and closures
+4. **Generics, collections and LINQ**: Generics and constraints, Variance and generic math, Choosing the right collection, LINQ for querying data, Deferred execution, iterators and yield
+5. **Errors, interfaces and organising code**: Exceptions done properly, IDisposable, using and resource cleanup, Expected failures: Try methods and result types, Interfaces, abstraction and dependency injection, Namespaces, assemblies and access
+6. **Async and concurrency**: Tasks and async/await, How await works: state machines and context, Cancellation and timeouts, Running work concurrently: WhenAll and throttling, Async streams and Channels
+7. **Memory, the runtime and performance**: The garbage collector, Where allocations hide, Span<T>, Memory<T> and slicing without copying, Pooling, stackalloc and reusing buffers, Structs, ref and readonly for performance
+8. **Testing and tooling**: Unit tests with xUnit, Test doubles, time and async tests, What to test, coverage and test design, Analyzers, .editorconfig and dotnet format, Source generators and Roslyn
+9. **Where C# is used, and a capstone**: Web APIs and cloud services, Desktop apps: WPF, WinForms, WinUI, Avalonia and MAUI, Unity and C# for games, CLI tools, automation and libraries, Choosing a direction and reading real code
+
+**By the end you can:**
+
+- Set up the .NET SDK, drive builds, tests and packages from the dotnet CLI and explain how C# becomes IL and then machine code
+- Choose correctly between classes, structs, records and union types, and use nullable reference types, pattern matching and immutability as everyday tools
+- Write generic code and LINQ queries that are clear and correct, and know when deferred execution or IQueryable changes the result
+- Write async code that does not block, cancels cleanly and limits its own concurrency, and use Channels and locks when threads really share state
+- Explain the garbage collector, measure allocations with BenchmarkDotNet and dotnet-counters, and cut them with Span<T>, pooling and structs
+- Test C# with xUnit, keep code clean with analyzers, .editorconfig and warnings as errors, and package a library for NuGet
+- Pick a direction for your C# (web, desktop, cloud services or Unity games) and show it with one finished capstone
+
+</details>
+
+### [C++](https://www.sefism.com/roadmaps/cpp/)
+
+For people who can already program and want to master modern C++: value semantics, RAII and ownership, the standard library, templates and concepts, undefined behaviour and the tools that catch it, CMake and packages, concurrency and performance. By the end you can write safe, fast C++20 and C++23 that builds anywhere, and you know how it is used in games, embedded systems, finance and systems software.
+
+**Inside:** 9 stages · about 270 hours · 9 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Toolchain: compilers, builds and the C++ standards**: Which C++: the standards from C++11 to C++26, Compilers and the flags that matter, The compile and link model, CMake basics, Editors, clangd and Compiler Explorer
+2. **Types, values and core semantics**: Fundamental types and integer traps, Initialisation, auto and type deduction, const, constexpr and consteval, References and pointers, Value semantics and copies
+3. **Objects, lifetimes and RAII**: Classes and invariants, Constructors, destructors and RAII, The rule of zero, three and five, Move semantics and rvalue references, Smart pointers: unique_ptr, shared_ptr and weak_ptr
+4. **The standard library: containers, algorithms and ranges**: std::vector and contiguous memory, Maps, sets and hashing, Iterators and invalidation, Standard algorithms, Ranges and views (C++20 and C++23)
+5. **Templates, concepts and compile-time code**: Function and class templates, Template argument deduction and CTAD, Concepts and requires clauses, Variadic templates and fold expressions, constexpr programming and type traits
+6. **Errors, undefined behaviour and sanitizers**: Exceptions and exception safety, Error codes, expected and choosing a strategy, Undefined behaviour: what it is and the usual suspects, Sanitizers: ASan, UBSan and TSan, Hardened libraries, clang-tidy and static analysis
+7. **Builds, packages and testing**: Modern CMake: targets, visibility and presets, Project layout and libraries, Dependencies with vcpkg and Conan, Unit testing with GoogleTest and Catch2, clang-format and code style
+8. **Concurrency and performance**: Threads and std::jthread, Mutexes, locks and condition variables, Atomics and the memory model, Tasks, futures, thread pools and what is coming, Measure first: benchmarks and profilers
+9. **Where C++ is used, and a capstone**: Games and engines, Embedded and firmware, Finance and low-latency systems, Systems, infrastructure and interop, Choosing a direction and reading real job ads
+
+**By the end you can:**
+
+- Set up GCC, Clang or MSVC with warnings, sanitizers and CMake, and explain the compile and link model behind every build error
+- Write classes that manage resources with RAII and the rule of zero, and use move semantics and smart pointers to make ownership explicit
+- Choose the right standard container and algorithm, use ranges and views, and know which operations invalidate iterators and references
+- Write generic code with templates and concepts that gives readable errors, and move work to compile time with constexpr
+- Recognise the common kinds of undefined behaviour and catch them with AddressSanitizer, UBSan, clang-tidy and a debugger
+- Build multi-target projects with CMake presets, vcpkg or Conan, GoogleTest and CI on more than one compiler
+- Write correct concurrent code with jthread, mutexes and atomics, and make code faster by measuring, profiling and fixing memory access patterns
+
+</details>
+
+### [Go](https://www.sefism.com/roadmaps/go/)
+
+For developers who can already program and want to master Go itself: its toolchain, type system, slices and maps, interfaces, errors, generics, goroutines and channels, testing and the net/http services Go is famous for. By the end you can write idiomatic, tested, profiled Go and explain why it behaves the way it does, from slice aliasing to goroutine leaks.
+
+**Inside:** 10 stages · about 280 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **The Go toolchain and modules**: Which Go to install, and how releases work, The go command: build, run, test, vet, fmt, Modules, go.mod and go.sum, Packages, imports and visibility, Project layout that Go teams expect
+2. **Types, values and core semantics**: Basic types and zero values, Constants, iota and named types, Functions, multiple returns and closures, Pointers and value semantics, Control flow: for, range, switch
+3. **Slices, maps and the standard collections**: Arrays versus slices, append, capacity and growth, Aliasing traps and copying safely, Maps: behaviour and internals, The slices, maps and cmp packages
+4. **Structs, interfaces and generics**: Structs, methods and receivers, Embedding and composition, Interfaces: small and implicit, The nil interface trap, Type assertions and type switches
+5. **Errors as values**: Errors are values, Wrapping with %w, errors.Is and errors.As, Sentinel errors and custom error types, panic, recover and when to crash, Errors and structured logging with slog
+6. **Goroutines, channels, select, context and sync**: Goroutines and the scheduler, Channels: unbuffered, buffered and closed, select, timeouts and tickers, context: cancellation and deadlines, The sync package and atomics
+7. **Testing, benchmarks and fuzzing**: The testing package and table-driven tests, Helpers, cleanup, parallel tests and fakes, Testing HTTP with httptest, Benchmarks with b.Loop, Fuzzing
+8. **Building net/http services**: Handlers and the http.Handler interface, Routing with ServeMux patterns, Middleware, JSON in and out, Databases with database/sql, pgx and sqlc
+9. **Tooling, profiling and performance**: vet, staticcheck and golangci-lint, Debugging with Delve, Profiling with pprof, Escape analysis and allocations, The garbage collector, GOGC and GOMEMLIMIT
+10. **The Go ecosystem and a capstone**: Where Go is used, and the jobs behind it, Reading large Go codebases, gRPC services and command-line tools, Contributing to Go projects, Your capstone project
+
+**By the end you can:**
+
+- Set up Go 1.27 with modules, drive everything from the go command and lay out packages the way Go teams expect
+- Explain slice headers, append and capacity, map behaviour and zero values, and avoid the aliasing and nil map traps
+- Design with small interfaces, composition and generics where they help, and handle errors with wrapping, errors.Is and errors.As
+- Write concurrent code with goroutines, channels, select, context and the sync package, and prove it is race-free
+- Test with table-driven tests, httptest, benchmarks, fuzzing and testing/synctest
+- Build a production net/http service with routing patterns, middleware, timeouts, structured logs and graceful shutdown
+- Profile with pprof and the execution tracer, read escape analysis and tune the garbage collector with evidence
+
+</details>
+
+### [Swift](https://www.sefism.com/roadmaps/swift/)
+
+For developers who can already program and want to master Swift itself: value types, optionals, protocols and generics, memory with ARC and Swift 6 concurrency with actors and Sendable, not just enough to copy SwiftUI code. By the end you can write idiomatic, data-race-safe Swift, package and test it with SwiftPM and Swift Testing, build a small SwiftUI app and use the same language on a server or the command line.
+
+**Inside:** 9 stages · about 255 hours · 9 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Setup, toolchain and Swift basics**: What Swift is, and which version to use, Installing Swift: Xcode, swiftly and other platforms, The swift command and your first package, Xcode, VS Code and playgrounds, let, var, type inference and basic types
+2. **Value types, optionals and enums**: Value types and reference types, Copy-on-write and why copies are cheap, Optionals instead of null, Unwrapping well: if let, guard let, ?? and chaining, Enums with associated values
+3. **Functions, closures and collections**: Functions, argument labels and inout, Closures and trailing closure syntax, map, filter, reduce, compactMap and friends, Array, Dictionary and Set, Sequence, Collection and lazy
+4. **Protocols, extensions and generics**: Protocols and conformance, Extensions and default implementations, Generic functions and types with constraints, Associated types and protocols with Self requirements, some versus any: opaque and existential types
+5. **Error handling and memory with ARC**: throws, try and do/catch, Typed throws and Result, Automatic Reference Counting, Retain cycles, weak and unowned, Closures that capture self
+6. **Swift concurrency: async/await, actors and Sendable**: async/await, Tasks, async let and task groups, Cancellation, Actors and actor reentrancy, MainActor, isolation and approachable concurrency
+7. **Packages, testing and tooling**: Package.swift: targets, products and dependencies, Modules and access control, Swift Testing: @Test, #expect and #require, XCTest and test doubles with protocols, swift-format and SwiftLint
+8. **SwiftUI basics**: Views as values and the body property, @State and @Binding, @Observable models, Lists and NavigationStack, Async work with .task
+9. **Swift beyond iOS and the capstone**: Server-side Swift with Vapor and Hummingbird, Sharing code between an app and its server, Command-line tools with Swift Argument Parser, Linux builds, the static SDK and containers, Swift on Android, WebAssembly and embedded devices
+
+**By the end you can:**
+
+- Explain and choose between value and reference types, and model data with structs, enums with associated values and protocols
+- Handle absence and failure safely with optionals, throws, typed throws and Result, without force unwraps
+- Write generic code with protocols, associated types, some and any, and know what each costs
+- Reason about ARC, find and fix retain cycles in closures and delegates, and profile memory in Instruments
+- Write concurrent code that compiles cleanly in the Swift 6 language mode: async/await, task groups, actors, MainActor and Sendable
+- Package, test and lint Swift code with SwiftPM, Swift Testing, XCTest, swift-format and SwiftLint
+- Build a small SwiftUI app on an @Observable model, and run Swift on a server or as a command-line tool
+
+</details>
+
+### [Kotlin](https://www.sefism.com/roadmaps/kotlin/)
+
+For developers who can already program and want to master Kotlin itself: null safety, data and sealed classes, functional collections, extensions, generics and coroutines with Flow, not just enough to follow an Android tutorial. By the end you can write idiomatic, well-tested Kotlin, build it with Gradle Kotlin DSL, write a small Jetpack Compose screen, run Kotlin on a server with Ktor or Spring and explain where Kotlin Multiplatform fits.
+
+**Inside:** 9 stages · about 260 hours · 9 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Setup, toolchain and Kotlin basics**: What Kotlin is, and which version to use, JDK, IntelliJ IDEA and Android Studio, Your first Gradle project, val, var, type inference and basic types, Functions, default and named arguments
+2. **Null safety and the type system**: Nullable and non-null types, Safe calls, the Elvis operator and !!, Smart casts and is checks, Platform types and calling Java, lateinit, lazy and initialisation
+3. **Classes, data classes and sealed hierarchies**: Classes, constructors and properties, Data classes, Sealed classes and interfaces with exhaustive when, Enum classes, Objects, companion objects and top-level declarations
+4. **Collections, lambdas and extensions**: Read-only and mutable collections, Lambdas and higher-order functions, map, filter, groupBy, associate and fold, Sequences and lazy evaluation, Scope functions: let, run, with, apply and also
+5. **Generics, delegation, DSLs and error handling**: Generic functions, classes and constraints, Variance: out, in and star projections, Inline functions and reified type parameters, Class delegation and delegated properties, Lambdas with receivers and type-safe DSLs
+6. **Coroutines and Flow**: Suspending functions, launch, async and runBlocking, Structured concurrency and scopes, Dispatchers and withContext, Cancellation and exception handling
+7. **Gradle, testing and tooling**: Gradle Kotlin DSL: plugins, dependencies and tasks, Version catalogs and multi-module builds, Unit tests with kotlin.test, JUnit and Kotest, Test doubles: fakes and MockK, Testing coroutines and flows with runTest
+8. **Jetpack Compose basics**: Composable functions and recomposition, State, remember and state hoisting, ViewModel, StateFlow and collectAsStateWithLifecycle, LazyColumn, keys and lists, Side effects: LaunchedEffect and friends
+9. **Kotlin on the server, Multiplatform and the capstone**: HTTP services with Ktor, JSON with kotlinx.serialization, Spring Boot with Kotlin, and Java interop, Kotlin Multiplatform at a high level, Compose Multiplatform and other targets
+
+**By the end you can:**
+
+- Write idiomatic Kotlin on the current 2.x compiler: val by default, expressions, string templates and when with guard conditions
+- Use the type system to rule out bugs: nullable types, smart casts, data, sealed and value classes, and exhaustive when
+- Work fluently with collections, lambdas, sequences, scope functions and extension functions
+- Read and write generic code with variance, reified type parameters, delegation and small type-safe DSLs
+- Write structured concurrent code with coroutines, handle cancellation and errors correctly, and model streams with Flow and StateFlow
+- Build, test and lint multi-module projects with Gradle Kotlin DSL, version catalogs, kotlin.test, Kotest or JUnit, MockK, runTest and detekt
+- Build a small Jetpack Compose screen on a ViewModel, a Ktor or Spring Boot service, and explain where Kotlin Multiplatform fits
+
+</details>
+
+### [Dart](https://www.sefism.com/roadmaps/dart/)
+
+For developers who already write code in some language and want to master Dart itself: its sound type system, classes and patterns, async model, isolates and tooling, for Flutter apps and beyond. By the end you can write idiomatic, tested Dart, publish a package, and ship a command-line tool and a small server that share code with a Flutter app.
+
+**Inside:** 10 stages · about 214 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **The Dart SDK and toolchain**: What Dart is and where it runs, Installing the SDK and language versions, The dart command, Project layout: bin, lib, lib/src and test, pubspec.yaml and pub
+2. **Types, sound null safety and functions**: Type inference, var, final and const, Sound null safety, Flow analysis and type promotion, late variables, and when not to use them, Numbers, strings and the web difference
+3. **Classes, mixins and extension types**: Constructors: named, const, factory and initialiser lists, Primary constructors and private named parameters, Equality, hashCode and immutability, Inheritance, abstract classes and implicit interfaces, Class modifiers: sealed, final, base and interface
+4. **Records, patterns and sealed types**: Records, Destructuring with patterns, Switch expressions and exhaustiveness, if-case, guards and validating JSON, Modelling states and results with sealed classes
+5. **Collections and the core libraries**: List, Set and Map, and choosing between them, Collection if, for and spread, Iterable methods and laziness, Sorting, comparators and unmodifiable collections, Strings, RegExp, DateTime and Duration
+6. **Errors, generics and packages**: Exceptions, Errors and try/on/catch, An error strategy: exceptions or Result types, Generic classes, methods and bounds, Covariance and runtime cast errors, Libraries, imports and privacy
+7. **Async Dart: the event loop, Futures and Streams**: The event loop and microtasks, Futures and async/await, Parallel futures, timeouts and cancellation, Streams: single-subscription and broadcast, async* generators and StreamController
+8. **Isolates, memory and the runtime**: The isolate model, Isolate.run for one-off work, Long-lived isolates with ports, Memory and garbage collection, Compile targets and the web exception
+9. **Testing, debugging and performance**: Unit tests with package:test, Fakes, mocks and dependency injection, Coverage and tests in CI, Debugging with breakpoints and the VM service, Profiling with DevTools
+10. **Dart beyond Flutter, and a capstone**: Command-line tools, HTTP servers with shelf, Code generation with build_runner, Sharing code with pub workspaces, Deploying a Dart server in a container
+
+**By the end you can:**
+
+- Set up the Dart SDK and drive projects with dart create, dart run, dart analyze, dart format, dart test and dart compile
+- Use sound null safety, type promotion and generics so the analyzer catches bugs before your users do
+- Model data with classes, class modifiers, mixins, extension types, records, sealed hierarchies and exhaustive switch expressions
+- Write correct async code with Future, Stream, async* generators and cancellation, and move heavy work to isolates
+- Test Dart code with package:test, fake time and mocks, and find slow code with DevTools and benchmarks
+- Structure, version and publish a package on pub.dev with a clean public API and a good pub score
+- Ship a Dart command-line tool and a shelf server that share models with a Flutter app in one pub workspace
+
+</details>
+
+### [Rust](https://www.sefism.com/roadmaps/rust/)
+
+For developers who can already program and want to master Rust: cargo, ownership, borrowing and lifetimes, enums and pattern matching, traits and generics, error handling, iterators, smart pointers, concurrency and async with Tokio, testing and the crates ecosystem. By the end you can write safe, idiomatic, tested Rust, read the borrow checker instead of fighting it, and explain where unsafe code fits.
+
+**Inside:** 10 stages · about 300 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Setup, cargo and the toolchain**: rustup, release channels and editions, cargo new, check, build, run and test, Cargo.toml, crates.io and Cargo.lock, rustfmt, clippy and rust-analyzer, Reading compiler errors
+2. **Language basics the Rust way**: Variables, mutability and shadowing, Scalar types and integer overflow, Expressions, blocks and control flow, Functions and methods, String and &str
+3. **Ownership, borrowing and lifetimes**: Ownership and moves, Copy, Clone and when cloning is fine, Borrowing and the rules of references, Working with &mut: splitting and scoping borrows, Slices as borrows
+4. **Structs, enums and pattern matching**: Structs and impl blocks, Enums that carry data, Option instead of null, match and exhaustive patterns, if let, let else and let chains
+5. **Traits and generics**: Traits: shared behaviour, Generics and trait bounds, The standard traits to know, Static versus dynamic dispatch: impl Trait and dyn Trait, Associated types and generic traits
+6. **Error handling and collections**: Result and the ? operator, panic! versus Result, Error types: thiserror for libraries, anyhow for applications, Vec and slices in practice, HashMap, HashSet and the entry API
+7. **Iterators, closures and smart pointers**: Closures and the Fn traits, Iterators and adapters, Writing your own iterator, Box and heap allocation, Rc, RefCell and interior mutability
+8. **Concurrency and async with Tokio**: Threads and scoped threads, Send and Sync, Mutex, RwLock, atomics and channels, async/await and futures, Tokio runtime, tasks and JoinSet
+9. **Testing, tooling and unsafe**: Unit tests and test organisation, Integration tests and doc tests, Property-based testing and fuzzing, Benchmarks and profiling, Clippy, rustfmt, cargo-deny and CI
+10. **The crates ecosystem and a capstone**: The crates almost every project uses, Where Rust is used, and the jobs behind it, Workspaces, features and build profiles, Publishing a crate and semantic versioning, Your capstone project
+
+**By the end you can:**
+
+- Set up Rust with rustup and cargo on the 2024 edition, and use rustfmt, clippy and rust-analyzer every day
+- Explain ownership, moves, borrowing and lifetimes well enough to fix borrow checker errors on purpose, not by trial and error
+- Model problems with structs, enums, pattern matching and traits so invalid states cannot be represented
+- Handle errors with Result, the ? operator, thiserror for libraries and anyhow for applications, without unwrap in production paths
+- Use iterators, closures, Box, Rc, RefCell and Arc correctly, and know what each costs
+- Write concurrent and async code with threads, channels, Send and Sync, and Tokio, without blocking the runtime
+- Test with unit, integration, doc and property tests, fuzz parsers, and explain what unsafe means and when it is justified
+
+</details>
+
+### [PHP](https://www.sefism.com/roadmaps/php/)
+
+For people who can already write basic programs and want to master modern PHP 8, the language behind most of the web, WordPress and Laravel. By the end you can write strictly typed, tested and statically analysed PHP, package it with Composer, keep it safe from SQL injection, XSS and CSRF, and run it fast in production.
+
+**Inside:** 10 stages · about 265 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Modern PHP setup and the toolchain**: Which PHP to learn in late 2026, Installing PHP and its extensions, The CLI, the built-in server and the interactive shell, Error reporting, php.ini and development settings, An editor that understands PHP
+2. **Types, strict_types and core semantics**: Values, types and type juggling, declare(strict_types=1), Union, nullable, intersection and special types, Comparisons, match and the null operators, Strings, interpolation and multibyte text
+3. **Functions, closures and object-oriented PHP**: Functions, defaults, variadics and named arguments, Closures, arrow functions, callables and the pipe operator, Classes, constructor promotion and visibility, Interfaces, abstract classes, traits and late static binding, Enums
+4. **Arrays, the standard library and error handling**: Array functions and when to use a loop, Iterators and generators, SPL data structures and the right tool, Dates, time zones and JSON, Exceptions, errors and the Throwable hierarchy
+5. **Namespaces, Composer and the PSR standards**: Namespaces and use statements, Composer, Packagist and PSR-4 autoloading, composer.lock, version constraints and security, Coding style: PER Coding Style and fixers, The PSR interfaces: logging, HTTP, containers and middleware
+6. **PHP on the web: requests, PDO and sessions**: How PHP serves a request, A front controller, routing and responses, PDO: connecting to a database, Prepared statements and SQL injection, Transactions and data integrity
+7. **Security for PHP web apps**: XSS and escaping output, CSRF tokens, Password hashing and login, Access control and insecure direct object references, PHP-specific traps: include, unserialize and eval
+8. **Testing, static analysis and debugging**: Unit tests with PHPUnit, Pest, the alternative test syntax, Test doubles and testable design, Testing database code, Static analysis with PHPStan
+9. **Performance and the PHP runtime**: OPcache and preloading, PHP-FPM workers and memory, Profiling before optimising, Caching with APCu and Redis, Long-running runtimes, Fibers and concurrency
+10. **The PHP ecosystem, legacy code and a capstone**: Where PHP is used, and what to learn next, Working in legacy PHP, Upgrading PHP versions safely, Deploying PHP apps, Your capstone project
+
+**By the end you can:**
+
+- Write modern PHP 8.4 and 8.5 with strict_types, union and nullable types, enums, readonly classes, match and property hooks, and read older PHP without copying its habits
+- Use the standard library well: arrays and their functions, generators, dates, JSON, and a clear split between exceptions and errors
+- Structure code with namespaces, Composer, PSR-4 autoloading and the PSR interfaces, and publish a small package to Packagist
+- Serve web requests with plain PHP: a front controller, PDO with prepared statements and transactions, sessions and file uploads
+- Defend against XSS, CSRF, session fixation, SQL injection and unsafe uploads, and store passwords with password_hash
+- Test with PHPUnit or Pest, run PHPStan at a high level in CI, and debug with Xdebug instead of var_dump
+- Tune OPcache and PHP-FPM, profile slow code, and know when Laravel, Symfony or WordPress is the right next step
 
 </details>
 
@@ -626,6 +1001,355 @@ For developers, students and founders who are about to build something with a la
 - Decide between a cloud API and an open-weight model on your own servers, with privacy and compliance in view
 - Pick hosting, embeddings, document extraction, a framework (or none) and a vector database with clear reasons
 - Run a small comparison of three models on a golden test set, and re-run it every quarter in production
+
+</details>
+
+## Frameworks
+
+_Master one framework, from first app to production._
+
+### [React](https://www.sefism.com/roadmaps/react/)
+
+For developers who know JavaScript and want to master React itself, not just copy patterns from tutorials: how rendering really works, hooks without the usual bugs, data, routing, forms, testing and performance on React 19. By the end you can build, test and ship a production React application, explain why it re-renders, and pick the right tool for state, data and styling without guessing.
+
+**Inside:** 10 stages · about 243 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **The JavaScript, TypeScript and tooling React needs**: The JavaScript React leans on every day, ES modules, imports and exports, Closures, this and async code in components, Just enough TypeScript for components, Starting a project: Vite or a framework, not Create React App
+2. **Components, JSX and props**: Thinking in React: UI as a function of state, JSX rules and how it compiles, Props, children and composition, Rendering lists with stable keys, Conditional rendering and early returns
+3. **State, events and how React renders**: useState and state as a snapshot, Batching and updater functions, Updating objects and arrays immutably, Render, reconciliation and commit, State identity: preserving and resetting with keys
+4. **Hooks in depth: effects, refs, memoisation and the React Compiler**: Effects synchronise with external systems, Dependency arrays and stale closures, You might not need an effect, useEffectEvent for non-reactive logic, useRef for DOM nodes and mutable values
+5. **Context, client state and app architecture**: Context for values many components read, Context re-renders and splitting providers, The URL as state, Server state is not client state, Stores: Zustand and Redux Toolkit, when you need one
+6. **Data fetching and server state with TanStack Query**: Fetching in effects, and why it is hard, TanStack Query: queries, keys and caching, Mutations, invalidation and optimistic updates, Suspense, use and error boundaries, A typed API layer and runtime validation
+7. **Routing, forms, actions and auth**: React Router v8 and its three modes, Nested routes, layouts, loaders and errors, Controlled and uncontrolled inputs, Form actions, useActionState and useOptimistic, Validation users understand
+8. **Styling options and accessibility**: Styling options: CSS Modules, Tailwind and CSS-in-JS, Design tokens, component libraries and headless UI, Semantic HTML and ARIA in JSX, Focus management and keyboard support, Responsive layouts, dark mode and motion
+9. **Testing React apps**: What to test, and Testing Library's principle, Vitest and the test environment, Queries by role, label and text, Simulating users with user-event, Async tests and mocking the network with MSW
+10. **Performance, modern React and the capstone**: Measuring with the React DevTools Profiler, Fixing unnecessary re-renders, Code splitting with lazy and Suspense, Long lists and virtualisation, Transitions, useDeferredValue and Activity
+
+**By the end you can:**
+
+- Explain how React renders, reconciles and commits, and predict when and why a component re-renders
+- Use state, reducers, refs and effects correctly, and remove the effects you do not need
+- Fetch, cache and mutate server data with TanStack Query, with loading, error and optimistic states handled
+- Build routed, accessible forms with React 19 actions, useActionState and schema validation
+- Test components the way users use them with Vitest, Testing Library and MSW, plus a few Playwright journeys
+- Find and fix slow renders with the React DevTools Profiler, code splitting, virtualisation, transitions and the React Compiler
+- Know where Server Components fit and when to move from a Vite single page app to a framework such as Next.js
+
+</details>
+
+### [Next.js](https://www.sefism.com/roadmaps/nextjs/)
+
+For developers who know React and want to master Next.js itself: the App Router, Server and Client Components, Cache Components and revalidation, Server Actions, auth, SEO, testing and deployment. By the end you can build, secure, test and ship a production Next.js 16 app on Vercel or your own servers, and explain why each part renders where it does.
+
+**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Before Next.js, and your first App Router app**: What to know before Next.js, What Next.js adds to React, and which version to learn, create-next-app and the default setup, Project structure and file conventions, next dev, next build and next start
+2. **Routing, layouts and navigation**: Pages and nested layouts, Dynamic segments and generateStaticParams, Link, prefetching and client navigation, loading.tsx, Suspense and streaming, error.tsx, not-found and catchError
+3. **Server and Client Components**: Server Components by default, 'use client' and where to draw the boundary, Passing data across the boundary, Composition: Server Components inside Client Components, server-only, environment variables and secrets
+4. **Data fetching, caching and revalidation**: Fetching in Server Components without waterfalls, Static shells, dynamic holes and Partial Prerendering, 'use cache' and cache keys, cacheLife and cacheTag, cookies, headers, searchParams and connection()
+5. **Server Actions, forms and route handlers**: Server Actions, Forms with useActionState and useFormStatus, Validating input on the server with a schema, Optimistic updates, Every Server Action is a public endpoint
+6. **Databases and authentication**: A database and an ORM, A data access layer, Sessions and cookies, Choosing an auth approach, Authorisation close to the data
+7. **Styling, images, fonts, metadata and performance**: Styling: Tailwind, CSS Modules and global CSS, next/image, next/font, The Metadata API and Open Graph images, Sitemaps, robots and JSON-LD
+8. **Testing Next.js apps**: What to test, and at which level, Unit and component tests with Vitest and Testing Library, Testing Server Actions and the data layer, End-to-end tests with Playwright, Linting, type checking and CI
+9. **Deployment: Vercel and self-hosting**: Reading the production build, Deploying on Vercel, Self-hosting with next start, standalone and Docker, Caching and secrets across many instances, Adapters, OpenNext and static export
+10. **Capstone: a production Next.js app**: Choosing and scoping the capstone, A rendering and caching plan, Accessibility and multiple languages, A production readiness review, Writing it up and explaining it
+
+**By the end you can:**
+
+- Structure an App Router project with layouts, dynamic routes, loading and error states, route groups and parallel routes
+- Decide what runs on the server and what ships to the browser, and keep client bundles small
+- Cache data and UI on purpose with 'use cache', cacheLife and cacheTag, and revalidate it with updateTag, revalidateTag and revalidatePath
+- Build forms and mutations with Server Actions, useActionState and schema validation, and secure every action as a public endpoint
+- Add a database through a server-only data access layer and authentication with checks close to the data
+- Ship good SEO and Core Web Vitals with the Metadata API, next/image, next/font, sitemaps and JSON-LD
+- Test with Vitest, Testing Library and Playwright, and deploy to Vercel or self-host with Docker
+
+</details>
+
+### [Vue](https://www.sefism.com/roadmaps/vue/)
+
+For developers who know JavaScript and want to master Vue 3, from the first single-file component to a server-rendered Nuxt app in production. By the end you can design typed components and composables, manage routing and state with Vue Router and Pinia, test it all with Vitest, and ship a fast, secure Vue or Nuxt app you can explain line by line.
+
+**Inside:** 10 stages · about 230 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Before Vue: what to know and the toolchain**: What Vue is, and which version to learn, The JavaScript Vue assumes, TypeScript for Vue developers, Starting a project with create-vue and Vite, Editor, type checking and Vue DevTools
+2. **Single-file components and templates in depth**: What a single-file component compiles to, Bindings, directives and their modifiers, Conditional rendering, lists and keys, Class and style bindings, Template refs and direct DOM access
+3. **Reactivity in depth**: How Vue tracks and triggers, ref, reactive and when to use each, Computed values done properly, watch, watchEffect and cleanup, shallowRef, markRaw and large data
+4. **Components and their contracts**: Typed props and defaults, Emits and defineModel, Slots, scoped slots and typed slots, provide and inject without prop drilling, Attribute fallthrough and wrapper components
+5. **Composables and reusable logic**: Writing a composable, Flexible inputs with MaybeRefOrGetter and toValue, Per-component versus shared state, Cleanup, effectScope and onScopeDispose, Async composables and race conditions
+6. **Routing with Vue Router and state with Pinia**: Routes, params and history modes, Nested routes, layouts and lazy loading, Navigation guards and what they are for, File-based and typed routes in Vue Router 5, Pinia stores: setup stores and option stores
+7. **Data, forms, validation and auth**: Fetching data with every state covered, Server state with TanStack Query for Vue, Forms and schema validation, Authentication in a Vue app, Error handling and recovery
+8. **Testing Vue apps**: Vitest for Vue projects, Component tests with Vue Test Utils, Testing Pinia stores and composables, Mocking APIs realistically, End-to-end tests with Playwright
+9. **Server rendering with Nuxt**: SPA, SSR, static and hybrid: choosing, Nuxt 4 project structure and auto-imports, Pages, layouts and route middleware, Data fetching with useFetch and useAsyncData, Server routes with Nitro
+10. **Performance, security and shipping**: Measuring and fixing performance, Vapor Mode and where Vue is heading, Security in Vue apps, Building and deploying, Structuring a larger Vue codebase
+
+**By the end you can:**
+
+- Write Vue 3 single-file components with `<script setup lang="ts">`, typed props, emits, slots and `defineModel`
+- Explain how Vue reactivity tracks and triggers updates, and avoid the classic traps with `ref`, `reactive`, `computed` and `watch`
+- Extract reusable logic into composables with clean inputs, outputs and cleanup
+- Build multi-page apps with Vue Router 5 and shared state in Pinia stores, with guards, lazy routes and typed routes
+- Handle data fetching, forms, validation, auth and errors the way production apps need
+- Test components, composables and stores with Vitest, Vue Test Utils and Playwright
+- Server-render with Nuxt 4: pages, layouts, `useFetch`, server routes, route rules and SEO without hydration mismatches
+- Measure and fix performance, close common security holes and deploy a Vue or Nuxt app
+
+</details>
+
+### [Angular](https://www.sefism.com/roadmaps/angular/)
+
+For developers who know JavaScript and TypeScript and want to master modern Angular, the framework behind many enterprise, banking and government front ends. By the end you can build a signal-based, zoneless Angular 22 app with standalone components, dependency injection, routing, Signal Forms or reactive forms, HttpClient, tests, server rendering and a production setup you can explain.
+
+**Inside:** 10 stages · about 220 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Before Angular: what to know and the CLI**: What Angular is, and which version to learn, The TypeScript Angular relies on, Driving everything from the Angular CLI, Anatomy of a new Angular project, Language service, DevTools and strict templates
+2. **Components and templates**: Standalone components and their imports, Template binding in depth, Built-in control flow: @if, @for and @switch, @let and pipes, Content projection and templates
+3. **Signals and component APIs**: signal and computed in depth, linkedSignal, effect and untracked, input(), output() and model(), Signal queries: viewChild and contentChildren, Async values with resource and httpResource
+4. **Change detection, zoneless and deferred loading**: Zoneless change detection, OnPush by default in Angular 22, Working in Zone.js-based apps, Deferred loading with @defer, Profiling and runtime performance
+5. **Dependency injection and app architecture**: Services and inject(), The injector hierarchy, Injection tokens and provider types, Start-up work and environment providers, State in services with signals, and NgRx SignalStore
+6. **Routing in depth**: Routes, parameters and router links, Lazy loading routes and features, Functional guards and resolvers, Router state, events and URL design, View transitions and accessible navigation
+7. **Forms: Signal Forms and reactive forms**: Signal Forms: model, form() and [formField], Validation and submission in Signal Forms, Typed reactive forms, Custom form controls, Dynamic and large forms
+8. **HttpClient, RxJS, auth and errors**: HttpClient in Angular 22, Functional interceptors, The RxJS that still matters, Authentication and protecting requests, Error handling in one place
+9. **Testing Angular apps**: Vitest as the default test runner, Component tests with TestBed, Testing services and HTTP, Component harnesses, End-to-end tests with Playwright
+10. **Server rendering, production and shipping**: Server-side rendering and hydration, Render modes per route, Bundle size and budgets, Security in Angular apps, Angular Material, CDK and Angular Aria
+
+**By the end you can:**
+
+- Build standalone components with signal inputs, outputs, models, the built-in control flow and content projection
+- Hold and derive state with signal, computed, linkedSignal, effect and resource, and bridge to RxJS only where it helps
+- Explain zoneless and OnPush change detection in Angular 22 and fix views that do not update
+- Design services and providers with inject(), hierarchical injectors and injection tokens
+- Route with lazy loading, functional guards and resolvers, and build forms with Signal Forms or typed reactive forms
+- Call APIs with HttpClient, interceptors and httpResource, handle auth and errors properly
+- Test with Vitest, TestBed, HttpTestingController, component harnesses and Playwright
+- Server-render with hydration, keep bundles inside budgets, close common security holes and keep the app current with ng update
+
+</details>
+
+### [Node.js](https://www.sefism.com/roadmaps/nodejs/)
+
+For developers who know JavaScript and want to master Node.js as a backend runtime: the event loop, modules and npm, files and streams, HTTP and Express 5, validation, databases, auth, testing with node:test, performance and deployment. By the end you can build, test, secure, profile and ship a production Node.js API and explain how the runtime behaves under load.
+
+**Inside:** 10 stages · about 243 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Node.js, the runtime and your setup**: What to know before Node.js, What Node.js is, and which version to run, Installing Node and switching versions, Running scripts, watch mode and env files, The process object, exit codes and globals
+2. **The event loop and asynchronous Node**: The event loop and the libuv thread pool, Microtasks, nextTick, setImmediate and timers, From callbacks to promises and async/await, Blocking the event loop, EventEmitter
+3. **Modules, npm and packages**: ES modules and CommonJS, package.json in depth, Semantic versioning and lockfiles, The built-in modules you will use every week, Workspaces, pnpm and monorepos
+4. **Files, buffers and streams**: The file system with fs/promises, Buffers and encodings, Readable, writable, transform and duplex streams, pipeline and backpressure, Web streams and fetch bodies
+5. **HTTP servers and Express 5**: HTTP with node:http first, Express 5: what it is and what changed, Middleware and its order, Structuring an Express codebase, Errors in Express and one error shape
+6. **Validation and databases**: Validating input with Zod, PostgreSQL from Node with parameterised queries, ORMs, query builders and migrations, Transactions and connection pools, MongoDB and Mongoose, where they fit
+7. **Authentication and security**: Storing passwords, Sessions or tokens, Cookies, CORS and CSRF, Signing in with Google or GitHub: OAuth and OpenID Connect, Authorisation on every record
+8. **Errors, logging and testing with node:test**: Operational and programmer errors, Crashes, signals and graceful shutdown, Structured logging and request context, The node:test runner, Mocks, fakes and controlling time
+9. **Performance, worker threads and scaling**: Load testing and what to measure, CPU profiling and flame graphs, Memory and finding leaks, Worker threads for CPU-heavy work, Using every core: cluster, processes and containers
+10. **Deployment and capstone**: Docker images for Node, CI/CD with GitHub Actions, Configuration and health checks, Observability with OpenTelemetry, Where to run it
+
+**By the end you can:**
+
+- Explain the event loop, libuv, microtasks and the thread pool, and spot code that blocks them
+- Organise a codebase with ES modules, npm scripts, a lockfile and a safe approach to dependencies
+- Process large files and network data with streams, pipeline and backpressure instead of loading everything into memory
+- Build an Express 5 API with ordered middleware, schema validation, one error shape and a clean project structure, and know when Fastify or NestJS fits better
+- Use PostgreSQL through a driver or ORM with transactions and pooling, add Redis caching, and secure the API with proper sessions or tokens and OWASP defences
+- Test with node:test and integration tests against a real database, and handle errors, logging and graceful shutdown correctly
+- Profile CPU and memory, move CPU-heavy work to worker threads, and deploy in a small, safe Docker image with CI and observability
+
+</details>
+
+### [Django](https://www.sefism.com/roadmaps/django/)
+
+For Python developers who want to build and ship real web applications and APIs with Django, from the first project to a secured, tested deployment. By the end you can model data with the ORM, keep queries fast, build an admin and forms, secure users and permissions, expose a Django REST Framework API and deploy it all with production settings.
+
+**Inside:** 10 stages · about 224 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Django's mental model and your first project**: What to know before you start, Which Django version, and setting up, Projects and apps, settings.py and manage.py, The request and response cycle
+2. **URLs, views and templates**: URL routing with path() and include(), Function views and the shortcuts, Class-based and generic views, Templates, inheritance and autoescaping, Template partials and server-rendered interactivity
+3. **Models, the ORM and migrations**: Models and fields, Relationships and on_delete, Migrations, QuerySets: lazy, chainable and cached, Lookups, Q objects and F expressions
+4. **Query performance**: N+1 queries, select_related and prefetch_related, Fetch modes in Django 6.1, Loading less: only, defer, values and bulk operations, Indexes and reading query plans, Measuring: Debug Toolbar, assertNumQueries and logs
+5. **The admin, forms and uploads**: The admin as a staff tool, Admin actions, permissions and limits, Forms, ModelForms and validation, Formsets and inline formsets, File uploads and storage
+6. **Users, authentication and permissions**: Django's auth system and sessions, A custom user model, from day one, Permissions and groups, Ownership checks: the bug that leaks data, Passwords, hashing and account flows
+7. **APIs with Django REST Framework**: Why DRF, and when to use something else, Serializers and validation, Generic views, viewsets and routers, API authentication: sessions, tokens and JWT, Permissions and throttling
+8. **Async views and background work**: WSGI, ASGI and what async buys you, Async views and the async ORM, Django's Tasks framework, Celery for production queues, Real-time features: polling, SSE and Channels
+9. **Testing Django applications**: Django's TestCase and the test database, Testing views with the test client, pytest and pytest-django, Test data with factories, Testing the API
+10. **Security settings, deployment and your capstone**: The deployment checklist and check --deploy, HTTPS, cookies and Content Security Policy, Static files in production, Application servers and Docker, Deploying database changes safely
+
+**By the end you can:**
+
+- Explain Django's request cycle (URLs, views, templates, middleware) and structure a project into small, focused apps
+- Model data with the ORM, write and review migrations, and use transactions, constraints and indexes on PostgreSQL
+- Find and fix N+1 queries with select_related, prefetch_related and fetch modes, and prove the query count in tests
+- Build a staff admin, validated forms and file uploads, with custom users, permissions and per-object ownership checks
+- Expose a versioned REST API with Django REST Framework: serializers, viewsets, token auth, throttling, pagination and an OpenAPI schema
+- Run work outside the request with async views, the Tasks framework or Celery, and test it all with pytest-django
+- Deploy with production security settings, collected static files, an application server, Docker and a real database
+
+</details>
+
+### [FastAPI](https://www.sefism.com/roadmaps/fastapi/)
+
+For Python developers who want to build typed, well-documented APIs with FastAPI, including the backends that serve AI models and LLM features, and take them from a first endpoint to production. By the end you can design Pydantic models, structure dependencies, use async correctly, persist data with SQLModel or SQLAlchemy, secure it with OAuth2 and JWT, stream responses, test everything and deploy it in containers.
+
+**Inside:** 10 stages · about 189 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Your first FastAPI app**: What to know before you start, Versions, pinning and setup, Starlette, Pydantic and ASGI, Path operations and parameters, Automatic docs and OpenAPI
+2. **Pydantic v2 models and validation**: BaseModel, Field and constraints, Separate input and output models, Field and model validators, Strict input, extra fields and coercion, Query and header parameter models
+3. **Dependency injection and app structure**: Depends and Annotated, Sub-dependencies and per-request caching, Dependencies with yield, Dependencies on routers and the whole app, Lifespan: app-wide resources
+4. **Async, and when not to use it**: async def or def, Blocking the event loop, Concurrent calls with gather and TaskGroup, Calling other APIs with httpx, CPU-heavy work and the GIL
+5. **Databases with SQLModel and SQLAlchemy**: SQLModel or SQLAlchemy, Engines, sessions and one session per request, Table models and relationships, Migrations with Alembic, Queries, loading strategies and N+1
+6. **Authentication, authorisation and security**: OAuth2 password flow and bearer tokens, Hashing passwords with Argon2, JWTs: signing, expiry and revocation, Current user, roles and scopes, Ownership checks
+7. **Errors, background work, streaming and AI backends**: Errors and exception handlers, BackgroundTasks or a real queue, Streaming with Server-Sent Events and JSON Lines, FastAPI as an LLM backend, File uploads and downloads
+8. **Testing FastAPI applications**: TestClient and pytest, An isolated test database, Overriding auth, settings and external services, Async tests with httpx, What to test: the unhappy paths
+9. **Structuring larger applications**: APIRouter and project layout, Thin endpoints and a service layer, OpenAPI as a contract, and generated clients, Versioning and evolving the API, Logging, tracing and metrics
+10. **Deployment and your capstone**: Servers, workers and fastapi run, Docker images for FastAPI, Proxies, HTTPS and root paths, Migrations, health checks and safe releases, Running an AI backend in production
+
+**By the end you can:**
+
+- Build path operations with validated path, query and body parameters, correct status codes and accurate automatic OpenAPI docs
+- Design Pydantic v2 models with separate input and output shapes, validators and typed settings
+- Structure an app with dependencies, routers and a lifespan, and override any dependency in tests
+- Choose async def or def per endpoint, avoid blocking the event loop and call other services concurrently with timeouts
+- Persist data with SQLModel or SQLAlchemy 2.x and Alembic migrations, sync or async, without N+1 queries
+- Secure the API with OAuth2 password flow, Argon2 hashing, short-lived JWTs, scopes and ownership checks
+- Serve AI and LLM features: stream tokens with Server-Sent Events, validate model output with Pydantic and move slow work to a queue
+- Test with TestClient and httpx, then deploy with uvicorn workers in Docker behind a proxy with logs and traces
+
+</details>
+
+### [Spring Boot](https://www.sefism.com/roadmaps/spring-boot/)
+
+For Java developers who want to master Spring Boot from a first app to a production service: dependency injection, auto-configuration, REST APIs, Spring Data JPA, transactions, Spring Security, testing, observability and deployment on Spring Boot 4. By the end you can build, test, secure, observe and ship a Spring Boot service, and explain what the framework is doing for you at every step.
+
+**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Before Spring: what to know, and your first app**: The Java you need first, Spring Framework, Spring Boot and the versions now, Spring Initializr and project structure, Starters and Boot 4 modules, Running, configuration basics and the dev loop
+2. **Spring core: beans, dependency injection and configuration**: The container and beans, Constructor injection, Component scanning and @Bean methods, Bean scopes and lifecycle, Externalised configuration and @ConfigurationProperties
+3. **How Spring Boot auto-configuration works**: Auto-configuration and conditions, Reading the conditions report, Overriding and turning off defaults, Property binding, relaxed names and metadata, Writing your own auto-configuration
+4. **Spring MVC and REST APIs**: How a request flows through Spring MVC, Controllers, mappings and status codes, Records, JSON and Jackson 3, Validation with Bean Validation, Errors with ProblemDetail and @RestControllerAdvice
+5. **Data with Spring Data JPA, JDBC and Flyway**: JDBC, JdbcClient and when not to use JPA, Entities, ids and mapping on purpose, Repositories, derived queries, JPQL and projections, Relationships, fetching and the N+1 problem in depth, Paging, sorting and keyset pagination
+6. **Transactions and consistency**: @Transactional: where it goes and what it does, Rollback rules and checked exceptions, Propagation: REQUIRED, REQUIRES_NEW and friends, Isolation levels and race conditions, Side effects after commit and the outbox pattern
+7. **Spring Security**: The security filter chain, Configuring a SecurityFilterChain, Authentication: users, passwords and sessions, JWT and OAuth2 resource servers, Method security and ownership checks
+8. **Testing Spring Boot applications**: Unit tests without Spring, Web slice tests with @WebMvcTest, Data slice tests with @DataJpaTest, Full integration tests with @SpringBootTest, Testcontainers and @ServiceConnection
+9. **Production-ready: observability, performance and resilience**: Actuator, health groups and probes, Metrics and tracing with Micrometer and OpenTelemetry, Structured logging and correlation, Virtual threads and the thread model, Caching with @Cacheable
+10. **Deployment, containers and a capstone**: Executable jars and container images, Configuration and secrets per environment, A CI/CD pipeline, Startup time: CDS, AOT cache and native images, Structuring a growing service
+
+**By the end you can:**
+
+- Explain the Spring container, bean lifecycles, proxies and auto-configuration well enough to debug any startup failure
+- Build a versioned REST API with validated records, one ProblemDetail error shape, OpenAPI docs and typed HTTP clients
+- Model data with Spring Data JPA and Flyway, and find and fix N+1 queries, lazy loading surprises and locking problems
+- Use @Transactional correctly: propagation, isolation, rollback rules and the self-invocation trap
+- Secure a service with Spring Security, sessions or JWT, method security and ownership checks, and test it
+- Test with slices, @SpringBootTest, @MockitoBean and Testcontainers with @ServiceConnection, and keep the suite fast
+- Run it in production with Actuator, Micrometer, OpenTelemetry, structured logs, virtual threads, retries and limits, then ship it in a container through CI
+
+</details>
+
+### [Laravel](https://www.sefism.com/roadmaps/laravel/)
+
+For people who already know modern PHP and want to build and ship real applications with Laravel 13, the most popular PHP framework. By the end you can build a secure, tested Laravel app with Eloquent, policies, queues and an API, choose between Blade, Livewire and Inertia, and deploy it to production.
+
+**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Before Laravel, and your first app**: What to know before Laravel, Laravel versions and support, Installing Laravel and running it locally, The project structure, The request lifecycle and the service container
+2. **Routing, controllers, middleware and Blade**: Routes, parameters and named routes, Route model binding, Controllers: thin, resourceful and invokable, Middleware, Blade layouts, components and safe output
+3. **Eloquent, migrations and the database**: Migrations and schema changes, Models, conventions and mass assignment, Relationships, Eager loading and the N+1 problem, Casts, accessors, scopes and the query builder
+4. **Forms, validation and file uploads**: Validation rules, Form requests, Showing errors and old input, CSRF and request forgery protection, File uploads and the Storage facade
+5. **Authentication and authorisation**: Starter kits and Fortify, How authentication works underneath, Gates and policies, Scoping queries to the user or team, Email verification, two-factor and rate limits
+6. **Queues, jobs, events and scheduling**: Queued jobs, Queue drivers and workers, Retries, timeouts, failed jobs and idempotency, Events, listeners and observers, Mail and notifications
+7. **APIs with API resources and Sanctum**: API routes and design, API resources, Pagination, filtering and sorting, Sanctum: API tokens and SPA authentication, Consistent API errors and exception handling
+8. **Testing Laravel applications**: Pest or PHPUnit in a Laravel app, HTTP feature tests, Database testing with factories, Fakes for queues, mail, notifications, events and HTTP, Testing authorisation and security rules
+9. **Front ends: Blade, Livewire and Inertia**: Blade, Livewire or Inertia, Livewire at a high level, Inertia at a high level, Assets with Vite and Tailwind, Real-time updates with broadcasting
+10. **Production, deployment and a capstone**: Caching and optimisation, A production security checklist, Deploying Laravel, Logging and monitoring, The ecosystem: first-party and community packages
+
+**By the end you can:**
+
+- Build Laravel 13 apps with routes, controllers, middleware, Blade components and a clear project structure
+- Model data with Eloquent and migrations, eager load to avoid N+1 queries, and use transactions and locking where money or stock is involved
+- Validate input with form requests, handle uploads with the Storage facade, and keep CSRF, mass assignment and escaping safe by default
+- Add authentication with a starter kit and Fortify, and authorise every action with policies scoped to the right user or team
+- Move slow work to queued jobs with retries, events, notifications and scheduled tasks
+- Build a JSON API with API resources, pagination and Sanctum tokens, and test it all with Pest or PHPUnit feature tests and fakes
+- Choose between Blade, Livewire and Inertia, cache and optimise the app, and deploy it with migrations, workers and monitoring
+
+</details>
+
+### [Flutter](https://www.sefism.com/roadmaps/flutter/)
+
+For developers who already know some Dart and want to master Flutter, from how widgets really work to an app live on Google Play and the App Store. By the end you can build, structure, test, profile and ship a production Flutter app, and explain the choices behind its state, navigation, data and release setup.
+
+**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **Before you start: Dart, the toolchain and a first project**: What to know before Flutter, Installing Flutter and reading flutter doctor, Project anatomy and pubspec.yaml, Hot reload, hot restart and full rebuilds, Widget previews and DevTools on day one
+2. **How widgets really work: elements, context and keys**: Widgets, elements and render objects, BuildContext and looking up the tree, StatefulWidget and the State lifecycle, Keys: when Flutter needs help matching widgets, const widgets and small build methods
+3. **Layout, slivers, theming and adaptive screens**: Constraints go down, sizes go up, Row, Column, Expanded, Flexible and Stack, Scrolling with slivers and CustomScrollView, Material 3 theming and design tokens, Adaptive and responsive layouts
+4. **State management and app architecture**: Ephemeral state, app state and lifting state up, ChangeNotifier, ValueNotifier and ListenableBuilder, Provider: dependency injection over InheritedWidget, Riverpod: providers outside the widget tree, Bloc and Cubit: events in, states out
+5. **Navigation with go_router, forms and user input**: Navigator, routes and passing results back, go_router: routes, parameters and navigation, Redirects and guarding routes, Tabs with StatefulShellRoute, and deep links, Forms and validation
+6. **Networking, JSON and local storage**: HTTP calls and async UI states, JSON and code generation with json_serializable and freezed, Network errors, retries and auth tokens, Preferences and secure storage, Local databases: sqflite and drift
+7. **Plugins, platform channels and native code**: Choosing plugins and packages, Permissions and the app lifecycle, Platform channels: talking to Kotlin and Swift, Pigeon: type-safe platform APIs, FFI: calling C libraries directly
+8. **Testing Flutter apps**: Unit tests for logic, Fakes and mocks with mocktail, Widget tests with WidgetTester, Golden tests for visual regressions, Integration tests on real devices
+9. **Performance, accessibility and polish**: Profile mode and DevTools, UI work versus raster work, Rebuilding and repainting less, Memory, leaks and app size, Animations that feel right
+10. **Release to Google Play and the App Store, and a capstone**: Build modes, flavors and configuration, Android: signing, app bundles and Play testing tracks, iOS: signing, TestFlight and App Store review, Store listings, privacy and ratings, CI/CD for mobile releases
+
+**By the end you can:**
+
+- Explain how widgets, elements and render objects work together, and use keys, BuildContext and InheritedWidget on purpose
+- Build adaptive layouts that respect constraints, with slivers, Material 3 theming and screens that work from small phones to tablets
+- Choose and apply a state approach (setState, ChangeNotifier with Provider, Riverpod or Bloc) inside a layered app architecture
+- Navigate with go_router, including redirects for sign-in, deep links and tabs that keep their own history
+- Work with real data: HTTP and JSON with code generation, local storage, secure storage and an offline-first sync approach
+- Reach native code through plugins, platform channels, Pigeon and FFI when a package is not enough
+- Test with unit, widget, golden and integration tests, and find jank and memory problems with DevTools in profile mode
+- Sign, build and release to Google Play and the App Store with flavors, CI and crash reporting
+
+</details>
+
+### [React Native](https://www.sefism.com/roadmaps/react-native/)
+
+For developers who know React and want to master React Native itself: the New Architecture, Expo and development builds, navigation, native device APIs, animation, testing, performance and shipping through EAS to the App Store and Google Play. By the end you can build, test, release and update a production React Native app, and explain what runs on which thread and why.
+
+**Inside:** 10 stages · about 210 hours · 10 AI study prompts · 4 projects
+
+<details><summary>The path and what you can do at the end</summary>
+
+1. **What to know first, and how React Native works**: Prerequisites: JavaScript, TypeScript and React, How React Native renders native views, The New Architecture and Hermes, Expo as the framework, and the CLI alternative, Expo Go versus development builds
+2. **Core components, styling and layout**: View, Text, Image and their rules, StyleSheet and flexbox, mobile defaults, Screen sizes, density and orientation, Safe areas and Android edge-to-edge, Pressable, touch targets and feedback
+3. **Navigation with Expo Router**: File-based routes and layouts, Stacks, headers and the back button, Tabs, modals and sheets, Route params and typed routes, Protected routes and the sign-in flow
+4. **State, data, storage and auth**: Where state lives in a mobile app, TanStack Query on mobile: focus and online state, Storage: AsyncStorage, MMKV, SQLite and the file system, Secure storage and token handling, Offline support, caching and sync
+5. **Lists, animation and gestures**: FlatList done properly, FlashList for large and complex lists, Reanimated: animations on the UI thread, Gestures that follow the finger, Images, caching and memory
+6. **Native modules and device APIs**: Permissions that users actually grant, Camera, barcodes and the photo picker, Location, maps and background tracking, Continuous Native Generation and config plugins, Choosing third-party native libraries
+7. **Push notifications and background work**: How push notifications reach a phone, Setting up expo-notifications, Handling taps and deep linking from notifications, Local scheduled notifications, Background work and OS limits
+8. **Testing and debugging**: React Native DevTools and debugging, Component tests with React Native Testing Library, Mocking native modules, the network and time, End-to-end flows with Maestro, Crash reporting and production monitoring
+9. **Performance**: Measuring on release builds and real devices, Keeping the JavaScript thread free, Re-renders and the React Compiler on mobile, Startup time and bundle size, Memory, battery and network
+10. **EAS builds, updates, store release and the capstone**: EAS Build and build profiles, Signing, credentials and app identity, Environment variables and app variants, Over-the-air updates with EAS Update, Store listings, review and testing tracks
+
+**By the end you can:**
+
+- Explain how React Native renders real native views through Fabric, TurboModules and JSI, and what Hermes does
+- Build layouts that work on small Android phones and large iPhones, with safe areas, edge-to-edge and platform differences handled
+- Structure an app with Expo Router: stacks, tabs, modals, protected routes, typed params and deep links
+- Fetch, cache and store data correctly on mobile, including offline use, secure token storage and app state changes
+- Use the camera, location, notifications and background tasks, and write a small native module with the Expo Modules API
+- Test with React Native Testing Library and Maestro, and profile and fix slow lists, animations and startup
+- Build, sign, submit and update the app with EAS Build, EAS Submit and EAS Update without breaking users on old binaries
 
 </details>
 
@@ -1849,6 +2573,6 @@ For students and early-career people who procrastinate, lose hours to their phon
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

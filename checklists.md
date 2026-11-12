@@ -2,16 +2,16 @@
 
 [← Back to the Sefism Library](README.md)
 
-42 checklists on [sefism.com/checklists](https://www.sefism.com/checklists/). Go through a release, a codebase or your own career step by step: each check says how to verify it and how much it matters. The first 2 chapters of each are open to read, no account needed. Members keep the whole checklist, with progress and chapter quizzes, for 2 credits, and some are free in full.
+45 checklists on [sefism.com/checklists](https://www.sefism.com/checklists/). Go through a release, a codebase or your own career step by step: each check says how to verify it and how much it matters. The first 2 chapters of each are open to read, no account needed. Members keep the whole checklist, with progress and chapter quizzes, for 2 credits, and some are free in full.
 
 - [Stacks and tools](#stacks-and-tools) (3)
 - [Cloud and DevOps](#cloud-and-devops) (7)
 - [Data and ML](#data-and-ml) (4)
 - [Security](#security) (5)
-- [AI](#ai) (6)
-- [Career](#career) (11)
+- [AI](#ai) (7)
+- [Career](#career) (12)
 - [Build and earn](#build-and-earn) (5)
-- [Students](#students) (1)
+- [Students](#students) (2)
 
 ## Stacks and tools
 
@@ -185,6 +185,13 @@ An AI agent and MCP security checklist: least-privilege tools, MCP server auth, 
 - **Chapters:** 8, with 37 checks
 - **For:** developers shipping agents, tools and MCP servers
 
+### [AI-Generated Pull Request Checklist](https://www.sefism.com/checklists/ai-generated-pull-request-checklist/)
+
+A checklist for pull requests drafted by a coding agent, for the author who opens it and the reviewer who approves it: scope, tests, packages, security, data changes, disclosure and the review itself.
+
+- **Chapters:** 7, with 26 checks
+- **For:** authors and reviewers of agent pull requests
+
 ### [EU AI Act Readiness Checklist](https://www.sefism.com/checklists/eu-ai-act-readiness-checklist/)
 
 An EU AI Act readiness checklist for teams building or deploying AI: scope and roles, prohibited practices, risk classification, transparency, GPAI duties, oversight and dates.
@@ -208,6 +215,13 @@ Check your LinkedIn profile section by section: photo, headline, About, Experien
 - **Chapters:** 7, with 30 checks
 - **For:** developers, students and fresh graduates
 - **Free in full**
+
+### [Fresh Graduate Job Search Checklist for Developers](https://www.sefism.com/checklists/fresh-graduate-job-search-checklist/)
+
+Run your first developer job search like a pipeline: a target list, a weekly application rhythm, referrals, proof of work, follow ups, basic offer checks and a routine that keeps you sane.
+
+- **Chapters:** 8, with 27 checks
+- **For:** CS, IT and SE graduates looking for a first job
 
 ### [GitHub Profile Checklist for Developers](https://www.sefism.com/checklists/github-profile-checklist/)
 
@@ -326,8 +340,15 @@ Run your final year project team well: pick teammates, choose a supervisor, meet
 - **For:** final year and capstone project teams
 - **Free in full**
 
+### [Internship Application Checklist for CS and IT Students](https://www.sefism.com/checklists/internship-application-checklist/)
+
+Apply for software internships properly: a one page CV, projects with links, a real listing, early tailored applications, a tracker, assessments and checking the offer before you say yes.
+
+- **Chapters:** 5, with 23 checks
+- **For:** CS, IT and SE students applying for internships
+
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

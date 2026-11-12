@@ -13,11 +13,11 @@ A free library for developers: AI-assisted roadmaps, cheat sheets, best practice
 career questions answered, final year project ideas, curated resources, jobs, and guides to Pakistani and global tech companies and universities.
 
 <a href="#free-membership"><img src="https://img.shields.io/badge/Membership-Free-5865f2?style=flat-square" alt="Membership: Free"></a>
-<a href="#roadmaps"><img src="https://img.shields.io/badge/Roadmaps-64-5865f2?style=flat-square" alt="Roadmaps: 64"></a>
-<a href="#cheat-sheets"><img src="https://img.shields.io/badge/Cheat%20sheets-76-5865f2?style=flat-square" alt="Cheat sheets: 76"></a>
-<a href="#career-questions"><img src="https://img.shields.io/badge/Questions-223-5865f2?style=flat-square" alt="Questions: 223"></a>
-<a href="#final-year-project-ideas"><img src="https://img.shields.io/badge/FYP%20ideas-413-5865f2?style=flat-square" alt="FYP ideas: 413"></a>
-<a href="#learning-resources"><img src="https://img.shields.io/badge/Resources-1495-5865f2?style=flat-square" alt="Resources: 1495"></a>
+<a href="#roadmaps"><img src="https://img.shields.io/badge/Roadmaps-87-5865f2?style=flat-square" alt="Roadmaps: 87"></a>
+<a href="#cheat-sheets"><img src="https://img.shields.io/badge/Cheat%20sheets-98-5865f2?style=flat-square" alt="Cheat sheets: 98"></a>
+<a href="#career-questions"><img src="https://img.shields.io/badge/Questions-290-5865f2?style=flat-square" alt="Questions: 290"></a>
+<a href="#final-year-project-ideas"><img src="https://img.shields.io/badge/FYP%20ideas-472-5865f2?style=flat-square" alt="FYP ideas: 472"></a>
+<a href="#learning-resources"><img src="https://img.shields.io/badge/Resources-1677-5865f2?style=flat-square" alt="Resources: 1677"></a>
 
 <b><a href="https://www.sefism.com/">Website</a></b> &nbsp;·&nbsp;
 <b><a href="https://www.sefism.com/auth/signup/">Join free</a></b> &nbsp;·&nbsp;
@@ -34,21 +34,21 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="#roadmaps"><b>Roadmaps</b></a>&nbsp;<sub>64</sub><br>
+<a href="#roadmaps"><b>Roadmaps</b></a>&nbsp;<sub>87</sub><br>
 <sub>Step-by-step paths in your language or stack, with AI prompts that test you</sub>
 </td>
 <td width="33%" valign="top">
-<a href="#cheat-sheets"><b>Cheat sheets</b></a>&nbsp;<sub>76</sub><br>
+<a href="#cheat-sheets"><b>Cheat sheets</b></a>&nbsp;<sub>98</sub><br>
 <sub>The key concepts of a topic on a few pages, with code</sub>
 </td>
 <td width="33%" valign="top">
-<a href="#career-questions"><b>Career questions</b></a>&nbsp;<sub>223</sub><br>
+<a href="#career-questions"><b>Career questions</b></a>&nbsp;<sub>290</sub><br>
 <sub>Real questions from developers, answered in writing</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="#final-year-project-ideas"><b>FYP ideas</b></a>&nbsp;<sub>413</sub><br>
+<a href="#final-year-project-ideas"><b>FYP ideas</b></a>&nbsp;<sub>472</sub><br>
 <sub>Scoped project briefs with difficulty and a suggested stack</sub>
 </td>
 <td width="33%" valign="top">
@@ -62,21 +62,21 @@ career questions answered, final year project ideas, curated resources, jobs, an
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="#checklists"><b>Checklists</b></a>&nbsp;<sub>42</sub><br>
+<a href="#checklists"><b>Checklists</b></a>&nbsp;<sub>45</sub><br>
 <sub>Go through a release, a codebase or your career step by step</sub>
 </td>
 <td width="33%" valign="top">
-<a href="#learning-resources"><b>Resources</b></a>&nbsp;<sub>1495</sub><br>
+<a href="#learning-resources"><b>Resources</b></a>&nbsp;<sub>1677</sub><br>
 <sub>Curated courses, books, guides, tools and repos</sub>
 </td>
 <td width="33%" valign="top">
-<a href="#blog"><b>Blog</b></a>&nbsp;<sub>74</sub><br>
+<a href="#blog"><b>Blog</b></a>&nbsp;<sub>91</sub><br>
 <sub>AI engineering, software engineering and careers</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="#pakistani-and-global-tech-companies"><b>Companies</b></a>&nbsp;<sub>507</sub><br>
+<a href="#pakistani-and-global-tech-companies"><b>Companies</b></a>&nbsp;<sub>509</sub><br>
 <sub>Pakistani and global: hiring process, pay ranges and perks, every claim sourced</sub>
 </td>
 <td width="33%" valign="top">
@@ -90,7 +90,7 @@ career questions answered, final year project ideas, curated resources, jobs, an
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="#universities-in-pakistan"><b>Universities</b></a>&nbsp;<sub>27</sub><br>
+<a href="#universities-in-pakistan"><b>Universities</b></a>&nbsp;<sub>29</sub><br>
 <sub>Computing degrees, admissions, merit and fees</sub>
 </td>
 <td width="33%" valign="top">
@@ -147,8 +147,8 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 <td width="50%" valign="top">
 <b>How credits work</b>
 <ul>
-<li>Start with <b>15 credits</b> when you join, and your first roadmap is free</li>
-<li>Each roadmap after that is <b>3</b>, and keeping a cheat sheet is <b>2</b> (a roadmap's own sheet comes with it)</li>
+<li>Start with <b>15 credits</b> when you join</li>
+<li>Each roadmap is <b>3</b>, and keeping a cheat sheet is <b>2</b> (a roadmap's own sheet comes with it)</li>
 <li>A project structure's Production and Expert stages are <b>2</b></li>
 <li>Keeping a best practices guide or a checklist is <b>2</b>, and the first 2 chapters are open to read first</li>
 <li>A query or a new project discussion is <b>2</b>, follow-ups use none, and a 1:1 session is <b>5</b></li>
@@ -160,13 +160,13 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </table>
 
 > [!TIP]
-> Everything here is free to learn from. A few things, like adding a roadmap, keeping a cheat sheet or asking Tauseef a question, use credits. You get 15 when you join, your first roadmap is free, and if you are learning seriously and run out, you can ask for more. Credits only make sure the platform goes to people who are actually learning.
+> Everything here is free to learn from. A few things, like adding a roadmap, keeping a cheat sheet or asking Tauseef a question, use credits. You get 15 when you join, enough for your first roadmaps, and if you are learning seriously and run out, you can ask for more. Credits only make sure the platform goes to people who are actually learning.
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
 ## Roadmaps
 
-64 roadmaps built for **AI-assisted learning**: you learn with AI, but it never does the work for you. Every roadmap puts the concepts in a clear order, so you always know what to learn next and why.
+87 roadmaps built for **AI-assisted learning**: you learn with AI, but it never does the work for you. Every roadmap puts the concepts in a clear order, so you always know what to learn next and why.
 
 <table>
 <tr>
@@ -188,7 +188,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 <b>Checklists and projects</b><br><sub>Hands-on stages have checklists, and every roadmap ends in real projects.</sub>
 </td>
 <td width="33%" valign="top">
-<b>Your pace</b><br><sub>Set hours per week, go free-only, follow up to 65 roadmaps and tick off stages.</sub>
+<b>Your pace</b><br><sub>Set hours per week, go free-only, follow up to 88 roadmaps and tick off stages.</sub>
 </td>
 </tr>
 </table>
@@ -217,6 +217,25 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **[Competitive programming](https://www.sefism.com/roadmaps/competitive-programming/)** | Codeforces, AtCoder, ICPC | [`Beginner`](https://www.sefism.com/roadmaps/competitive-programming/) [`Intermediate`](https://www.sefism.com/roadmaps/competitive-programming/intermediate/) [`Advanced`](https://www.sefism.com/roadmaps/competitive-programming/advanced/) | 10 |
 | **[Linux, terminal and Git](https://www.sefism.com/roadmaps/dev-tools/)** | Shell, Git, SSH and your dev setup | [`Windows`](https://www.sefism.com/roadmaps/dev-tools/) [`macOS`](https://www.sefism.com/roadmaps/dev-tools/macos/) [`Linux`](https://www.sefism.com/roadmaps/dev-tools/linux/) | 8 |
 
+#### Languages
+
+<sub>Go deep in one programming language.</sub>
+
+| Roadmap | Covers | Choose your path | Stages |
+| :-- | :-- | :-- | :-: |
+| **[JavaScript](https://www.sefism.com/roadmaps/javascript/)** | The language of the web, browser to Node.js | One path | 10 |
+| **[TypeScript](https://www.sefism.com/roadmaps/typescript/)** | Types for JavaScript, from basics to generics | One path | 9 |
+| **[Python](https://www.sefism.com/roadmaps/python/)** | Clean code, the standard library and packaging | One path | 10 |
+| **[Java](https://www.sefism.com/roadmaps/java/)** | Modern Java, collections, streams and the JVM | One path | 10 |
+| **[C#](https://www.sefism.com/roadmaps/csharp/)** | Modern C#, LINQ, async and the .NET runtime | One path | 9 |
+| **[C++](https://www.sefism.com/roadmaps/cpp/)** | Modern C++, memory, the STL and CMake | One path | 9 |
+| **[Go](https://www.sefism.com/roadmaps/go/)** | Simple code, goroutines and fast services | One path | 10 |
+| **[Swift](https://www.sefism.com/roadmaps/swift/)** | The Swift language, concurrency and SwiftUI | One path | 9 |
+| **[Kotlin](https://www.sefism.com/roadmaps/kotlin/)** | Null safety, coroutines and Android-ready code | One path | 9 |
+| **[Dart](https://www.sefism.com/roadmaps/dart/)** | Sound null safety, async and the road to Flutter | One path | 10 |
+| **[Rust](https://www.sefism.com/roadmaps/rust/)** | Ownership, borrowing and fearless concurrency | One path | 10 |
+| **[PHP](https://www.sefism.com/roadmaps/php/)** | Modern PHP 8, Composer and secure web code | One path | 10 |
+
 #### Build products
 
 <sub>Ship real apps for the web and phones.</sub>
@@ -234,6 +253,24 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **[.NET developer](https://www.sefism.com/roadmaps/dotnet/)** | C#, ASP.NET Core, EF Core, production-ready APIs | [`Web API`](https://www.sefism.com/roadmaps/dotnet/) [`Full stack with Angular`](https://www.sefism.com/roadmaps/dotnet/angular/) [`Full stack with React`](https://www.sefism.com/roadmaps/dotnet/react/) [`Blazor`](https://www.sefism.com/roadmaps/dotnet/blazor/) | 10 |
 | **[Choosing the right database](https://www.sefism.com/roadmaps/choosing-databases/)** | SQL, document, cache, search, vector and more | One path | 9 |
 | **[Choosing an LLM and AI stack](https://www.sefism.com/roadmaps/choosing-llms/)** | Models, hosting and tools for your use case | One path | 9 |
+
+#### Frameworks
+
+<sub>Master one framework, from first app to production.</sub>
+
+| Roadmap | Covers | Choose your path | Stages |
+| :-- | :-- | :-- | :-: |
+| **[React](https://www.sefism.com/roadmaps/react/)** | Components, hooks, state and data fetching | One path | 10 |
+| **[Next.js](https://www.sefism.com/roadmaps/nextjs/)** | App Router, Server Components and deploying | One path | 10 |
+| **[Vue](https://www.sefism.com/roadmaps/vue/)** | Composition API, Pinia, Vue Router and Nuxt | One path | 10 |
+| **[Angular](https://www.sefism.com/roadmaps/angular/)** | Standalone components, signals and RxJS | One path | 10 |
+| **[Node.js](https://www.sefism.com/roadmaps/nodejs/)** | Event loop, Express and production APIs | One path | 10 |
+| **[Django](https://www.sefism.com/roadmaps/django/)** | Models, admin, auth and Django REST Framework | One path | 10 |
+| **[FastAPI](https://www.sefism.com/roadmaps/fastapi/)** | Typed Python APIs with Pydantic and async | One path | 10 |
+| **[Spring Boot](https://www.sefism.com/roadmaps/spring-boot/)** | Spring, JPA, security and production services | One path | 10 |
+| **[Laravel](https://www.sefism.com/roadmaps/laravel/)** | Eloquent, Blade, queues and testing | One path | 10 |
+| **[Flutter](https://www.sefism.com/roadmaps/flutter/)** | Widgets, state, navigation and the app stores | One path | 10 |
+| **[React Native](https://www.sefism.com/roadmaps/react-native/)** | Expo, native features and store releases | One path | 10 |
 
 #### Specialise
 
@@ -307,7 +344,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **[Focus, habits and time](https://www.sefism.com/roadmaps/focus-habits/)** | Procrastination, routines and your phone | One path | 7 |
 
 > [!NOTE]
-> Every roadmap has a public page on [sefism.com/roadmaps/](https://www.sefism.com/roadmaps/) with the first stages open and the rest listed. Following one adds the full plan to your dashboard: your first roadmap is free, and each one after that is 3 credits. [Create an account](https://www.sefism.com/auth/signup/) to start.
+> Every roadmap has a public page on [sefism.com/roadmaps/](https://www.sefism.com/roadmaps/) with the first stages open and the rest listed. Following one adds the full plan to your dashboard for 3 credits, and you start with 15. [Create an account](https://www.sefism.com/auth/signup/) to start.
 
 **[Every roadmap's stages, concepts and outcomes →](roadmaps.md)**
 
@@ -315,7 +352,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Cheat sheets
 
-76 cheat sheets, one for each roadmap. Each puts the key concepts of a topic on a few pages, with code and the common mistakes. Sheets with a language or framework choice come in one edition per option.
+98 cheat sheets, one for each roadmap. Each puts the key concepts of a topic on a few pages, with code and the common mistakes. Sheets with a language or framework choice come in one edition per option.
 
 | Cheat sheet | For | Editions | Chapters | Concepts |
 | :-- | :-- | :-- | :-: | :-: |
@@ -330,8 +367,19 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **[Programming foundations](https://www.sefism.com/cheatsheets/programming/)** | learners | [`Python`](https://www.sefism.com/cheatsheets/programming/) [`JavaScript`](https://www.sefism.com/cheatsheets/programming/javascript/) [`Java`](https://www.sefism.com/cheatsheets/programming/java/) [`C++`](https://www.sefism.com/cheatsheets/programming/cpp/) [`C#`](https://www.sefism.com/cheatsheets/programming/csharp/) | 8 | 77 |
 | **[Software design and clean code](https://www.sefism.com/cheatsheets/software-design/)** | developers | [`Java`](https://www.sefism.com/cheatsheets/software-design/) [`Python`](https://www.sefism.com/cheatsheets/software-design/python/) [`TypeScript`](https://www.sefism.com/cheatsheets/software-design/typescript/) [`C#`](https://www.sefism.com/cheatsheets/software-design/csharp/) | 10 | 73 |
 | **[SQL and databases](https://www.sefism.com/cheatsheets/sql-databases/)** | developers | [`PostgreSQL`](https://www.sefism.com/cheatsheets/sql-databases/) [`MySQL`](https://www.sefism.com/cheatsheets/sql-databases/mysql/) [`SQL Server`](https://www.sefism.com/cheatsheets/sql-databases/sql-server/) | 9 | 77 |
-| **[TypeScript](https://www.sefism.com/cheatsheets/typescript/)** | developers | One edition | 9 | 60 |
 | **[University to job-ready](https://www.sefism.com/cheatsheets/job-ready/)** | students | [`First or second year`](https://www.sefism.com/cheatsheets/job-ready/) [`Third year`](https://www.sefism.com/cheatsheets/job-ready/middle/) [`Final year or graduated`](https://www.sefism.com/cheatsheets/job-ready/final/) | 9 | 73 |
+| **[C#](https://www.sefism.com/cheatsheets/csharp/)** | developers | One edition | 9 | 73 |
+| **[C++](https://www.sefism.com/cheatsheets/cpp/)** | developers | One edition | 10 | 80 |
+| **[Dart](https://www.sefism.com/cheatsheets/dart/)** | developers | One edition | 11 | 80 |
+| **[Go](https://www.sefism.com/cheatsheets/go/)** | developers | One edition | 11 | 84 |
+| **[Java](https://www.sefism.com/cheatsheets/java/)** | developers | One edition | 10 | 80 |
+| **[JavaScript](https://www.sefism.com/cheatsheets/javascript/)** | developers | One edition | 10 | 80 |
+| **[Kotlin](https://www.sefism.com/cheatsheets/kotlin/)** | developers | One edition | 10 | 80 |
+| **[PHP](https://www.sefism.com/cheatsheets/php/)** | developers | One edition | 11 | 85 |
+| **[Python](https://www.sefism.com/cheatsheets/python/)** | developers | One edition | 10 | 80 |
+| **[Rust](https://www.sefism.com/cheatsheets/rust/)** | developers | One edition | 10 | 82 |
+| **[Swift](https://www.sefism.com/cheatsheets/swift/)** | developers | One edition | 10 | 81 |
+| **[TypeScript](https://www.sefism.com/cheatsheets/typescript/)** | developers | One edition | 10 | 80 |
 | **[.NET developer](https://www.sefism.com/cheatsheets/dotnet/)** | .NET developers | [`Web API`](https://www.sefism.com/cheatsheets/dotnet/) [`Full stack with Angular`](https://www.sefism.com/cheatsheets/dotnet/angular/) [`Full stack with React`](https://www.sefism.com/cheatsheets/dotnet/react/) [`Blazor`](https://www.sefism.com/cheatsheets/dotnet/blazor/) | 10 | 79 |
 | **[Backend development](https://www.sefism.com/cheatsheets/backend/)** | developers | [`Node.js`](https://www.sefism.com/cheatsheets/backend/) [`Python`](https://www.sefism.com/cheatsheets/backend/python/) [`Java`](https://www.sefism.com/cheatsheets/backend/java/) [`C#`](https://www.sefism.com/cheatsheets/backend/csharp/) [`Go`](https://www.sefism.com/cheatsheets/backend/go/) [`PHP`](https://www.sefism.com/cheatsheets/backend/php/) [`Rust`](https://www.sefism.com/cheatsheets/backend/rust/) | 8 | 78 |
 | **[Choosing an LLM and AI stack](https://www.sefism.com/cheatsheets/choosing-llms/)** | AI builders | One edition | 10 | 75 |
@@ -345,6 +393,17 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **[Prompt Engineering](https://www.sefism.com/cheatsheets/prompt-engineering/)** | developers and students | One edition | 8 | 55 |
 | **[UI/UX design](https://www.sefism.com/cheatsheets/ui-ux/)** | designers and developers | [`Product designer`](https://www.sefism.com/cheatsheets/ui-ux/) [`Developer who designs`](https://www.sefism.com/cheatsheets/ui-ux/developer/) | 7 | 79 |
 | **[WordPress and Shopify](https://www.sefism.com/cheatsheets/cms-sites/)** | site builders | [`WordPress`](https://www.sefism.com/cheatsheets/cms-sites/) [`Shopify`](https://www.sefism.com/cheatsheets/cms-sites/shopify/) [`Webflow`](https://www.sefism.com/cheatsheets/cms-sites/webflow/) | 8 | 60 |
+| **[Angular](https://www.sefism.com/cheatsheets/angular/)** | developers | One edition | 10 | 84 |
+| **[Django](https://www.sefism.com/cheatsheets/django/)** | developers | One edition | 10 | 80 |
+| **[FastAPI](https://www.sefism.com/cheatsheets/fastapi/)** | developers | One edition | 10 | 80 |
+| **[Flutter](https://www.sefism.com/cheatsheets/flutter/)** | developers | One edition | 10 | 80 |
+| **[Laravel](https://www.sefism.com/cheatsheets/laravel/)** | developers | One edition | 10 | 79 |
+| **[Next.js](https://www.sefism.com/cheatsheets/nextjs/)** | developers | One edition | 11 | 85 |
+| **[Node.js](https://www.sefism.com/cheatsheets/nodejs/)** | developers | One edition | 10 | 85 |
+| **[React](https://www.sefism.com/cheatsheets/react/)** | developers | One edition | 10 | 84 |
+| **[React Native](https://www.sefism.com/cheatsheets/react-native/)** | developers | One edition | 10 | 78 |
+| **[Spring Boot](https://www.sefism.com/cheatsheets/spring-boot/)** | developers | One edition | 10 | 83 |
+| **[Vue](https://www.sefism.com/cheatsheets/vue/)** | developers | One edition | 10 | 80 |
 | **[AI agents and MCP](https://www.sefism.com/cheatsheets/ai-agents/)** | AI builders | [`Python`](https://www.sefism.com/cheatsheets/ai-agents/) [`TypeScript`](https://www.sefism.com/cheatsheets/ai-agents/typescript/) | 10 | 74 |
 | **[AI engineering](https://www.sefism.com/cheatsheets/ai-engineering/)** | developers | [`Python`](https://www.sefism.com/cheatsheets/ai-engineering/) [`TypeScript`](https://www.sefism.com/cheatsheets/ai-engineering/typescript/) | 9 | 70 |
 | **[AI evals](https://www.sefism.com/cheatsheets/ai-evals/)** | developers building with LLMs | One edition | 10 | 67 |
@@ -405,10 +464,10 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Career questions
 
-223 real questions developers ask, each with a written answer. Anonymised: no names, universities or employers. Most asked first.
+290 real questions developers ask, each with a written answer. Anonymised: no names, universities or employers. Most asked first.
 
 <details open>
-<summary><b>Starting out</b> &nbsp;<sub>40 questions · Students and fresh graduates working out the first step.</sub></summary>
+<summary><b>Starting out</b> &nbsp;<sub>43 questions · Students and fresh graduates working out the first step.</sub></summary>
 
 - [Everyone around me has internships, GitHub projects and achievements, and I have almost nothing. What should I do?](https://www.sefism.com/questions/everyone-has-internships-and-projects-and-i-have-almost-nothing/)
 - [Fiverr or Upwork: which is better for a beginner freelancer?](https://www.sefism.com/questions/fiverr-or-upwork-for-beginners/)
@@ -432,6 +491,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Should I do a CS degree, a bootcamp or teach myself to code?](https://www.sefism.com/questions/cs-degree-vs-bootcamp-vs-self-taught/)
 - [Should I focus on getting good grades or on building real-world skills?](https://www.sefism.com/questions/should-i-focus-on-grades-or-real-world-skills/)
 - [Which is better for a career: BSCS, BSSE or BS AI?](https://www.sefism.com/questions/bscs-vs-bsse-vs-bs-ai/)
+- [BSCS or BSIT: which is better for a software job in Pakistan?](https://www.sefism.com/questions/bscs-or-bsit-which-is-better-for-a-software-job/)
 - [How do I build a developer portfolio as a beginner with nothing to show?](https://www.sefism.com/questions/how-to-build-a-developer-portfolio-as-a-beginner/)
 - [How do I choose between a software house and a product company for my first job?](https://www.sefism.com/questions/software-house-or-product-company-for-first-job/)
 - [My university teaches outdated technologies. How do I become job-ready without ignoring my degree?](https://www.sefism.com/questions/university-teaches-outdated-technologies-how-to-become-job-ready/)
@@ -440,6 +500,8 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [I have too many interests in tech. How do I choose one path without feeling like I am closing other doors?](https://www.sefism.com/questions/how-to-choose-one-path-when-you-have-too-many-interests-in-tech/)
 - [Should I learn TypeScript or Python first in 2026?](https://www.sefism.com/questions/should-i-learn-typescript-or-python-first/)
 - [Should I specialise early or stay a generalist while I am still a student?](https://www.sefism.com/questions/should-i-specialise-early-or-be-a-generalist-as-a-student/)
+- [What does an AI consultant do, and can a fresher become one?](https://www.sefism.com/questions/what-does-an-ai-consultant-do-and-can-a-fresher-become-one/)
+- [What should I do in winter break as a CS student?](https://www.sefism.com/questions/what-to-do-in-winter-break-as-a-cs-student/)
 - [Which final year project will actually help me get a job?](https://www.sefism.com/questions/which-final-year-project-helps-you-get-a-job/)
 - [How do I get into AI security as a student or junior engineer?](https://www.sefism.com/questions/how-to-get-into-ai-security/)
 - [I enjoy technology but hate competitive programming. Does that mean software engineering is not for me?](https://www.sefism.com/questions/i-enjoy-technology-but-hate-competitive-programming/)
@@ -454,7 +516,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Switching into tech</b> &nbsp;<sub>7 questions · Coming from another degree, another field, or a long break.</sub></summary>
+<summary><b>Switching into tech</b> &nbsp;<sub>8 questions · Coming from another degree, another field, or a long break.</sub></summary>
 
 - [Can I switch to software engineering at 30 with no degree?](https://www.sefism.com/questions/switch-to-software-engineering-at-30-with-no-degree/)
 - [How do I move from a non-CS engineering degree into software?](https://www.sefism.com/questions/non-cs-engineering-degree-into-software/)
@@ -462,12 +524,13 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I recover when I realise I chose the wrong career path?](https://www.sefism.com/questions/how-to-recover-after-choosing-the-wrong-career-path/)
 - [How do I switch from data analyst to data engineer?](https://www.sefism.com/questions/data-analyst-to-data-engineer/)
 - [Can I get into tech without a computer science degree?](https://www.sefism.com/questions/can-i-get-into-tech-without-a-computer-science-degree/)
+- [Is data center technician a good tech job without a CS degree?](https://www.sefism.com/questions/is-data-center-technician-a-good-tech-job-without-a-cs-degree/)
 - [How do I get back into software engineering after a long career break?](https://www.sefism.com/questions/how-to-return-to-software-engineering-after-a-career-break/)
 
 </details>
 
 <details>
-<summary><b>Job search</b> &nbsp;<sub>44 questions · Applications, shortlisting, technical rounds and remote work.</sub></summary>
+<summary><b>Job search</b> &nbsp;<sub>55 questions · Applications, shortlisting, technical rounds and remote work.</sub></summary>
 
 - [How do I get a job in Europe from Pakistan or India?](https://www.sefism.com/questions/how-to-get-a-tech-job-in-europe-from-pakistan-or-india/)
 - [How do I receive freelance payments in Pakistan?](https://www.sefism.com/questions/how-to-receive-freelance-payments-in-pakistan/)
@@ -476,35 +539,46 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I get a developer job with no experience when every job asks for experience?](https://www.sefism.com/questions/how-to-get-a-developer-job-with-no-experience/)
 - [Where are the junior developer jobs in 2026 if entry-level roles are shrinking?](https://www.sefism.com/questions/where-are-junior-developer-jobs-in-2026/)
 - [Can I go to Germany for work without IELTS?](https://www.sefism.com/questions/can-i-work-in-germany-without-ielts/)
+- [Do I need TypeScript to get a developer job?](https://www.sefism.com/questions/do-i-need-typescript-to-get-a-developer-job/)
 - [How do I answer "what are your salary expectations" for my first developer job in Pakistan?](https://www.sefism.com/questions/how-to-answer-salary-expectations-first-job-pakistan/)
 - [How do I find companies that sponsor visas for software engineers?](https://www.sefism.com/questions/how-to-find-companies-that-sponsor-visas/)
 - [How do I find remote internships that are real?](https://www.sefism.com/questions/how-to-find-real-remote-internships/)
 - [How do I get my first order on Fiverr?](https://www.sefism.com/questions/how-to-get-your-first-order-on-fiverr/)
+- [Is Python enough to get a job in 2026?](https://www.sefism.com/questions/is-python-enough-to-get-a-job-in-2026/)
 - [Can a fresher get a cloud engineering job, or do I need to start in support or DevOps first?](https://www.sefism.com/questions/can-a-fresher-get-a-cloud-engineer-job/)
 - [Can I get a software job in Germany without speaking German?](https://www.sefism.com/questions/software-job-in-germany-without-german/)
 - [How can I get a software engineering job abroad from Pakistan with visa sponsorship?](https://www.sefism.com/questions/how-to-get-a-software-job-abroad-from-pakistan/)
 - [How do I answer "tell me about yourself" in a software engineering interview?](https://www.sefism.com/questions/how-to-answer-tell-me-about-yourself-in-a-tech-interview/)
 - [How do I check if a job offer from abroad is a scam?](https://www.sefism.com/questions/how-to-check-if-a-job-offer-from-abroad-is-a-scam/)
 - [How many internships should I apply to before I hear back?](https://www.sefism.com/questions/how-many-internships-to-apply-to-before-hearing-back/)
+- [Is JavaScript enough to get a job in 2026?](https://www.sefism.com/questions/is-javascript-enough-to-get-a-job-in-2026/)
+- [Is Unity and C# enough to get a game developer job?](https://www.sefism.com/questions/is-unity-and-csharp-enough-to-get-a-game-developer-job/)
 - [How do I know when I am actually ready to apply for software engineering jobs?](https://www.sefism.com/questions/how-to-know-when-you-are-ready-to-apply-for-jobs/)
 - [How long does it take to get a first developer job after graduating or learning to code?](https://www.sefism.com/questions/how-long-does-it-take-to-find-a-first-developer-job/)
+- [Is FastAPI enough to get a backend job?](https://www.sefism.com/questions/is-fastapi-enough-to-get-a-backend-job/)
 - [When do summer internships open, and how early should I apply?](https://www.sefism.com/questions/when-do-summer-internships-open/)
+- [Can I use AI in a coding interview or online assessment?](https://www.sefism.com/questions/can-i-use-ai-in-a-coding-interview-or-online-assessment/)
 - [Do Gulf companies prefer hiring nationals over foreigners?](https://www.sefism.com/questions/do-gulf-companies-prefer-hiring-nationals/)
 - [How do I cold message recruiters and engineers on LinkedIn and ask for a referral without being ignored?](https://www.sefism.com/questions/how-to-cold-message-recruiters-and-ask-for-referrals-on-linkedin/)
 - [I failed an interview and now I am scared to apply again. How do I recover?](https://www.sefism.com/questions/how-to-recover-after-failing-a-technical-interview/)
+- [Is an Upwork recruiter on WhatsApp or Telegram a scam?](https://www.sefism.com/questions/is-an-upwork-recruiter-on-whatsapp-or-telegram-a-scam/)
 - [Should I take the first job I get, or wait for a role closer to the career I actually want?](https://www.sefism.com/questions/should-i-take-the-first-job-offer-or-wait-for-the-right-role/)
 - [What should I do if my job offer's joining date keeps getting delayed?](https://www.sefism.com/questions/job-offer-joining-date-keeps-getting-delayed/)
 - [Why is my resume not getting shortlisted for software engineering roles?](https://www.sefism.com/questions/why-is-my-resume-not-getting-shortlisted/)
+- [How do I get a data analyst internship with no experience?](https://www.sefism.com/questions/how-to-get-a-data-analyst-internship-with-no-experience/)
 - [How do I get paid from Upwork in Nigeria or Egypt?](https://www.sefism.com/questions/how-to-get-paid-from-upwork-in-nigeria-or-egypt/)
 - [How do off-campus drives work, and are they worth it?](https://www.sefism.com/questions/how-off-campus-drives-work/)
 - [How many jobs should I apply to per day as a junior developer?](https://www.sefism.com/questions/how-many-jobs-should-i-apply-to-per-day/)
 - [I am a fresh graduate applying everywhere and hearing nothing back. What am I doing wrong?](https://www.sefism.com/questions/applying-to-jobs-as-a-fresh-graduate-and-hearing-nothing-back/)
 - [How do I get a cybersecurity job in Saudi Arabia?](https://www.sefism.com/questions/cybersecurity-jobs-in-saudi-arabia/)
+- [How do I get a software job in Saudi Arabia from Pakistan or Egypt?](https://www.sefism.com/questions/how-to-get-a-software-job-in-saudi-arabia-from-pakistan-or-egypt/)
 - [I get interviews but keep failing the technical round. How do I fix that?](https://www.sefism.com/questions/i-get-interviews-but-keep-failing-the-technical-round/)
 - [Is an unpaid internship worth it?](https://www.sefism.com/questions/is-an-unpaid-internship-worth-it/)
+- [Where can I find embedded systems and IoT internships in Pakistan?](https://www.sefism.com/questions/where-to-find-embedded-and-iot-internships-in-pakistan/)
 - [Are there good tech jobs in tier-2 cities in India?](https://www.sefism.com/questions/tech-jobs-in-tier-2-cities-in-india/)
 - [Can I get a junior backend job with Rust, or should I learn it as a second language?](https://www.sefism.com/questions/can-i-get-a-junior-backend-job-with-rust/)
 - [Can I get a remote data engineering job from Africa?](https://www.sefism.com/questions/remote-data-engineering-jobs-from-africa/)
+- [Government IT job or software house in Pakistan: which is better?](https://www.sefism.com/questions/government-it-job-or-software-house-in-pakistan/)
 - [How do I approach a take-home coding assignment for a job interview?](https://www.sefism.com/questions/how-to-approach-a-take-home-coding-assignment/)
 - [How important is the company name on my first software engineering job?](https://www.sefism.com/questions/how-important-is-the-company-name-on-your-first-job/)
 - [Should I join a trainee program or a direct junior role?](https://www.sefism.com/questions/trainee-program-or-direct-junior-role/)
@@ -517,16 +591,25 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Learning and skills</b> &nbsp;<sub>52 questions · What to learn, in what order, and how to learn it properly.</sub></summary>
+<summary><b>Learning and skills</b> &nbsp;<sub>98 questions · What to learn, in what order, and how to learn it properly.</sub></summary>
 
+- [Is React still worth learning in 2026?](https://www.sefism.com/questions/is-react-still-worth-learning-in-2026/)
 - [Which AI tools do employers expect junior developers to know in 2026?](https://www.sefism.com/questions/which-ai-tools-should-junior-developers-know-in-2026/)
+- [Do I need a Mac to learn Swift and iOS development?](https://www.sefism.com/questions/do-i-need-a-mac-to-learn-swift-and-ios-development/)
+- [How long does it take to learn C#?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-csharp/)
 - [I understand tutorials but cannot build anything myself. Why does coding feel so different when I am alone?](https://www.sefism.com/questions/can-follow-tutorials-but-cannot-build-anything-alone/)
 - [Is DSA still worth learning when AI can write code?](https://www.sefism.com/questions/is-dsa-still-worth-learning-with-ai/)
+- [Is Flutter worth learning in 2026 for a job?](https://www.sefism.com/questions/is-flutter-worth-learning-in-2026/)
+- [Is Java worth learning in 2026?](https://www.sefism.com/questions/is-java-worth-learning-in-2026/)
+- [Is Node.js still worth learning for backend in 2026?](https://www.sefism.com/questions/is-nodejs-worth-learning-for-backend-in-2026/)
 - [Should I learn Python or JavaScript first?](https://www.sefism.com/questions/should-i-learn-python-or-javascript-first/)
 - [How do I know if code written by an AI tool is actually correct?](https://www.sefism.com/questions/how-to-check-if-ai-generated-code-is-correct/)
 - [How do I use AI to become a better engineer instead of becoming dependent on it?](https://www.sefism.com/questions/how-to-use-ai-to-become-a-better-engineer/)
 - [How many hours a day should I code to become a software engineer?](https://www.sefism.com/questions/how-many-hours-a-day-should-i-code/)
 - [How many LeetCode problems are enough, and how do I practise them properly?](https://www.sefism.com/questions/how-many-leetcode-problems-are-enough/)
+- [Is C++ worth learning in 2026?](https://www.sefism.com/questions/is-cpp-worth-learning-in-2026/)
+- [Is Go worth learning in 2026?](https://www.sefism.com/questions/is-go-worth-learning-in-2026/)
+- [Is Kotlin worth learning in 2026?](https://www.sefism.com/questions/is-kotlin-worth-learning-in-2026/)
 - [My machine learning projects never leave a Jupyter notebook. How do I learn to deploy a model?](https://www.sefism.com/questions/how-to-deploy-a-machine-learning-model-from-a-notebook/)
 - [Should I start embedded systems with Arduino, ESP32, STM32 or Raspberry Pi?](https://www.sefism.com/questions/arduino-esp32-stm32-or-raspberry-pi-which-board-to-start-with/)
 - [Should I use PostgreSQL or MongoDB for my project?](https://www.sefism.com/questions/postgres-or-mongodb-for-my-project/)
@@ -536,46 +619,83 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I learn low level design and design patterns as a student?](https://www.sefism.com/questions/how-to-learn-low-level-design-and-design-patterns/)
 - [How do I start competitive programming, and what should I learn at each Codeforces rating?](https://www.sefism.com/questions/how-to-start-competitive-programming-and-what-to-learn-at-each-rating/)
 - [How do I start learning AI agents as a software engineer?](https://www.sefism.com/questions/how-to-start-learning-ai-agents/)
+- [How much JavaScript do I need before learning React?](https://www.sefism.com/questions/how-much-javascript-do-i-need-before-learning-react/)
 - [I am constantly studying but feel like I am making no progress. How can I tell whether I am actually improving?](https://www.sefism.com/questions/how-to-tell-if-you-are-actually-improving-as-a-programmer/)
 - [I keep changing the technology I want to learn. How do I finally commit to one path?](https://www.sefism.com/questions/how-to-stop-switching-technologies-and-commit-to-one-path/)
 - [Is a DigiSkills course enough to start freelancing?](https://www.sefism.com/questions/is-digiskills-enough-to-start-freelancing/)
+- [Is Angular worth learning in 2026?](https://www.sefism.com/questions/is-angular-worth-learning-in-2026/)
+- [Is Django worth learning in 2026?](https://www.sefism.com/questions/is-django-worth-learning-in-2026/)
+- [Is Next.js worth learning in 2026?](https://www.sefism.com/questions/is-nextjs-worth-learning-in-2026/)
+- [Is Rust worth learning in 2026?](https://www.sefism.com/questions/is-rust-worth-learning-in-2026/)
+- [Is Swift worth learning in 2026?](https://www.sefism.com/questions/is-swift-worth-learning-in-2026/)
+- [PHP or Node.js for my first backend job?](https://www.sefism.com/questions/php-or-nodejs-for-my-first-backend-job/)
+- [Should I learn Dart before Flutter, or learn both together?](https://www.sefism.com/questions/should-i-learn-dart-before-flutter/)
 - [What is the best way to learn coding for free?](https://www.sefism.com/questions/best-way-to-learn-coding-for-free/)
 - [When should I stop taking courses and start building things?](https://www.sefism.com/questions/when-to-stop-taking-courses-and-start-building/)
 - [Do I need Docker and Kubernetes as a junior developer?](https://www.sefism.com/questions/do-junior-developers-need-docker-and-kubernetes/)
 - [How do I learn system design as a student or junior developer?](https://www.sefism.com/questions/how-to-learn-system-design-as-a-junior-developer/)
+- [How long does it take to learn Spring Boot well enough for a job?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-spring-boot-for-a-job/)
+- [Riverpod or Bloc: which Flutter state management should I learn first?](https://www.sefism.com/questions/riverpod-or-bloc-which-flutter-state-management-should-i-learn/)
 - [Should I use Firebase or Supabase for my app?](https://www.sefism.com/questions/firebase-or-supabase/)
 - [Are certifications like AWS or Google Cloud worth it for getting a tech job?](https://www.sefism.com/questions/are-certifications-like-aws-and-google-cloud-worth-it/)
 - [Do I need a vector database for my AI project?](https://www.sefism.com/questions/do-i-need-a-vector-database/)
 - [How do I learn to read a large codebase when I can handle small projects but get lost in real ones?](https://www.sefism.com/questions/how-to-read-and-understand-a-large-codebase/)
 - [How do I practise on AWS, Azure or Google Cloud without getting a surprise bill?](https://www.sefism.com/questions/how-do-i-practise-aws-azure-or-google-cloud-without-a-surprise-bill/)
 - [How do I start DSA when I cannot solve problems and never know which approach to use?](https://www.sefism.com/questions/how-to-start-dsa-when-you-cannot-solve-problems/)
+- [How long does it take to learn Python?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-python/)
 - [Is .NET worth learning in 2026?](https://www.sefism.com/questions/is-dotnet-worth-learning-in-2026/)
 - [Is CCNA still worth it for a fresh graduate?](https://www.sefism.com/questions/is-ccna-still-worth-it-for-a-fresh-graduate/)
+- [Is React Native worth learning in 2026?](https://www.sefism.com/questions/is-react-native-worth-learning-in-2026/)
 - [Should I learn AI and machine learning, or become a strong software engineer first?](https://www.sefism.com/questions/should-i-learn-ai-ml-or-software-engineering-first/)
 - [Should I learn LangGraph, CrewAI or the OpenAI Agents SDK first, or build AI agents without a framework?](https://www.sefism.com/questions/should-i-learn-an-agent-framework-or-build-agents-from-scratch/)
+- [Should I learn plain PHP before Laravel?](https://www.sefism.com/questions/should-i-learn-plain-php-before-laravel/)
+- [Should I use C++ or Python for DSA and LeetCode?](https://www.sefism.com/questions/should-i-use-cpp-or-python-for-dsa/)
 - [What is vibe coding, and can it get me a job?](https://www.sefism.com/questions/what-is-vibe-coding-and-can-it-get-me-a-job/)
 - [How can students benefit from Pakistan's National AI Policy?](https://www.sefism.com/questions/how-to-benefit-from-pakistans-national-ai-policy/)
 - [How do I choose which LLM to use for my project?](https://www.sefism.com/questions/how-to-choose-an-llm-for-my-project/)
 - [How do I get better at debugging instead of immediately asking AI or another developer?](https://www.sefism.com/questions/how-to-get-better-at-debugging-without-asking-ai-first/)
+- [How do I get better at JavaScript after learning the basics?](https://www.sefism.com/questions/how-to-get-better-at-javascript-after-the-basics/)
 - [How do I learn Git and GitHub properly instead of just copying commands?](https://www.sefism.com/questions/how-to-learn-git-and-github-properly/)
+- [How long does it take to learn Django well enough to get a job?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-django-for-a-job/)
+- [How long does it take to learn Go?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-go/)
+- [How much of my code should AI write as a junior developer?](https://www.sefism.com/questions/how-much-of-my-code-should-ai-write-as-a-junior-developer/)
 - [I can build projects with AI, but I do not understand everything it generates. Am I actually learning?](https://www.sefism.com/questions/am-i-learning-if-i-do-not-understand-ai-generated-code/)
+- [Is Dart worth learning in 2026, or is it only useful for Flutter?](https://www.sefism.com/questions/is-dart-worth-learning-in-2026/)
+- [Is Vue worth learning in 2026?](https://www.sefism.com/questions/is-vue-worth-learning-in-2026/)
+- [Should I learn Express or NestJS for my first Node.js backend job?](https://www.sefism.com/questions/express-or-nestjs-for-first-nodejs-backend-job/)
+- [Should I learn FastAPI in 2026?](https://www.sefism.com/questions/should-i-learn-fastapi-in-2026/)
 - [Should I learn Python or R for data science?](https://www.sefism.com/questions/should-i-learn-python-or-r-for-data-science/)
 - [What is MCP, and do I need to learn it?](https://www.sefism.com/questions/what-is-mcp-and-do-i-need-to-learn-it/)
+- [Which Java version should I learn in 2026: 8, 17, 21 or 25?](https://www.sefism.com/questions/which-java-version-should-i-learn-in-2026/)
 - [Can I learn programming with an old laptop or slow internet?](https://www.sefism.com/questions/how-to-learn-programming-with-a-weak-laptop-or-slow-internet/)
 - [Everyone talks about agents, RAG, MCP and LLMs. How do I know what is actually worth learning?](https://www.sefism.com/questions/which-ai-topics-are-worth-learning-agents-rag-mcp-llms/)
+- [Flask or FastAPI: which should I learn in 2026?](https://www.sefism.com/questions/flask-or-fastapi-which-should-i-learn/)
+- [How do I get better at Python after learning the basics?](https://www.sefism.com/questions/how-to-get-better-at-python-after-learning-the-basics/)
 - [How do I learn system design for AI applications?](https://www.sefism.com/questions/how-to-learn-system-design-for-ai-applications/)
+- [Is Kotlin only for Android, or can I use it for backend too?](https://www.sefism.com/questions/is-kotlin-only-for-android/)
+- [My university taught old PHP. How do I learn modern PHP?](https://www.sefism.com/questions/how-to-learn-modern-php-after-old-university-php/)
+- [Should I learn Spring or Spring Boot first?](https://www.sefism.com/questions/should-i-learn-spring-or-spring-boot-first/)
+- [Why is Rust so hard to learn, and how do I get past the borrow checker?](https://www.sefism.com/questions/why-is-rust-so-hard-to-learn/)
+- [Can I deploy Next.js without Vercel?](https://www.sefism.com/questions/can-i-deploy-nextjs-without-vercel/)
+- [Do I need to learn RxJS for Angular in 2026?](https://www.sefism.com/questions/do-i-need-to-learn-rxjs-for-angular-in-2026/)
+- [How do I move from React web development to React Native?](https://www.sefism.com/questions/how-to-move-from-react-web-to-react-native/)
 - [How do I prove my AI agent project actually works before I show it to anyone?](https://www.sefism.com/questions/how-to-prove-an-ai-agent-project-works/)
 - [How do I take notes and actually remember what I learn in programming?](https://www.sefism.com/questions/how-to-take-notes-and-remember-what-you-learn-in-programming/)
+- [How long does it take to learn TypeScript if I already know JavaScript?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-typescript-if-i-know-javascript/)
 - [Is ICPC worth it if my university team will probably never reach the World Finals?](https://www.sefism.com/questions/is-icpc-worth-it-if-you-will-not-reach-world-finals/)
+- [Livewire or Inertia for a Laravel app?](https://www.sefism.com/questions/livewire-or-inertia-for-a-laravel-app/)
 - [Should I learn Rust or Go in 2026?](https://www.sefism.com/questions/should-i-learn-rust-or-go/)
+- [Can I run a coding AI model on my own laptop?](https://www.sefism.com/questions/can-i-run-a-coding-ai-model-on-my-own-laptop/)
+- [Should I learn Nuxt after Vue, or is Vue enough?](https://www.sefism.com/questions/should-i-learn-nuxt-after-vue/)
 - [What is platform engineering, and how is it different from DevOps?](https://www.sefism.com/questions/platform-engineering-vs-devops/)
 - [Is it bad that I rely on ChatGPT or Cursor and cannot write code from scratch?](https://www.sefism.com/questions/is-it-bad-to-rely-on-chatgpt-or-cursor-to-write-code/)
+- [What is AI agent sandboxing, and do I need to learn it?](https://www.sefism.com/questions/what-is-ai-agent-sandboxing-and-do-i-need-to-learn-it/)
 - [What should I learn to become a web developer, and in what order?](https://www.sefism.com/questions/what-to-learn-to-become-a-web-developer-and-in-what-order/)
 
 </details>
 
 <details>
-<summary><b>Career growth</b> &nbsp;<sub>54 questions · Changing direction, changing companies, and what comes next.</sub></summary>
+<summary><b>Career growth</b> &nbsp;<sub>60 questions · Changing direction, changing companies, and what comes next.</sub></summary>
 
 - [Is a UK master's still worth it in 2026?](https://www.sefism.com/questions/is-a-uk-masters-worth-it-in-2026/)
 - [Which freelance skills is AI replacing, and what should I switch to?](https://www.sefism.com/questions/which-freelance-skills-is-ai-replacing/)
@@ -589,6 +709,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Should I do a master's abroad or get work experience first?](https://www.sefism.com/questions/should-i-do-a-masters-abroad-or-get-work-experience-first/)
 - [How do I ask for a raise as a software engineer?](https://www.sefism.com/questions/how-to-ask-for-a-raise-as-a-software-engineer/)
 - [How do I become an MLOps engineer?](https://www.sefism.com/questions/how-to-become-an-mlops-engineer/)
+- [How do I get a job at Google or Microsoft from Pakistan?](https://www.sefism.com/questions/how-to-get-a-job-at-google-or-microsoft-from-pakistan/)
 - [How do I go from mid-level to senior software engineer?](https://www.sefism.com/questions/how-to-go-from-mid-level-to-senior-software-engineer/)
 - [How do I learn to write clean code as a junior developer?](https://www.sefism.com/questions/how-to-learn-to-write-clean-code-as-a-junior-developer/)
 - [Is data annotation a real career or just gig work?](https://www.sefism.com/questions/is-data-annotation-a-real-career/)
@@ -599,15 +720,18 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I move into AI engineering, data science or DevOps?](https://www.sefism.com/questions/how-to-move-into-ai-data-science-or-devops/)
 - [How do I survive my first 90 days in a new developer job?](https://www.sefism.com/questions/first-90-days-in-a-new-developer-job/)
 - [What is the difference between an SDE 1 and SDE 2?](https://www.sefism.com/questions/sde-1-vs-sde-2/)
+- [Will OPT really cost $70,000? What the DHS fee proposal means for students](https://www.sefism.com/questions/will-opt-cost-70000-dhs-fee-proposal/)
 - [I was laid off from my developer job. What should I do now?](https://www.sefism.com/questions/laid-off-as-a-software-engineer-what-to-do-next/)
 - [Is a sales engineer or solutions engineer job a step down for a software engineer?](https://www.sefism.com/questions/is-sales-engineer-or-solutions-engineer-a-step-down-from-software-engineering/)
 - [Is it better to work abroad or work remotely from home?](https://www.sefism.com/questions/work-abroad-or-work-remotely-from-home/)
 - [What does an AI evals engineer do?](https://www.sefism.com/questions/what-does-an-ai-evals-engineer-do/)
+- [AI agent engineer vs AI engineer: what is the difference?](https://www.sefism.com/questions/ai-agent-engineer-vs-ai-engineer/)
 - [How do I deal with a toxic manager or workplace as a developer?](https://www.sefism.com/questions/how-to-deal-with-a-toxic-manager-as-a-developer/)
 - [How do I get promoted faster in a GCC or large company?](https://www.sefism.com/questions/how-to-get-promoted-faster-in-a-large-company/)
 - [How do I move from a NOC job to a network engineer role?](https://www.sefism.com/questions/how-to-move-from-noc-to-network-engineer/)
 - [How do I move from DevOps to site reliability engineering?](https://www.sefism.com/questions/how-to-move-from-devops-to-site-reliability-engineering/)
 - [How do I move from QA to software development?](https://www.sefism.com/questions/how-to-move-from-qa-to-software-development/)
+- [How do I review a pull request written by an AI agent?](https://www.sefism.com/questions/how-to-review-a-pull-request-written-by-an-ai-agent/)
 - [I am quiet in meetings and rarely speak up. Will that hurt my software engineering career?](https://www.sefism.com/questions/will-being-quiet-in-meetings-hurt-my-engineering-career/)
 - [I started coding before AI became popular. Do I need to completely change my career plan now?](https://www.sefism.com/questions/do-i-need-to-change-my-career-plan-because-of-ai/)
 - [What does an AI governance job involve?](https://www.sefism.com/questions/what-does-an-ai-governance-job-involve/)
@@ -617,6 +741,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [I am technically strong but struggle to explain my ideas to other engineers. How do I improve?](https://www.sefism.com/questions/how-to-explain-technical-ideas-to-other-engineers/)
 - [I have years of experience as a developer but feel lost. What should I do next?](https://www.sefism.com/questions/experienced-developer-feeling-lost-about-what-to-do-next/)
 - [Should I become a tech lead or engineering manager, or stay an individual contributor?](https://www.sefism.com/questions/tech-lead-engineering-manager-or-individual-contributor/)
+- [What does a context engineer do, and is it a real job?](https://www.sefism.com/questions/what-does-a-context-engineer-do/)
 - [What does a forward deployed engineer do, and is it a good career?](https://www.sefism.com/questions/what-does-a-forward-deployed-engineer-do/)
 - [What does being a good software engineer actually mean beyond writing code?](https://www.sefism.com/questions/what-makes-a-good-software-engineer-beyond-writing-code/)
 - [What is FinOps, and is it a good career?](https://www.sefism.com/questions/what-is-finops-and-is-it-a-good-career/)
@@ -627,6 +752,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I negotiate a relocation package?](https://www.sefism.com/questions/how-to-negotiate-a-relocation-package/)
 - [How do I start thinking like an engineer instead of just completing assigned tasks?](https://www.sefism.com/questions/how-to-think-like-an-engineer-instead-of-just-completing-tasks/)
 - [How do I switch from a service-based company to a product-based company?](https://www.sefism.com/questions/how-to-switch-from-a-service-based-to-a-product-based-company/)
+- [What is an agent ops engineer, and how do I become one?](https://www.sefism.com/questions/what-is-an-agent-ops-engineer/)
 - [How do I contribute when I work with someone much more experienced who makes me afraid to speak up?](https://www.sefism.com/questions/afraid-to-contribute-around-a-much-more-experienced-teammate/)
 - [I made a mistake in production. Should I tell my manager immediately or try to fix it first?](https://www.sefism.com/questions/made-a-mistake-in-production-tell-your-manager-or-fix-it-first/)
 - [What should I do when I finish my assigned work but do not know what to do next?](https://www.sefism.com/questions/what-to-do-when-you-finish-your-work-and-do-not-know-what-next/)
@@ -672,20 +798,37 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Blog
 
-74 articles on AI engineering, software engineering and career growth.
+91 articles on AI engineering, software engineering and career growth.
 
 | Latest articles |
 | :-- |
-| **[Self-Awareness for Students: Strengths, Values and What You Want](https://www.sefism.com/blog/self-awareness-for-students-strengths-values-and-what-you-want/)**<br><sub>A practical guide to knowing your strengths, values and energy, separating what you want from what is expected, and using it to choose a degree, a…</sub> |
-| **[How to Stop Procrastinating as a Student: Methods That Work](https://www.sefism.com/blog/how-to-stop-procrastinating-as-a-student/)**<br><sub>Why procrastination is about feelings, not laziness, and the methods that help: tiny first steps, if-then plans, taming your phone, Pomodoro, a…</sub> |
-| **[How to Speak Confidently in Class and Meetings, Even in a Second Language](https://www.sefism.com/blog/how-to-speak-confidently-in-class-and-meetings/)**<br><sub>Practical steps for asking questions in class, giving presentations and speaking up in meetings, including when English is your second language…</sub> |
-| **[Impostor Syndrome for CS Students and Junior Developers: What Helps](https://www.sefism.com/blog/impostor-syndrome-cs-students-and-junior-developers/)**<br><sub>Why so many CS students and junior developers feel like frauds, what the research from Clance and Imes onwards says, how to tell impostor feelings…</sub> |
-| **[When Your Parents Want a Different Career for You: A Respectful Guide](https://www.sefism.com/blog/when-your-parents-want-a-different-career-for-you/)**<br><sub>Parents pushing medicine, engineering, CSS or a government job? How to understand their worries, prepare the conversation with evidence, find…</sub> |
-| **[Studying With No Support System: How to Build One From Scratch](https://www.sefism.com/blog/studying-with-no-support-system/)**<br><sub>For students who are first in their family at university, far from home, in a hostel or without a mentor: what the research says about loneliness…</sub> |
+| **[JavaScript or TypeScript First in 2026? An Honest Answer and a 16 Week Plan](https://www.sefism.com/blog/javascript-or-typescript-first/)**<br><sub>Should you learn JavaScript or TypeScript first in 2026? What TypeScript really is, what TypeScript 7 and Node.js type stripping changed, the case…</sub> |
+| **[Go vs Rust for Backend in 2026: Which Should You Use and Learn?](https://www.sefism.com/blog/go-vs-rust-for-backend-in-2026/)**<br><sub>Go vs Rust for backend services in 2026, compared on memory, concurrency, error handling, the web stack, tooling, performance, where each is used…</sub> |
+| **[React vs Vue vs Angular in 2026: Which Should You Learn?](https://www.sefism.com/blog/react-vs-vue-vs-angular-2026/)**<br><sub>An honest 2026 comparison of React 19, Vue 3 and Angular 22: how each one thinks, where the jobs are, learning curve, performance, what the…</sub> |
+| **[Swift vs Kotlin in 2026: Which Should You Learn First?](https://www.sefism.com/blog/swift-vs-kotlin-in-2026/)**<br><sub>Swift and Kotlin compared as of November 2026: how alike the two languages are, where they really differ on value types, memory, concurrency and…</sub> |
+| **[Flutter vs React Native in 2026: An Honest Comparison for Students and Developers](https://www.sefism.com/blog/flutter-vs-react-native-in-2026/)**<br><sub>Flutter or React Native in 2026? How each works, what changed recently (Flutter 3.47 and Dart 3.13, React Native 0.88 on the New Architecture)…</sub> |
+| **[C# vs C++ in 2026: Which Should You Learn for Games, Jobs and Performance?](https://www.sefism.com/blog/csharp-vs-cpp/)**<br><sub>C# or C++? An honest 2026 comparison of memory, performance, safety, games (Unity vs Unreal), jobs and learning curve, with code side by side, the…</sub> |
 
 <details>
-<summary><b>All 74 articles</b></summary>
+<summary><b>All 91 articles</b></summary>
 
+- [Is PHP Still Worth Learning in 2026? An Honest Look](https://www.sefism.com/blog/is-php-still-worth-learning-in-2026/)
+- [uv vs pip vs Poetry vs conda in 2026: Which Python Package Manager Should You Use?](https://www.sefism.com/blog/uv-vs-pip-vs-poetry/)
+- [How to Learn React in 2026: A Step by Step Path, and What to Skip](https://www.sefism.com/blog/how-to-learn-react-in-2026/)
+- [Spring Boot 3 to 4 Migration Guide: What Changed, Java 25 and How to Upgrade Safely](https://www.sefism.com/blog/spring-boot-3-to-4-migration-guide/)
+- [Next.js vs Express in 2026: Do You Need a Separate Node.js Backend?](https://www.sefism.com/blog/nextjs-vs-express-do-you-need-a-separate-backend/)
+- [Django vs FastAPI in 2026: Which Python Framework Should You Learn?](https://www.sefism.com/blog/django-vs-fastapi-2026/)
+- [Tech layoffs in November 2026: Canva, Squarespace, Block and what juniors should do](https://www.sefism.com/blog/tech-layoffs-november-2026/)
+- [Pakistan's $4.6B IT exports in FY26: what it means for students and freshers](https://www.sefism.com/blog/pakistan-it-exports-fy26-what-it-means-for-students/)
+- [Summer 2027 software engineering internships: what is open now and how to apply from Pakistan or India](https://www.sefism.com/blog/summer-2027-software-engineering-internships/)
+- [New tech job titles in 2026, and which ones are really hiring](https://www.sefism.com/blog/new-tech-job-titles-2026/)
+- [GitHub Octoverse 2026: AI agents now start 40% of pull requests. What should juniors learn?](https://www.sefism.com/blog/github-octoverse-2026-ai-agents-pull-requests/)
+- [Self-Awareness for Students: Strengths, Values and What You Want](https://www.sefism.com/blog/self-awareness-for-students-strengths-values-and-what-you-want/)
+- [How to Stop Procrastinating as a Student: Methods That Work](https://www.sefism.com/blog/how-to-stop-procrastinating-as-a-student/)
+- [How to Speak Confidently in Class and Meetings, Even in a Second Language](https://www.sefism.com/blog/how-to-speak-confidently-in-class-and-meetings/)
+- [Impostor Syndrome for CS Students and Junior Developers: What Helps](https://www.sefism.com/blog/impostor-syndrome-cs-students-and-junior-developers/)
+- [When Your Parents Want a Different Career for You: A Respectful Guide](https://www.sefism.com/blog/when-your-parents-want-a-different-career-for-you/)
+- [Studying With No Support System: How to Build One From Scratch](https://www.sefism.com/blog/studying-with-no-support-system/)
 - [Student Burnout: Signs, Recovery and When It Is More Than Burnout](https://www.sefism.com/blog/student-burnout-signs-and-recovery/)
 - [Feeling Low at University: Signs of Depression and How to Get Help](https://www.sefism.com/blog/feeling-low-at-university-signs-of-depression-and-getting-help/)
 - [How to Handle Rejection as a Student or Job Seeker](https://www.sefism.com/blog/how-to-handle-rejection-as-a-student-or-job-seeker/)
@@ -700,7 +843,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Most In-Demand Tech Skills in India in 2026, Backed by Hiring Data](https://www.sefism.com/blog/in-demand-tech-skills-in-india/)
 - [AI Automation Freelancing in Pakistan: What Clients Pay For (2026)](https://www.sefism.com/blog/ai-automation-freelancing-in-pakistan/)
 - [Germany Opportunity Card for Software Developers: A 2026 Guide](https://www.sefism.com/blog/germany-opportunity-card-software-developers/)
-- [H-1B Changes 2026: What International Students Should Do Now](https://www.sefism.com/blog/h1b-changes-for-international-students/)
+- [H-1B and OPT Changes 2026: What International Students Should Do Now](https://www.sefism.com/blog/h1b-changes-for-international-students/)
 - [Is Computer Science Still Worth It in 2026? What the US Data Says](https://www.sefism.com/blog/is-computer-science-worth-it/)
 - [How to Find a Mentor in Tech: A Practical Guide for 2026](https://www.sefism.com/blog/how-to-find-a-mentor-in-tech/)
 - [China's Youth Unemployment in 2026: What It Means for Tech Graduates](https://www.sefism.com/blog/china-youth-unemployment-and-tech-jobs/)
@@ -763,10 +906,10 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Final year project ideas
 
-413 project briefs with scope, difficulty, deliverables and a suggested stack. Open to everyone, and members can start a discussion on any idea to shape it into their own.
+472 project briefs with scope, difficulty, deliverables and a suggested stack. Open to everyone, and members can start a discussion on any idea to shape it into their own.
 
 <details>
-<summary><b>Web</b> &nbsp;<sub>75 ideas</sub></summary>
+<summary><b>Web</b> &nbsp;<sub>97 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -799,20 +942,29 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [AI System Inventory and Risk-Tier Register for Software Companies](https://www.sefism.com/fyp-ideas/ai-system-inventory-and-risk-tier-register-for-companies/) | Intermediate | `Next.js` `TypeScript` `PostgreSQL` |
 | [API Contract Checker for Continuous Integration](https://www.sefism.com/fyp-ideas/api-contract-checker-for-continuous-integration/) | Intermediate | `TypeScript` `Node.js` `OpenAPI 3.x and JSON Schema` |
 | [Blood Donor Matching and Request Coordination](https://www.sefism.com/fyp-ideas/blood-donor-matching-and-request-coordination/) | Intermediate | `Next.js` `TypeScript` `PostgreSQL with PostGIS` |
+| [Campus Textbook and Notes Exchange with Course Code Pages in Next.js](https://www.sefism.com/fyp-ideas/campus-textbook-and-notes-exchange-with-course-code-pages-in-nextjs/) | Intermediate | `Next.js 16 (App Router)` `TypeScript` `PostgreSQL` |
 | [Client Project Portal with Milestones, Approvals and Change Requests](https://www.sefism.com/fyp-ideas/client-project-portal-with-milestones-and-change-requests/) | Intermediate | `React` `Node.js with Express` `TypeScript` |
 | [Clinic Appointment Booking with Live Queue Display](https://www.sefism.com/fyp-ideas/clinic-appointment-booking-with-live-queue-display/) | Intermediate | `Angular with signals` `TypeScript` `RxJS` |
 | [Competitive Programming Training Tracker for University Clubs and ICPC Coaches](https://www.sefism.com/fyp-ideas/competitive-programming-training-tracker-for-university-clubs/) | Intermediate | `Next.js or React` `Node.js or Python (FastAPI)` `PostgreSQL` |
 | [Cookie Consent Behaviour Checker That Tests What a Site Does After You Click Reject](https://www.sefism.com/fyp-ideas/cookie-consent-behaviour-checker-after-reject/) | Intermediate | `Python or TypeScript` `Playwright` `Chrome DevTools Protocol` |
 | [Developer Tutorial Series with a Sample App and Feedback Report](https://www.sefism.com/fyp-ideas/developer-tutorial-series-with-sample-app-and-feedback-report/) | Intermediate | `A developer API or open source library` `A web stack you know well (e.g. Next.js)` `Git and GitHub with Actions` |
+| [Diabetes-Friendly South Asian Recipe and Carb Counting Site with Server Rendering](https://www.sefism.com/fyp-ideas/diabetes-friendly-south-asian-recipe-site-with-carb-counts-and-server-rendering/) | Intermediate | `Nuxt 4` `Vue 3` `TypeScript` |
 | [Diagnostic Lab Reporting System with Verifiable Reports](https://www.sefism.com/fyp-ideas/diagnostic-lab-reporting-system-with-verifiable-reports/) | Intermediate | `Next.js or Vue` `Node.js or Spring Boot` `PostgreSQL` |
 | [Documented Design System with Tokens and Storybook](https://www.sefism.com/fyp-ideas/documented-design-system-with-tokens-and-storybook/) | Intermediate | `Figma variables` `TypeScript and React` `Style Dictionary (DTCG token format)` |
+| [Embeddable Seat Map Booking Widget for Small Theatres and University Auditoriums](https://www.sefism.com/fyp-ideas/embeddable-seat-map-booking-widget-for-small-theatres-and-auditoriums/) | Intermediate | `Vue 3` `TypeScript` `Vite` |
+| [Employee Expense Claims with Policy Rules, Cash Advances and Approval Chains in Spring Boot](https://www.sefism.com/fyp-ideas/employee-expense-claims-with-policy-rules-and-approval-chains-in-spring-boot/) | Intermediate | `Java 25` `Spring Boot 4` `Spring Data JPA` |
 | [Freelancer Time, Invoice and Multi-Currency Income Tracker](https://www.sefism.com/fyp-ideas/freelancer-time-invoice-and-income-tracker/) | Intermediate | `Next.js` `TypeScript` `PostgreSQL` |
 | [Good First Issue Finder for University Open Source Clubs](https://www.sefism.com/fyp-ideas/good-first-issue-finder-for-university-open-source-clubs/) | Intermediate | `Next.js` `Node.js with TypeScript` `PostgreSQL` |
+| [Group Tour Operator Booking System with Instalments and Traveller Documents in Laravel](https://www.sefism.com/fyp-ideas/group-tour-operator-booking-with-instalments-and-traveller-documents-in-laravel/) | Intermediate | `Laravel 13` `PHP 8.3+` `MySQL or PostgreSQL` |
+| [Hostel Mess Billing and Meal Attendance System in Modern PHP](https://www.sefism.com/fyp-ideas/hostel-mess-billing-and-meal-attendance-system-in-modern-php/) | Intermediate | `PHP 8.4 or 8.5` `Composer` `PDO` |
+| [Housing Society Dues, Complaints and Visitor Passes System with Django](https://www.sefism.com/fyp-ideas/housing-society-dues-complaints-and-visitor-passes-with-django/) | Intermediate | `Python` `Django` `Django REST Framework` |
 | [Invoice Reminder SaaS for Freelancers with Subscription Billing](https://www.sefism.com/fyp-ideas/invoice-reminder-saas-with-subscription-billing/) | Intermediate | `Next.js` `TypeScript` `PostgreSQL with row level security` |
 | [Job Shop Work Order Tracker for Small Manufacturers](https://www.sefism.com/fyp-ideas/job-shop-work-order-tracker-for-small-manufacturers/) | Intermediate | `React with TypeScript` `Django REST Framework or NestJS` `PostgreSQL` |
 | [Legal Document Assembly with Guided Interviews for Small Law Chambers](https://www.sefism.com/fyp-ideas/legal-document-assembly-with-guided-interviews-for-law-chambers/) | Intermediate | `React with TypeScript` `Node.js or Python (FastAPI)` `PostgreSQL` |
 | [Low-Latency Read API: A Measured Performance Case Study](https://www.sefism.com/fyp-ideas/low-latency-read-api-case-study/) | Intermediate | `Node.js or Go` `PostgreSQL` `Redis` |
+| [Mobile and Electronics Repair Shop Job Cards with Customer Status Tracking in Django](https://www.sefism.com/fyp-ideas/repair-shop-job-cards-and-customer-status-tracking-with-django/) | Intermediate | `Python` `Django` `PostgreSQL` |
 | [Model Context Protocol Server for University Systems](https://www.sefism.com/fyp-ideas/model-context-protocol-server-for-university-systems/) | Intermediate | `TypeScript` `Node.js` `Model Context Protocol (JSON-RPC)` |
+| [Multi-Sport School and University League Manager with Fixture Generation and Live Scores in Full-Stack Dart](https://www.sefism.com/fyp-ideas/multi-sport-school-league-fixtures-and-live-scores-in-full-stack-dart/) | Intermediate | `Dart` `shelf and shelf_router` `WebSockets` |
 | [Multi-Vendor Product Catalogue with Faceted Search on MongoDB](https://www.sefism.com/fyp-ideas/multi-vendor-product-catalogue-with-faceted-search/) | Intermediate | `MongoDB (Atlas free cluster or local)` `Node.js with the MongoDB driver` `Next.js or React` |
 | [Notification Service with Retries, a Dead Letter Queue and Idempotency Keys](https://www.sefism.com/fyp-ideas/notification-service-with-retries-and-dead-letter-queue/) | Intermediate | `Node.js` `TypeScript` `PostgreSQL` |
 | [Online Store for a Local Brand with Country-Aware Payments and Order Workflow](https://www.sefism.com/fyp-ideas/local-brand-online-store-with-country-aware-payments/) | Intermediate | `WooCommerce or Shopify` `PHP hooks or Liquid sections` `Local payment gateway and COD` |
@@ -828,28 +980,41 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Real-User Performance Monitoring for Low-End Android Phones and Slow Mobile Networks](https://www.sefism.com/fyp-ideas/real-user-performance-monitoring-for-low-end-android-phones/) | Intermediate | `TypeScript` `web-vitals library` `Long Animation Frames API` |
 | [Remote Job Listing Eligibility and Scam Signal Checker](https://www.sefism.com/fyp-ideas/remote-listing-eligibility-and-scam-checker/) | Intermediate | `Next.js` `TypeScript` `PostgreSQL` |
 | [Restaurant Kitchen Display System with Station Routing](https://www.sefism.com/fyp-ideas/restaurant-kitchen-display-system-with-station-routing/) | Intermediate | `React or SvelteKit` `Node.js with Socket.IO or WebSockets` `PostgreSQL` |
+| [School Library Circulation System with Barcode Issue, Return and Fines in PHP](https://www.sefism.com/fyp-ideas/school-library-circulation-with-barcode-issue-return-and-fines-in-php/) | Intermediate | `PHP 8.4 or 8.5` `Composer` `PDO` |
 | [School Report Card System with Configurable Grading Rules and Batch PDFs](https://www.sefism.com/fyp-ideas/school-report-card-system-with-configurable-grading-rules/) | Intermediate | `Next.js` `NestJS or Laravel` `PostgreSQL` |
+| [Streaming Spreadsheet Import Service in Node.js with Row-Level Error Reports for Schools and Clinics](https://www.sefism.com/fyp-ideas/streaming-spreadsheet-import-service-in-nodejs-with-row-level-error-reports/) | Intermediate | `JavaScript` `Node.js` `Node.js streams` |
 | [Student Mental Health Check-In App with Human Counsellor Escalation](https://www.sefism.com/fyp-ideas/student-mental-health-check-in-app-with-human-counsellor-escalation/) | Intermediate | `Next.js` `TypeScript` `PostgreSQL` |
+| [Student Research Symposium Paper Submission and Blind Review System in Laravel](https://www.sefism.com/fyp-ideas/student-research-symposium-paper-submission-and-blind-review-in-laravel/) | Intermediate | `Laravel 13` `PHP 8.3+` `MySQL or PostgreSQL` |
 | [Team Chat App with Threads and Read Receipts on MongoDB](https://www.sefism.com/fyp-ideas/team-chat-with-threads-and-read-receipts/) | Intermediate | `MongoDB replica set (Atlas free cluster)` `Node.js with Socket.IO or WebSockets` `MongoDB Node.js driver or Mongoose` |
 | [Tenancy Rights Guided Assistant with Rules as Code for Punjab and Lagos Rental Laws](https://www.sefism.com/fyp-ideas/tenancy-rights-assistant-with-rules-as-code-for-rental-laws/) | Intermediate | `Next.js` `TypeScript` `TypeScript rule modules` |
+| [Type-Safe Multi-Step Application Form Engine with Conditional Sections for Admissions and Scholarships](https://www.sefism.com/fyp-ideas/type-safe-multi-step-application-form-engine-with-conditional-sections/) | Intermediate | `TypeScript` `Zod` `React or Vue` |
+| [University Library Study Seat Booking App in React with an Interactive Floor Plan and No-Show Release](https://www.sefism.com/fyp-ideas/library-study-seat-booking-with-interactive-floor-plan/) | Intermediate | `React 19` `TypeScript` `Vite` |
 | [Visual Autograder for HTML and CSS Assignments That Grades What the Page Looks Like](https://www.sefism.com/fyp-ideas/visual-autograder-for-html-and-css-assignments/) | Intermediate | `TypeScript or Python` `Playwright` `OpenCV or scikit-image` |
 | [Web Accessibility Regression Testing in CI](https://www.sefism.com/fyp-ideas/web-accessibility-regression-testing-in-ci/) | Intermediate | `TypeScript` `Playwright` `axe-core` |
+| [Wedding Hall and Banquet Availability Pages with Date Holds and an Enquiry Inbox in Next.js](https://www.sefism.com/fyp-ideas/wedding-hall-and-banquet-availability-pages-with-date-holds-in-nextjs/) | Intermediate | `Next.js 16 (App Router)` `TypeScript` `PostgreSQL` |
 | [AI Agent Readiness Audit for Websites: Can a Browser Agent Complete Your Key Tasks?](https://www.sefism.com/fyp-ideas/ai-agent-readiness-audit-for-websites/) | Advanced | `TypeScript or Python` `Playwright` `An open LLM or an LLM API` |
 | [Checkout Dark Pattern Detector for South Asian Online Stores and Quick Commerce Sites](https://www.sefism.com/fyp-ideas/checkout-dark-pattern-detector-for-south-asian-online-stores/) | Advanced | `Python` `Playwright` `A small multilingual text classifier` |
 | [Collaborative Whiteboard with Conflict-Free Sync](https://www.sefism.com/fyp-ideas/collaborative-whiteboard-with-conflict-free-sync/) | Advanced | `TypeScript` `React` `Canvas API` |
 | [Courier Dispatch with Cash on Delivery Reconciliation and Merchant Payouts](https://www.sefism.com/fyp-ideas/courier-dispatch-with-cod-reconciliation-and-merchant-payouts/) | Advanced | `Next.js for merchant and ops portals` `Mobile web rider app (PWA)` `Go or Node.js (TypeScript)` |
 | [Fair Scraper Gate for Small Websites with Adaptive Proof of Work and Signed AI Agent Verification](https://www.sefism.com/fyp-ideas/fair-scraper-gate-with-proof-of-work-and-signed-agent-verification/) | Advanced | `Go or Rust` `Reverse proxy (net/http or hyper)` `Web Crypto API and WebAssembly` |
+| [Fertiliser and Seed Subsidy Distribution with Quotas, Voucher Redemption and Fraud Checks in Spring Boot](https://www.sefism.com/fyp-ideas/fertiliser-and-seed-subsidy-distribution-with-quotas-and-fraud-checks-in-spring-boot/) | Advanced | `Java 25` `Spring Boot 4` `Spring Data JPA` |
 | [In-Browser Document Redaction for ID Cards, Bank Statements and Medical Reports](https://www.sefism.com/fyp-ideas/in-browser-document-redaction-for-id-cards-and-bank-statements/) | Advanced | `TypeScript` `PDF.js and pdf-lib` `Tesseract.js or ONNX Runtime Web` |
+| [Microfinance Loan Application Workflow with Configurable Forms and Maker-Checker Approval](https://www.sefism.com/fyp-ideas/microfinance-loan-application-workflow-with-configurable-forms-and-maker-checker-approval/) | Advanced | `Angular 22` `TypeScript` `Signal Forms` |
+| [Nurse Shift Rota Builder in React with Drag and Drop, Live Rule Checks and Undo for Small Hospitals](https://www.sefism.com/fyp-ideas/nurse-shift-rota-builder-with-drag-and-drop-and-rule-checks/) | Advanced | `React 19` `TypeScript` `Vite` |
 | [Offline-First Point of Sale Web App for Multi-Till Retail Shops](https://www.sefism.com/fyp-ideas/offline-first-point-of-sale-web-app-for-multi-till-shops/) | Advanced | `React with TypeScript` `Service worker and IndexedDB` `Node.js or Go sync server` |
+| [Resumable Large File Upload Service for University Assignment Portals in Node.js](https://www.sefism.com/fyp-ideas/resumable-large-file-upload-service-for-assignment-portals-in-nodejs/) | Advanced | `Node.js 24 or 26` `TypeScript` `Fastify or Express 5` |
 | [Self-Hosted Virtual Waiting Room for Exam Result and Admission Day Traffic Spikes](https://www.sefism.com/fyp-ideas/self-hosted-virtual-waiting-room-for-result-and-admission-day-traffic/) | Advanced | `Go or Node.js` `Redis or Valkey` `NGINX or Caddy` |
 | [Signed Web Page Archiving for Journalists and Fact-Checkers with Verifiable Captures](https://www.sefism.com/fyp-ideas/signed-web-page-archiving-for-journalists-and-fact-checkers/) | Advanced | `TypeScript or Python` `Browsertrix Crawler or Playwright` `WACZ and WARC formats` |
 | [University Timetable Scheduling with Constraint Solving](https://www.sefism.com/fyp-ideas/timetable-scheduling-with-constraint-solving/) | Advanced | `Python` `Google OR-Tools CP-SAT` `FastAPI` |
 | [Usage Metering and Billing Engine for API Products](https://www.sefism.com/fyp-ideas/usage-metering-and-billing-engine-for-api-products/) | Advanced | `Go or TypeScript (Node.js)` `PostgreSQL` `ClickHouse or TimescaleDB` |
+| [Ward Nursing Handover and Early Warning Score Dashboard for Hospitals Without an EHR](https://www.sefism.com/fyp-ideas/ward-nursing-handover-and-early-warning-score-dashboard/) | Advanced | `Angular 22` `TypeScript` `Signals` |
+| [Webhook Inbox for Online Shops: Signature Checks, Retries and Replay with FastAPI](https://www.sefism.com/fyp-ideas/webhook-inbox-with-signature-checks-retries-and-replay-for-online-shops/) | Advanced | `Python` `FastAPI` `Pydantic` |
+| [Webhook Relay and Replay Service for Payment Integrations in Node.js](https://www.sefism.com/fyp-ideas/webhook-relay-and-replay-service-for-payment-integrations-in-nodejs/) | Advanced | `Node.js 24 or 26` `TypeScript` `Express 5 or Fastify` |
 
 </details>
 
 <details>
-<summary><b>Mobile</b> &nbsp;<sub>38 ideas</sub></summary>
+<summary><b>Mobile</b> &nbsp;<sub>48 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -864,13 +1029,18 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Shared Attendance and Wage Ledger for Domestic Workers](https://www.sefism.com/fyp-ideas/shared-attendance-and-wage-ledger-for-domestic-workers/) | Beginner | `Flutter` `Firebase Auth (phone OTP)` `Cloud Firestore with offline cache` |
 | [USSD and SMS Revision Quizzes for Students on Feature Phones](https://www.sefism.com/fyp-ideas/ussd-and-sms-revision-quizzes-for-students-on-feature-phones/) | Beginner | `Python or Node.js` `Africa's Talking USSD and SMS sandbox` `PostgreSQL` |
 | [Antenatal Follow-Up Prioritiser: Which Pregnant Women a Health Worker Should Call This Week](https://www.sefism.com/fyp-ideas/antenatal-follow-up-prioritiser-for-community-health-workers/) | Intermediate | `Flutter or Kotlin` `FastAPI` `PostgreSQL` |
+| [Apartment Handover Snagging App for iPhone and iPad with Offline Photos and a Swift Sync Server](https://www.sefism.com/fyp-ideas/apartment-handover-snagging-app-for-iphone-with-offline-photos-and-a-swift-sync-server/) | Intermediate | `Swift 6` `SwiftUI` `SwiftData` |
 | [Cattle Weight Estimation from Phone Photos for Small Dairy Farmers and Livestock Buyers](https://www.sefism.com/fyp-ideas/cattle-weight-estimation-from-phone-photos-for-small-dairy-farmers/) | Intermediate | `Flutter or Kotlin` `Python` `YOLO pose keypoint model` |
 | [Closed-Loop Patient Referral Tracking Between Village Health Workers and District Hospitals](https://www.sefism.com/fyp-ideas/closed-loop-patient-referral-tracking-for-rural-health-workers/) | Intermediate | `Flutter or React Native` `SQLite` `FastAPI or Node.js` |
 | [Crop Disease Photo Triage That Knows When to Ask an Agronomist, on Budget Android Phones](https://www.sefism.com/fyp-ideas/crop-disease-photo-triage-with-agronomist-escalation-on-android/) | Intermediate | `Kotlin or Flutter` `TensorFlow Lite or ONNX Runtime Mobile` `PyTorch` |
 | [Crowdsourced Public Transport Arrival Tracker for Buses Without Live Data](https://www.sefism.com/fyp-ideas/crowdsourced-public-transport-arrival-tracker/) | Intermediate | `React Native (Expo)` `Node.js` `PostgreSQL` |
+| [Driving School Lesson Logbook App in React Native with GPS Routes, Skill Checklists and Instructor Sign-Off](https://www.sefism.com/fyp-ideas/driving-school-lesson-logbook-app-with-gps-routes-and-instructor-sign-off/) | Intermediate | `React Native` `Expo` `TypeScript` |
+| [Dyslexia-Friendly Reading Companion for iPad with On-Device Text Recognition](https://www.sefism.com/fyp-ideas/dyslexia-friendly-reading-companion-for-ipad-with-on-device-text-recognition/) | Intermediate | `Swift 6` `SwiftUI` `Vision framework (text recognition)` |
 | [Habit Tracker App with Subscription Paywall and Free Trial](https://www.sefism.com/fyp-ideas/habit-tracker-with-subscription-paywall/) | Intermediate | `Flutter or React Native (Expo)` `RevenueCat or native store SDKs` `StoreKit 2` |
+| [Home Blood Pressure Monitoring Protocol App with a Shared Kotlin Multiplatform Core for Android and iOS](https://www.sefism.com/fyp-ideas/home-blood-pressure-monitoring-protocol-app-with-a-shared-kotlin-multiplatform-core/) | Intermediate | `Kotlin` `Kotlin Multiplatform` `Jetpack Compose` |
 | [Load-Shedding Schedule and Outage Alerts App with Home Screen Widgets](https://www.sefism.com/fyp-ideas/load-shedding-schedule-and-outage-alerts/) | Intermediate | `Swift` `SwiftUI` `SwiftData` |
 | [Offline Banknote Reader for Blind and Low-Vision Users](https://www.sefism.com/fyp-ideas/offline-banknote-reader-for-blind-and-low-vision-users/) | Intermediate | `Kotlin + CameraX` `TensorFlow Lite image classifier` `Python + Keras for training` |
+| [Offline Barcode Stock-Take App in React Native for Small Shops, with Multi-Phone Counting and Variance Reports](https://www.sefism.com/fyp-ideas/offline-barcode-stock-take-app-for-small-shops/) | Intermediate | `React Native` `Expo` `TypeScript` |
 | [Offline Child Growth Monitoring App for Lady Health Workers with WHO Z-Scores](https://www.sefism.com/fyp-ideas/offline-child-growth-monitoring-app-for-community-health-workers/) | Intermediate | `Kotlin` `Jetpack Compose` `Room (SQLite)` |
 | [Offline Order Booking and Route Planner for Field Sales Reps](https://www.sefism.com/fyp-ideas/offline-order-booking-and-route-planner-for-field-sales-reps/) | Intermediate | `Flutter` `Drift (SQLite)` `OpenStreetMap + flutter_map` |
 | [Offline Reading Level Assessment App for Teaching at the Right Level Programmes](https://www.sefism.com/fyp-ideas/offline-reading-level-assessment-app-for-teaching-at-the-right-level/) | Intermediate | `Flutter` `Dart` `Drift (SQLite)` |
@@ -879,11 +1049,16 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Payment Confirmation App for Small Merchants Against Fake Screenshots](https://www.sefism.com/fyp-ideas/payment-confirmation-app-for-small-merchants-against-fake-screenshots/) | Intermediate | `Kotlin` `NotificationListenerService` `Room` |
 | [Receipt Scanning Expense Splitter App with Item-Level Bill Splitting](https://www.sefism.com/fyp-ideas/receipt-scanning-expense-splitter/) | Intermediate | `React Native (Expo)` `ML Kit or Tesseract OCR` `OpenCV for perspective correction` |
 | [School Hearing Screening App with Ambient Noise Monitoring and Referral Tracking](https://www.sefism.com/fyp-ideas/school-hearing-screening-app-with-noise-monitoring/) | Intermediate | `Kotlin` `Jetpack Compose` `Android audio APIs` |
+| [Tailor Order Book App with Customer Measurements, Fitting Dates and Delivery Reminders in Flutter](https://www.sefism.com/fyp-ideas/tailor-order-book-with-measurements-fitting-dates-and-customer-reminders/) | Intermediate | `Flutter` `Dart` `drift (SQLite)` |
+| [Thalassaemia Care Mobile App for Transfusion Schedules, Ferritin Trends and Chelation Adherence](https://www.sefism.com/fyp-ideas/thalassaemia-care-app-for-transfusion-schedules-ferritin-trends-and-chelation/) | Intermediate | `Flutter` `Dart` `SQLite with Drift` |
 | [Trip Check-In and Overdue Alert App for Mountain Travellers](https://www.sefism.com/fyp-ideas/trip-check-in-and-overdue-alert-app-for-mountain-travellers/) | Intermediate | `Flutter` `Firebase Auth, Firestore, Functions` `Cloud Scheduler for overdue checks` |
+| [Urdu and English Picture Communication Board (AAC) App for Non-Speaking Children on Low-Cost Android Tablets](https://www.sefism.com/fyp-ideas/urdu-and-english-picture-communication-board-for-non-speaking-children/) | Intermediate | `Flutter` `Dart` `drift (SQLite)` |
 | [Urdu Handwriting Practice App for Children with Stroke Order and Letter Form Feedback](https://www.sefism.com/fyp-ideas/urdu-handwriting-practice-app-with-stroke-feedback/) | Intermediate | `Flutter or Kotlin` `A custom drawing canvas` `Python for model development` |
 | [Verified Commute Carpool App for University Students and Staff](https://www.sefism.com/fyp-ideas/verified-commute-carpool-app-for-university-students-and-staff/) | Intermediate | `Flutter` `FastAPI or Node.js API` `PostgreSQL + PostGIS` |
 | [Video-Observed TB Treatment App with Offline Upload for Patients and Treatment Supporters](https://www.sefism.com/fyp-ideas/video-observed-tb-treatment-app-with-offline-upload/) | Intermediate | `Kotlin` `Jetpack Compose` `CameraX` |
+| [Village Qingqi, Rickshaw and Van Route, Fare and Seat Finder with SMS and Low-End Android Support](https://www.sefism.com/fyp-ideas/village-qingqi-rickshaw-and-van-route-fare-and-seat-finder-with-sms/) | Intermediate | `Kotlin or Flutter (Android Go friendly)` `Progressive web app under 1 MB` `SMS gateway (Android phone or SMS API)` |
 | [Voice-First Udhaar Ledger App for Small Shopkeepers](https://www.sefism.com/fyp-ideas/voice-first-udhaar-ledger-app-for-small-shopkeepers/) | Intermediate | `Kotlin + Jetpack Compose` `Room (SQLite)` `Android SpeechRecognizer / Vosk` |
+| [Club Cricket Ball-by-Ball Scoring with a Ktor Backend, Coroutines and Live Flow Scoreboards](https://www.sefism.com/fyp-ideas/club-cricket-ball-by-ball-scoring-with-ktor-coroutines-and-flow/) | Advanced | `Kotlin` `Jetpack Compose` `Ktor server and client` |
 | [Fingernail Photo Anaemia Screening App for Community Health Workers](https://www.sefism.com/fyp-ideas/fingernail-photo-anaemia-screening-app-for-community-health-workers/) | Advanced | `Kotlin or Flutter` `CameraX or the Flutter camera plugin` `Python for model development` |
 | [Home Physiotherapy Exercise App with On-Device Rep Counting](https://www.sefism.com/fyp-ideas/home-physiotherapy-exercise-app-with-on-device-rep-counting/) | Advanced | `Kotlin + CameraX` `ML Kit Pose Detection or MediaPipe` `Jetpack Compose` |
 | [Indoor Navigation App Using Bluetooth Beacons and Sensor Fusion](https://www.sefism.com/fyp-ideas/indoor-navigation-using-bluetooth-beacons/) | Advanced | `Kotlin` `Android BLE scanning APIs` `Android sensor APIs` |
@@ -895,7 +1070,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>AI &amp; ML</b> &nbsp;<sub>62 ideas</sub></summary>
+<summary><b>AI &amp; ML</b> &nbsp;<sub>63 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -951,6 +1126,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Multi-Step Agent Workflow Runner with Cost Tracking](https://www.sefism.com/fyp-ideas/multi-step-agent-workflow-runner-with-cost-tracking/) | Advanced | `Python` `FastAPI` `PostgreSQL` |
 | [Offline Coding Assistant on Consumer Hardware](https://www.sefism.com/fyp-ideas/offline-coding-assistant-on-consumer-hardware/) | Advanced | `Python` `llama.cpp or Ollama` `Tree-sitter` |
 | [On-Device Speech Recognition for an Under-Served Language](https://www.sefism.com/fyp-ideas/on-device-speech-recognition-for-an-under-served-language/) | Advanced | `Python` `PyTorch and Hugging Face Transformers` `Whisper or Meta MMS` |
+| [Property Listing Extraction API: Turning Agents' Chat Messages into Structured Listings with LLMs, FastAPI and Pydantic](https://www.sefism.com/fyp-ideas/property-listing-extraction-api-from-chat-messages-with-llms-and-pydantic/) | Advanced | `Python` `FastAPI` `Pydantic` |
 | [Protocol-Locked Danger Sign Triage Assistant for Community Health Workers in Urdu, Bangla and Arabic](https://www.sefism.com/fyp-ideas/protocol-locked-danger-sign-triage-assistant-for-health-workers/) | Advanced | `Python` `FastAPI` `Flutter or React Native` |
 | [Real-Time Sign Language Recognition from a Webcam](https://www.sefism.com/fyp-ideas/real-time-sign-language-recognition/) | Advanced | `Python` `MediaPipe Holistic or Hand Landmarker` `OpenCV` |
 | [River Flood Forecasting with LSTM Models from Upstream Gauges and Satellite Rainfall](https://www.sefism.com/fyp-ideas/river-flood-forecasting-with-lstm-from-gauges-and-satellite-rainfall/) | Advanced | `Python` `PyTorch` `NeuralHydrology` |
@@ -965,7 +1141,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Data &amp; Analytics</b> &nbsp;<sub>52 ideas</sub></summary>
+<summary><b>Data &amp; Analytics</b> &nbsp;<sub>54 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -991,6 +1167,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Data Contract and Schema Drift Checker for Event Pipelines](https://www.sefism.com/fyp-ideas/data-contract-and-schema-drift-checker-for-event-pipelines/) | Intermediate | `Python` `Open Data Contract Standard (YAML)` `Apache Kafka or Redpanda` |
 | [District Dengue Early Warning from Weather and Case Counts for Health Departments](https://www.sefism.com/fyp-ideas/district-dengue-early-warning-from-weather-and-case-counts/) | Intermediate | `Python` `pandas` `statsmodels` |
 | [District Medicine Stockout Early Warning from SMS Stock Reports at Rural Clinics](https://www.sefism.com/fyp-ideas/medicine-stockout-early-warning-from-sms-reports-at-rural-clinics/) | Intermediate | `Python` `pandas` `statsmodels` |
+| [District School Enrolment and Learning Gap Explorer from PSLM and ASER Data](https://www.sefism.com/fyp-ideas/district-school-enrolment-and-learning-gap-explorer-from-pslm-and-aser-data/) | Intermediate | `Python` `pandas` `Camelot or pdfplumber for PDF tables` |
 | [Early Warning System for Student Disengagement](https://www.sefism.com/fyp-ideas/early-warning-system-for-student-disengagement/) | Intermediate | `Python` `pandas` `scikit-learn` |
 | [Glacial Lake Growth Monitoring from Sentinel-2 Imagery for Outburst Flood Risk in Northern Pakistan](https://www.sefism.com/fyp-ideas/glacial-lake-outburst-flood-risk-monitoring-with-sentinel-2/) | Intermediate | `Python` `Google Earth Engine or Copernicus` `rasterio` |
 | [Hospital Bed Occupancy and Admissions Forecasting Dashboard](https://www.sefism.com/fyp-ideas/hospital-bed-occupancy-and-admissions-forecasting-dashboard/) | Intermediate | `Python` `PostgreSQL` `dbt Core` |
@@ -1002,6 +1179,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Mobile Money Agent Cash and E-Float Forecasting to Prevent Turned-Away Customers](https://www.sefism.com/fyp-ideas/mobile-money-agent-cash-and-e-float-forecasting/) | Intermediate | `Python` `pandas` `LightGBM` |
 | [Neighbourhood House Price Index from Open Property Sales Data](https://www.sefism.com/fyp-ideas/neighbourhood-house-price-index-from-open-property-sales-data/) | Intermediate | `Python` `DuckDB` `statsmodels` |
 | [Next 48-Hour PM2.5 Forecasts for South Asian Cities from Open Sensors and Weather Data](https://www.sefism.com/fyp-ideas/48-hour-pm25-air-quality-forecasting-for-south-asian-cities/) | Intermediate | `Python` `pandas` `LightGBM` |
+| [Personal Inflation Calculator from PBS CPI and Weekly SPI Price Data](https://www.sefism.com/fyp-ideas/personal-inflation-calculator-from-pbs-cpi-and-weekly-spi-data/) | Intermediate | `Python` `pandas` `openpyxl` |
 | [Pipeline That Turns Provincial Statistical PDFs into a Versioned Open Dataset](https://www.sefism.com/fyp-ideas/pdf-statistical-yearbook-to-versioned-open-dataset-pipeline/) | Intermediate | `Python` `pdfplumber and Camelot` `dbt` |
 | [Research Group Finder Built on Open Publication Data](https://www.sefism.com/fyp-ideas/research-group-finder-built-on-open-publication-data/) | Intermediate | `Python` `OpenAlex API` `PostgreSQL or SQLite` |
 | [Retail Demand Forecasting with Inventory Recommendations](https://www.sefism.com/fyp-ideas/retail-demand-forecasting-with-inventory-recommendations/) | Intermediate | `Python` `pandas` `statsforecast or Prophet` |
@@ -1025,7 +1203,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>IoT &amp; Embedded</b> &nbsp;<sub>35 ideas</sub></summary>
+<summary><b>IoT &amp; Embedded</b> &nbsp;<sub>41 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -1047,6 +1225,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Offline AI Tutor Hotspot on a Raspberry Pi for Schools Without Internet](https://www.sefism.com/fyp-ideas/offline-raspberry-pi-ai-tutor-hotspot-for-schools-without-internet/) | Intermediate | `Raspberry Pi 5` `llama.cpp or Ollama` `Python` |
 | [Poultry Shed Climate Controller with Ammonia Alerts for Small Broiler Farms](https://www.sefism.com/fyp-ideas/poultry-shed-climate-controller-with-ammonia-alerts-for-small-broiler-farms/) | Intermediate | `ESP32` `SHT31 or SHT40 humidity sensor` `Electrochemical or MQ-137 ammonia sensor` |
 | [RFID Machine Access and Usage Logger for University Labs and Workshops](https://www.sefism.com/fyp-ideas/rfid-machine-access-and-usage-logger-for-university-labs-and-workshops/) | Intermediate | `ESP32` `RC522 or PN532 RFID reader` `Contactor or rated relay` |
+| [School Van Child Boarding and Drop-Off Alerts with RFID and GPS](https://www.sefism.com/fyp-ideas/school-van-child-boarding-and-drop-off-alerts-with-rfid-and-gps/) | Intermediate | `ESP32` `RC522 or PN532 RFID reader` `GPS module` |
 | [Soil Moisture Driven Irrigation Controller for Small Farms](https://www.sefism.com/fyp-ideas/soil-moisture-driven-irrigation-controller/) | Intermediate | `ESP32` `Capacitive soil moisture probes` `C++ (Arduino or ESP-IDF)` |
 | [Solar Inverter and Battery Logger Over RS485 for Homes and Small Offices](https://www.sefism.com/fyp-ideas/solar-inverter-and-battery-logger-over-rs485-for-homes-and-small-offices/) | Intermediate | `ESP32` `RS485 transceiver (MAX485)` `Modbus RTU` |
 | [Solar Tube-Well Pump Run-Time and Groundwater Level Logger for Farmers](https://www.sefism.com/fyp-ideas/solar-tube-well-pump-run-time-and-groundwater-level-logger/) | Intermediate | `ESP32 (ESP-IDF or Arduino)` `4-20 mA submersible level sensor` `Hall-effect DC current sensor` |
@@ -1056,19 +1235,24 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Acoustic Early Detection of Red Palm Weevil Larvae in Date Palm Trunks](https://www.sefism.com/fyp-ideas/acoustic-early-detection-of-red-palm-weevil-larvae-in-date-palm-trunks/) | Advanced | `ESP32 or STM32` `Piezo or MEMS vibration sensor` `C or C++` |
 | [Battery Health Monitor for Electric Rickshaws and E-Bikes on STM32 with FreeRTOS](https://www.sefism.com/fyp-ideas/e-rickshaw-battery-health-monitor-on-stm32-with-freertos/) | Advanced | `STM32 (Nucleo board, then custom PCB)` `C with STM32Cube HAL` `FreeRTOS (CMSIS-RTOS v2)` |
 | [Cold Room Compressor Health and Door Monitor for Small Cold Stores](https://www.sefism.com/fyp-ideas/cold-room-compressor-health-and-door-monitor-for-small-cold-stores/) | Advanced | `ESP32` `Current transformers (SCT-013)` `DS18B20 probes and reed switch` |
+| [Ethylene Fruit Ripening Room Controller for Small Mango and Banana Traders](https://www.sefism.com/fyp-ideas/ethylene-fruit-ripening-room-controller-for-small-mango-and-banana-traders/) | Advanced | `STM32 or ESP32` `C with FreeRTOS` `Electrochemical ethylene sensor` |
 | [Fish Pond Dissolved Oxygen Monitor with Night-Time Crash Forecasting](https://www.sefism.com/fyp-ideas/fish-pond-dissolved-oxygen-monitor-with-night-time-crash-forecasting/) | Advanced | `ESP32 with LoRa (SX1276)` `Optical or galvanic DO probe` `DS18B20 temperature sensor` |
 | [Grain Store Spoilage Early Warning with Temperature Cables and CO2 Sensing](https://www.sefism.com/fyp-ideas/grain-store-spoilage-early-warning-with-temperature-cables-and-co2-sensing/) | Advanced | `ESP32 with LoRa (SX1276)` `DS18B20 sensor chains in PVC probes` `NDIR CO2 sensor (SCD40 or MH-Z19)` |
 | [Livestock Health and Movement Monitoring Collar with LoRa Alerts](https://www.sefism.com/fyp-ideas/livestock-health-and-movement-monitoring/) | Advanced | `nRF52840 or ESP32-S3` `C with Zephyr or Arduino core` `IMU accelerometer (e.g. LSM6DS3)` |
 | [Offline Urdu Voice Commands on a Microcontroller for Home Lights and Fans](https://www.sefism.com/fyp-ideas/offline-urdu-voice-commands-on-a-microcontroller-for-home-switches/) | Advanced | `ESP32-S3 or Arduino Nano 33 BLE Sense` `I2S MEMS microphone` `TensorFlow Lite for Microcontrollers` |
+| [Raw Milk Adulteration Screening Station for Village Milk Collection Points on ESP32](https://www.sefism.com/fyp-ideas/raw-milk-adulteration-screening-station-for-village-milk-collection-points/) | Advanced | `ESP32 (ESP-IDF or Arduino core)` `Conductivity, pH and temperature probes` `Load cell with HX711 for density` |
+| [Real-Time Acoustic Feedback Suppressor in C++ for Mosque, Classroom and Hall PA Systems](https://www.sefism.com/fyp-ideas/acoustic-feedback-suppressor-for-mosque-classroom-and-hall-pa-systems/) | Advanced | `C++20` `CMake` `Raspberry Pi` |
 | [Signed, Staged OTA Updates with Automatic Rollback for ESP32 Device Fleets](https://www.sefism.com/fyp-ideas/signed-staged-ota-updates-with-automatic-rollback-for-esp32-fleets/) | Advanced | `ESP-IDF` `ESP32 secure boot and app rollback` `ECDSA signing` |
 | [Single-Point Pressure Sensor for Household Water Leak and Tap Detection](https://www.sefism.com/fyp-ideas/single-point-pressure-sensor-for-household-water-leak-and-tap-detection/) | Advanced | `ESP32` `Analogue pressure transducer` `External ADC such as ADS1115 or ADS1015` |
 | [Tamper-Evident Cold Chain Monitoring for Vaccine Transport](https://www.sefism.com/fyp-ideas/cold-chain-monitoring-for-vaccine-transport/) | Advanced | `ESP32 with RTC and flash storage` `Digital temperature probe (±0.5 °C)` `C (ESP-IDF)` |
+| [TinyML Driver Drowsiness Alarm for Bus and Truck Drivers on an ESP32-S3 Camera Board](https://www.sefism.com/fyp-ideas/tinyml-driver-drowsiness-alarm-for-bus-and-truck-drivers-on-esp32-s3/) | Advanced | `TinyML` `ESP32-S3 camera board (ESP32-S3-EYE)` `Infrared LEDs and IR-pass camera` |
+| [TinyML Mosquito Wingbeat Detector for Dengue Vector Surveillance on an ESP32](https://www.sefism.com/fyp-ideas/tinyml-mosquito-wingbeat-detector-for-dengue-vector-surveillance-on-esp32/) | Advanced | `TinyML` `ESP32-S3` `I2S MEMS microphone` |
 | [Wearable Fall Detection for Older Adults Living Independently](https://www.sefism.com/fyp-ideas/wearable-fall-detection-for-independent-living/) | Advanced | `nRF52840 or ESP32-S3` `IMU (accelerometer + gyroscope)` `C (Zephyr or Arduino)` |
 
 </details>
 
 <details>
-<summary><b>Security</b> &nbsp;<sub>43 ideas</sub></summary>
+<summary><b>Security</b> &nbsp;<sub>44 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -1106,6 +1290,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Broken Object Level Authorization Tester for REST APIs That Runs in CI](https://www.sefism.com/fyp-ideas/broken-object-level-authorization-tester-for-apis-in-ci/) | Advanced | `Python or TypeScript` `OpenAPI 3 parser` `Docker Compose test environments` |
 | [End-to-End Encrypted File Sharing with Verifiable Keys](https://www.sefism.com/fyp-ideas/end-to-end-encrypted-file-sharing-with-verifiable-keys/) | Advanced | `TypeScript` `WebCrypto API` `Next.js or React with Vite` |
 | [Federated Learning with Differential Privacy for Sensitive Data](https://www.sefism.com/fyp-ideas/federated-learning-with-differential-privacy/) | Advanced | `Python` `PyTorch` `Flower federated learning framework` |
+| [Fuzzed ISO 8583 Card Message Parser and Switch Simulator in Rust for Fintech Integration Testing](https://www.sefism.com/fyp-ideas/fuzzed-iso-8583-card-message-parser-and-switch-simulator-in-rust/) | Advanced | `Rust (2024 edition)` `Tokio` `serde and TOML or YAML specs` |
 | [Helm Chart Permission Analyser That Finds Kubernetes Cluster Takeover Paths Before Install](https://www.sefism.com/fyp-ideas/helm-chart-permission-analyser-for-kubernetes-cluster-takeover-risk/) | Advanced | `Go or Python` `Helm and kind` `Kubernetes RBAC and Pod Security model` |
 | [Lightweight Sigma Rule Detection Engine for Small Teams Without a SIEM](https://www.sefism.com/fyp-ideas/lightweight-sigma-rule-detection-engine-for-small-teams-without-a-siem/) | Advanced | `Go or Rust` `Sigma rule format` `SQLite or PostgreSQL` |
 | [MCP Server Behaviour Sandbox That Checks Tools Do What Their Descriptions Claim](https://www.sefism.com/fyp-ideas/mcp-server-behaviour-sandbox-that-checks-tools-do-what-they-claim/) | Advanced | `Python or TypeScript` `MCP Python or TypeScript SDK` `Docker or gVisor sandbox` |
@@ -1119,7 +1304,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Cloud &amp; DevOps</b> &nbsp;<sub>43 ideas</sub></summary>
+<summary><b>Cloud &amp; DevOps</b> &nbsp;<sub>47 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -1164,13 +1349,17 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Kubernetes Resource Right-Sizing Advisor with Cost and Risk Reports](https://www.sefism.com/fyp-ideas/kubernetes-resource-right-sizing-advisor/) | Advanced | `Go` `Kubernetes API (client-go)` `Prometheus and cAdvisor metrics` |
 | [Multi-Model LLM Serving With Scale to Zero on a Few Shared GPUs](https://www.sefism.com/fyp-ideas/multi-model-llm-serving-with-scale-to-zero-on-a-few-shared-gpus/) | Advanced | `Python` `vLLM or llama.cpp server` `Kubernetes or Docker with NVIDIA runtime` |
 | [Multi-Tenant SaaS Control Plane with Pool and Silo Tenant Isolation](https://www.sefism.com/fyp-ideas/multi-tenant-saas-control-plane-with-pool-and-silo-isolation/) | Advanced | `Go or TypeScript` `PostgreSQL with row-level security` `PgBouncer` |
+| [Offline Package Cache Proxy in Go for University Computer Labs: Go Modules, npm and PyPI on One Small Server](https://www.sefism.com/fyp-ideas/offline-package-cache-proxy-in-go-for-university-computer-labs/) | Advanced | `Go 1.27` `net/http and httputil` `golang.org/x/sync` |
 | [Offline-First Update System for School and Clinic Device Fleets on Poor Connections](https://www.sefism.com/fyp-ideas/offline-first-update-system-for-school-and-clinic-device-fleets-on-poor-connections/) | Advanced | `Go or Rust` `casync or OSTree` `A/B partitions with RAUC or similar` |
+| [Performance Regression Bot for Python Pull Requests with Flame Graphs](https://www.sefism.com/fyp-ideas/performance-regression-bot-for-python-pull-requests-with-flame-graphs/) | Advanced | `Python` `pyperf or pytest-benchmark` `Tachyon (profiling.sampling) and py-spy` |
+| [Resumable Chunked Video Upload in Rust for Regional Reporters Sending Footage Over Flaky Mobile Data](https://www.sefism.com/fyp-ideas/resumable-chunked-video-upload-over-flaky-mobile-data-in-rust-for-regional-newsrooms/) | Advanced | `Rust (2024 edition)` `Tokio` `Axum` |
+| [SMPP SMS Gateway in Go with Aggregator Failover, OTP Priority and Delivery Reports for Small Businesses](https://www.sefism.com/fyp-ideas/smpp-sms-gateway-in-go-with-aggregator-failover-and-delivery-reports/) | Advanced | `Go 1.27` `SMPP v3.4 over TCP` `PostgreSQL with pgx` |
 | [Zero-Downtime PostgreSQL Migration Checker with Lock Testing in CI](https://www.sefism.com/fyp-ideas/zero-downtime-postgresql-migration-checker-with-lock-testing/) | Advanced | `Go or Rust` `PostgreSQL` `pg_query parser bindings` |
 
 </details>
 
 <details>
-<summary><b>Games &amp; XR</b> &nbsp;<sub>29 ideas</sub></summary>
+<summary><b>Games &amp; XR</b> &nbsp;<sub>30 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -1201,13 +1390,14 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Procedural Puzzle Level Generation with Guaranteed Solvability](https://www.sefism.com/fyp-ideas/procedural-level-generation-with-guaranteed-solvability/) | Advanced | `Unity (C#) or Godot` `Python for the generator and experiments` `A* or IDA* search` |
 | [Real-Time Collaborative Web Level Editor for 2D Game Teams](https://www.sefism.com/fyp-ideas/real-time-collaborative-web-level-editor-for-2d-game-teams/) | Advanced | `TypeScript` `Yjs or Automerge` `PixiJS` |
 | [Reinforcement Learning Playtest Agents That Find Stuck Spots and Exploits in Indie Game Levels](https://www.sefism.com/fyp-ideas/reinforcement-learning-playtest-agents-for-indie-level-design/) | Advanced | `Unity with ML-Agents or Godot RL Agents` `Python and PyTorch` `Stable-Baselines3 or similar` |
+| [School Gate Drop-Off Traffic Simulation in Unity for Testing Staggered Timings and Gate Layouts](https://www.sefism.com/fyp-ideas/school-gate-drop-off-traffic-simulation-in-unity-for-staggered-timings/) | Advanced | `C#` `Unity` `.NET class library` |
 | [Server-Authoritative Browser Multiplayer Game with Prediction and Lag Compensation](https://www.sefism.com/fyp-ideas/server-authoritative-browser-multiplayer-with-lag-compensation/) | Advanced | `TypeScript` `Node.js` `WebSockets or WebTransport` |
 | [Server-Side Aimbot Detection from Gameplay Telemetry for Indie Multiplayer Shooters](https://www.sefism.com/fyp-ideas/server-side-aimbot-detection-from-gameplay-telemetry-for-indie-shooters/) | Advanced | `Godot 4 or Unity` `A dedicated game server` `Python and PyTorch` |
 
 </details>
 
 <details>
-<summary><b>Other</b> &nbsp;<sub>36 ideas</sub></summary>
+<summary><b>Other</b> &nbsp;<sub>48 ideas</sub></summary>
 
 | Idea | Level | Stack |
 | :-- | :-- | :-- |
@@ -1222,15 +1412,22 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Accessible Chart Publisher with Sonification for Blind and Low-Vision Students](https://www.sefism.com/fyp-ideas/accessible-chart-publisher-with-sonification-for-blind-and-low-vision-students/) | Intermediate | `TypeScript` `Vega-Lite` `Web Audio API` |
 | [API Design Linter and Playground for OpenAPI Specifications](https://www.sefism.com/fyp-ideas/api-design-linter-and-playground-for-openapi/) | Intermediate | `TypeScript` `Node.js` `OpenAPI 3.0 and 3.1` |
 | [Approval Workflow Engine with Escalations for Small Offices](https://www.sefism.com/fyp-ideas/approval-workflow-engine-with-escalations-for-small-offices/) | Intermediate | `TypeScript with Node.js` `PostgreSQL` `React with a form builder` |
+| [ARB Localisation File Checker and CI Gate for Flutter Apps in Urdu, Arabic and Other Plural-Heavy Languages](https://www.sefism.com/fyp-ideas/arb-localisation-file-checker-and-ci-gate-for-flutter-apps/) | Intermediate | `Dart` `package:args` `ICU MessageFormat parser` |
 | [Course Registration Engine with Waitlists](https://www.sefism.com/fyp-ideas/course-registration-engine-with-waitlists/) | Intermediate | `Java 21 or C# (.NET 8)` `JUnit 5 or xUnit` `PostgreSQL or SQLite` |
 | [Documentation Overhaul for an Open Source Project](https://www.sefism.com/fyp-ideas/documentation-overhaul-for-an-open-source-project/) | Intermediate | `Markdown or reStructuredText` `Git and GitHub or GitLab` `Docusaurus, MkDocs or Sphinx` |
 | [Full-Text Search Engine with BM25 Ranking and Urdu Tokenisation](https://www.sefism.com/fyp-ideas/full-text-search-engine-with-bm25-ranking-and-urdu-tokenisation/) | Intermediate | `Rust, Go or Java` `Inverted index on disk` `BM25 scoring` |
 | [HTTP Server from Raw Sockets with a Load Test Report](https://www.sefism.com/fyp-ideas/http-server-from-raw-sockets-with-load-test-report/) | Intermediate | `C, Go or Rust` `POSIX sockets, poll and epoll` `curl and a Python test client` |
 | [Instruction File Linter for AI Coding Agents: AGENTS.md, CLAUDE.md, Cursor Rules and Copilot Instructions](https://www.sefism.com/fyp-ideas/ai-coding-agent-instruction-file-linter/) | Intermediate | `TypeScript or Python` `remark or markdown-it-py` `YAML frontmatter parsing` |
+| [Islamic Inheritance (Faraid) Share Calculator Library in Java with Step-by-Step Explanations](https://www.sefism.com/fyp-ideas/islamic-inheritance-share-calculator-library-in-java-with-explained-steps/) | Intermediate | `Java 25` `Records and sealed interfaces` `BigInteger fractions` |
+| [JavaScript Event Loop and Async Visualiser for Teaching Promises and async/await](https://www.sefism.com/fyp-ideas/javascript-event-loop-and-async-visualiser-for-teaching/) | Intermediate | `JavaScript` `Acorn or Babel parser` `Web Workers` |
+| [JavaScript to Strict TypeScript Migration Planner with Dependency Graphs and Progress Tracking](https://www.sefism.com/fyp-ideas/javascript-to-strict-typescript-migration-planner/) | Intermediate | `TypeScript` `Node.js` `TypeScript 6.0 compiler API` |
 | [Lecture PDF Accessibility Checker and Accessible HTML Converter for Universities](https://www.sefism.com/fyp-ideas/lecture-pdf-accessibility-checker-and-html-converter-for-universities/) | Intermediate | `Python` `PyMuPDF and pdfplumber` `veraPDF (command line)` |
+| [Python Lab Environment Doctor That Makes Student Projects Run Anywhere](https://www.sefism.com/fyp-ideas/python-lab-environment-doctor-that-makes-student-projects-run-anywhere/) | Intermediate | `Python` `ast and importlib.metadata` `uv` |
 | [Rules-as-Code DSL for Payroll Tax with Explainable Payslips](https://www.sefism.com/fyp-ideas/rules-as-code-dsl-for-payroll-tax-with-explainable-payslips/) | Intermediate | `Python or TypeScript` `Lark or Ohm parser, or hand-written` `Type checker for money and dates` |
+| [Safe Duplicate File and Photo Finder for Old Phone and Laptop Backups, Built in Modern Java](https://www.sefism.com/fyp-ideas/safe-duplicate-file-and-photo-finder-for-old-phone-and-laptop-backups-in-java/) | Intermediate | `Java 25` `java.nio.file` `Virtual threads` |
 | [University Exam Timetable and Invigilator Planner Benchmarked on ITC 2007 Datasets](https://www.sefism.com/fyp-ideas/university-exam-timetabling-and-invigilator-planner/) | Intermediate | `Python` `Google OR-Tools CP-SAT` `PostgreSQL` |
 | [Unix Shell with Pipes, Redirection and Job Control](https://www.sefism.com/fyp-ideas/unix-shell-with-pipes-redirection-and-job-control/) | Intermediate | `C (C11)` `Linux or WSL` `POSIX system calls` |
+| [Urdu and Bilingual Receipt Printing Library in C for ESC/POS Thermal Printers](https://www.sefism.com/fyp-ideas/urdu-and-bilingual-receipt-printing-library-in-c-for-esc-pos-thermal-printers/) | Intermediate | `C (C11)` `HarfBuzz` `FreeType` |
 | [Urdu and RTL Accessibility Linter for Nastaliq Web Pages and Government Forms](https://www.sefism.com/fyp-ideas/urdu-rtl-web-accessibility-linter-for-nastaliq-pages/) | Intermediate | `TypeScript` `Playwright` `axe-core custom rules` |
 | [Urdu Explanations for Python Errors with Classroom Error Analytics](https://www.sefism.com/fyp-ideas/urdu-explanations-for-python-errors-with-classroom-error-analytics/) | Intermediate | `Python` `friendly-traceback (extended)` `gettext for translations` |
 | [Verifiable Degree Credentials with Instant Employer Checks](https://www.sefism.com/fyp-ideas/verifiable-degree-credentials-with-instant-employer-checks/) | Intermediate | `TypeScript and Node.js` `W3C Verifiable Credentials` `Ed25519 signatures` |
@@ -1241,9 +1438,14 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | [Dependency Upgrade Impact Checker That Finds Which of Your Calls a Breaking Change Hits](https://www.sefism.com/fyp-ideas/dependency-upgrade-impact-checker-for-breaking-api-changes/) | Advanced | `TypeScript` `TypeScript compiler API` `Node.js` |
 | [Distributed Key-Value Store with Raft Consensus](https://www.sefism.com/fyp-ideas/distributed-key-value-store-with-raft-consensus/) | Advanced | `Go` `gRPC and Protocol Buffers` `bbolt or a write-ahead log file` |
 | [Double-Entry Ledger Service for Marketplace Wallets and Payouts](https://www.sefism.com/fyp-ideas/double-entry-ledger-service-for-marketplace-wallets-and-payouts/) | Advanced | `Go or Kotlin` `PostgreSQL` `gRPC or REST API` |
+| [Empirical Study of AI Coding Agent Pull Requests on GitHub: Acceptance, Reverts and Review Effort (Software Engineering Dissertation)](https://www.sefism.com/fyp-ideas/empirical-study-of-ai-coding-agent-pull-requests-acceptance-reverts-and-review-effort/) | Advanced | `Python` `GitHub REST and GraphQL APIs` `PyDriller` |
+| [Free-Threaded Python Readiness Audit and Port of an Open Source Library](https://www.sefism.com/fyp-ideas/free-threaded-python-readiness-audit-and-port-of-an-open-source-library/) | Advanced | `Python 3.14t and 3.15t` `pytest and pytest-run-parallel` `Hypothesis` |
 | [Interpreter and Type Checker for a Small Language](https://www.sefism.com/fyp-ideas/interpreter-and-type-checker-for-a-small-language/) | Advanced | `Rust, OCaml or TypeScript` `Hand-written recursive descent parser` `Union-find for type unification` |
+| [Open Source Limit Order Book and Matching Engine in C++ for University Trading Competitions](https://www.sefism.com/fyp-ideas/limit-order-book-and-matching-engine-with-deterministic-replay-and-latency-benchmarks/) | Advanced | `C++23` `CMake` `GoogleTest` |
+| [Per-Device Fair-Share Bandwidth and Data Quota Daemon in C for OpenWrt Routers in Hostels and Small Offices](https://www.sefism.com/fyp-ideas/per-device-fair-share-bandwidth-and-data-quota-daemon-in-c-for-openwrt-routers/) | Advanced | `C (C11)` `OpenWrt SDK` `nftables and libnftnl` |
 | [Persistent Message Broker with Consumer Groups Built From Scratch](https://www.sefism.com/fyp-ideas/persistent-message-broker-with-consumer-groups-built-from-scratch/) | Advanced | `Go or Rust` `TCP with a binary protocol` `Segmented append-only log` |
 | [Privacy-Preserving Beneficiary Deduplication for Relief NGOs After Floods](https://www.sefism.com/fyp-ideas/privacy-preserving-beneficiary-deduplication-for-relief-ngos/) | Advanced | `Python` `pandas` `clkhash or custom Bloom filters` |
+| [Roslyn Analyzer Pack That Catches Async, EF Core and Money Mistakes in .NET Business Code](https://www.sefism.com/fyp-ideas/roslyn-analyzer-pack-for-async-ef-core-and-money-mistakes-in-dotnet-code/) | Advanced | `C#` `.NET` `Roslyn` |
 | [Spreadsheet Formula Error Finder for Small Business Workbooks](https://www.sefism.com/fyp-ideas/spreadsheet-formula-error-finder-for-small-business-workbooks/) | Advanced | `Python` `openpyxl` `A formula parser (formulas or pycel)` |
 | [SQL Query Engine with a Cost-Based Optimiser for Analytics Files](https://www.sefism.com/fyp-ideas/sql-query-engine-with-a-cost-based-optimiser-for-analytics-files/) | Advanced | `Rust, C++ or Java` `Apache Arrow columnar format` `Parquet reader` |
 | [Verifiable Committee (ROSCA) Ledger with Provably Fair Payout Draws](https://www.sefism.com/fyp-ideas/verifiable-committee-rosca-ledger-with-provably-fair-draws/) | Advanced | `Flutter or React Native` `Ed25519 signatures (libsodium)` `SQLite on device` |
@@ -1293,7 +1495,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Checklists
 
-42 checklists. Go through a release, a codebase or your own career step by step: each check says how to verify it and how much it matters. The first 2 chapters of each are open to read, no account needed. Members keep the whole checklist, with progress and chapter quizzes, for 2 credits, and some are free in full.
+45 checklists. Go through a release, a codebase or your own career step by step: each check says how to verify it and how much it matters. The first 2 chapters of each are open to read, no account needed. Members keep the whole checklist, with progress and chapter quizzes, for 2 credits, and some are free in full.
 
 | Category | Checklists |
 | :-- | :-- |
@@ -1301,10 +1503,10 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **Cloud and DevOps** | [Incident Response Checklist](https://www.sefism.com/checklists/incident-response-checklist/) · [Production Readiness Checklist](https://www.sefism.com/checklists/production-readiness-checklist/) · [Kubernetes Production Checklist](https://www.sefism.com/checklists/kubernetes-production-checklist/) · [Cloud Cost Optimization Checklist](https://www.sefism.com/checklists/cloud-cost-optimization-checklist/) · [Disaster Recovery Checklist](https://www.sefism.com/checklists/disaster-recovery-checklist/) · [Software Supply Chain Security Checklist](https://www.sefism.com/checklists/software-supply-chain-security-checklist/) · [Database Migration Checklist](https://www.sefism.com/checklists/database-migration-checklist/) |
 | **Data and ML** | [ML Model Deployment Checklist](https://www.sefism.com/checklists/ml-model-deployment-checklist/) · [Data Quality Checklist](https://www.sefism.com/checklists/data-quality-checklist/) · [Analytics Dashboard Checklist](https://www.sefism.com/checklists/analytics-dashboard-checklist/) · [Data Privacy Checklist for Engineers and Analysts](https://www.sefism.com/checklists/data-privacy-checklist/) |
 | **Security** | [Web Application Security Checklist](https://www.sefism.com/checklists/web-app-security-checklist/) · [API Security Checklist](https://www.sefism.com/checklists/api-security-checklist/) · [Linux Server Hardening Checklist](https://www.sefism.com/checklists/linux-server-hardening-checklist/) · [AWS Account Security Checklist](https://www.sefism.com/checklists/aws-account-security-checklist/) · [Mobile App Security Checklist](https://www.sefism.com/checklists/mobile-app-security-checklist/) |
-| **AI** | [RAG Production Checklist](https://www.sefism.com/checklists/rag-checklist/) · [LLM Evaluation Checklist](https://www.sefism.com/checklists/llm-evaluation-checklist/) · [AI Feature Launch Checklist](https://www.sefism.com/checklists/ai-feature-launch-checklist/) · [AI Agent Security Checklist](https://www.sefism.com/checklists/ai-agent-security-checklist/) · [EU AI Act Readiness Checklist](https://www.sefism.com/checklists/eu-ai-act-readiness-checklist/) · [LLM Cost Optimization Checklist](https://www.sefism.com/checklists/llm-cost-optimization-checklist/) |
-| **Career** | [LinkedIn Profile Checklist for Developers](https://www.sefism.com/checklists/linkedin-profile-checklist/) · [GitHub Profile Checklist for Developers](https://www.sefism.com/checklists/github-profile-checklist/) · [First 90 Days in a New Developer Job: Checklist](https://www.sefism.com/checklists/first-90-days-developer-checklist/) · [Freelance Developer Client Checklist](https://www.sefism.com/checklists/freelance-developer-client-checklist/) · [Open Source Contribution Checklist](https://www.sefism.com/checklists/open-source-contribution-checklist/) · [Remote Developer Job Checklist](https://www.sefism.com/checklists/remote-job-checklist/) · [Relocating Abroad for a Tech Job: Developer Checklist](https://www.sefism.com/checklists/relocating-abroad-developer-checklist/) · [Job Offer Evaluation Checklist for Developers](https://www.sefism.com/checklists/job-offer-evaluation-checklist/) · [Layoff Preparedness Checklist for Developers](https://www.sefism.com/checklists/layoff-preparedness-checklist/) · [Career Switch into Tech Checklist](https://www.sefism.com/checklists/career-switch-into-tech-checklist/) · [Developer Portfolio Website Checklist](https://www.sefism.com/checklists/portfolio-website-checklist/) |
+| **AI** | [RAG Production Checklist](https://www.sefism.com/checklists/rag-checklist/) · [LLM Evaluation Checklist](https://www.sefism.com/checklists/llm-evaluation-checklist/) · [AI Feature Launch Checklist](https://www.sefism.com/checklists/ai-feature-launch-checklist/) · [AI Agent Security Checklist](https://www.sefism.com/checklists/ai-agent-security-checklist/) · [AI-Generated Pull Request Checklist](https://www.sefism.com/checklists/ai-generated-pull-request-checklist/) · [EU AI Act Readiness Checklist](https://www.sefism.com/checklists/eu-ai-act-readiness-checklist/) · [LLM Cost Optimization Checklist](https://www.sefism.com/checklists/llm-cost-optimization-checklist/) |
+| **Career** | [LinkedIn Profile Checklist for Developers](https://www.sefism.com/checklists/linkedin-profile-checklist/) · [Fresh Graduate Job Search Checklist for Developers](https://www.sefism.com/checklists/fresh-graduate-job-search-checklist/) · [GitHub Profile Checklist for Developers](https://www.sefism.com/checklists/github-profile-checklist/) · [First 90 Days in a New Developer Job: Checklist](https://www.sefism.com/checklists/first-90-days-developer-checklist/) · [Freelance Developer Client Checklist](https://www.sefism.com/checklists/freelance-developer-client-checklist/) · [Open Source Contribution Checklist](https://www.sefism.com/checklists/open-source-contribution-checklist/) · [Remote Developer Job Checklist](https://www.sefism.com/checklists/remote-job-checklist/) · [Relocating Abroad for a Tech Job: Developer Checklist](https://www.sefism.com/checklists/relocating-abroad-developer-checklist/) · [Job Offer Evaluation Checklist for Developers](https://www.sefism.com/checklists/job-offer-evaluation-checklist/) · [Layoff Preparedness Checklist for Developers](https://www.sefism.com/checklists/layoff-preparedness-checklist/) · [Career Switch into Tech Checklist](https://www.sefism.com/checklists/career-switch-into-tech-checklist/) · [Developer Portfolio Website Checklist](https://www.sefism.com/checklists/portfolio-website-checklist/) |
 | **Build and earn** | [App Store and Google Play Launch Checklist](https://www.sefism.com/checklists/app-store-launch-checklist/) · [Getting Paid Internationally Checklist for Freelancers](https://www.sefism.com/checklists/getting-paid-internationally-checklist/) · [Freelance Platform Profile Checklist](https://www.sefism.com/checklists/freelance-platform-profile-checklist/) · [Selling Digital Products Checklist for Developers](https://www.sefism.com/checklists/selling-digital-products-checklist/) · [Indie Product Launch Checklist for Developers](https://www.sefism.com/checklists/indie-product-launch-checklist/) |
-| **Students** | [FYP Team and Supervisor Checklist](https://www.sefism.com/checklists/fyp-team-and-supervisor-checklist/) |
+| **Students** | [FYP Team and Supervisor Checklist](https://www.sefism.com/checklists/fyp-team-and-supervisor-checklist/) · [Internship Application Checklist for CS and IT Students](https://www.sefism.com/checklists/internship-application-checklist/) |
 
 <sub>[Browse on sefism.com](https://www.sefism.com/checklists/) · [Every checklist with its chapters](checklists.md)</sub>
 
@@ -1312,7 +1514,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Learning resources
 
-1495 curated resources, each reviewed on Sefism with who it suits and the level it assumes.
+1677 curated resources, each reviewed on Sefism with who it suits and the level it assumes.
 
 ### Top picks
 
@@ -1431,13 +1633,13 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 | Category | Resources | Free | Mostly |
 | :-- | :-: | :-: | :-- |
-| **[AI & Machine Learning](resources/ai.md)** | 315 | 268 | 118 tool, 67 guide, 34 course |
-| **[Web Development](resources/web-development.md)** | 223 | 215 | 81 guide, 29 tool, 22 course |
+| **[AI & Machine Learning](resources/ai.md)** | 316 | 269 | 118 tool, 67 guide, 34 course |
+| **[Web Development](resources/web-development.md)** | 332 | 319 | 127 guide, 44 tool, 33 roadmap |
 | **[System Design](resources/system-design.md)** | 96 | 74 | 52 guide, 12 course, 12 book |
 | **[Interview Prep](resources/interview-prep.md)** | 57 | 38 | 18 guide, 13 course, 9 platform |
-| **[Career Growth](resources/career.md)** | 368 | 302 | 78 guide, 44 platform, 38 book |
+| **[Career Growth](resources/career.md)** | 370 | 304 | 78 guide, 44 platform, 38 book |
 | **[Mentorship](resources/mentorship.md)** | 28 | 19 | 14 platform, 5 video, 3 community |
-| **[Other](resources/other.md)** | 408 | 383 | 123 guide, 48 course, 43 tool |
+| **[Other](resources/other.md)** | 478 | 443 | 145 guide, 58 tool, 51 course |
 
 <sub>[Filter on sefism.com](https://www.sefism.com/resources/) · [All categories](resources/README.md)</sub>
 
@@ -1445,7 +1647,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Pakistani and global tech companies
 
-507 companies hiring software engineers, 308 Pakistani and 199 top global tech companies, each with interview stages, reported pay ranges, perks and a careers link, and every claim labelled with its source.
+509 companies hiring software engineers, 310 Pakistani and 199 top global tech companies, each with interview stages, reported pay ranges, perks and a careers link, and every claim labelled with its source.
 
 <table>
 <tr>
@@ -1453,7 +1655,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 | Pakistan, by sector | Companies |
 | :-- | :-: |
-| [Software services](https://www.sefism.com/companies/?sector=services) | 131 |
+| [Software services](https://www.sefism.com/companies/?sector=services) | 133 |
 | [Fintech](https://www.sefism.com/companies/?sector=fintech) | 50 |
 | [Product engineering](https://www.sefism.com/companies/?sector=product) | 27 |
 | [E-commerce](https://www.sefism.com/companies/?sector=ecommerce) | 20 |
@@ -1472,9 +1674,9 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 | Pakistan, by city | Companies |
 | :-- | :-: |
-| [Karachi](https://www.sefism.com/companies/?city=karachi) | 148 |
-| [Lahore](https://www.sefism.com/companies/?city=lahore) | 140 |
-| [Islamabad](https://www.sefism.com/companies/?city=islamabad) | 88 |
+| [Karachi](https://www.sefism.com/companies/?city=karachi) | 150 |
+| [Lahore](https://www.sefism.com/companies/?city=lahore) | 141 |
+| [Islamabad](https://www.sefism.com/companies/?city=islamabad) | 89 |
 | [Rawalpindi](https://www.sefism.com/companies/?city=rawalpindi) | 9 |
 | [Faisalabad](https://www.sefism.com/companies/?city=faisalabad) | 4 |
 | [Multan](https://www.sefism.com/companies/?city=multan) | 3 |
@@ -1507,7 +1709,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 [Tech jobs at Pakistani and global companies](https://www.sefism.com/jobs/), graduate to senior: software, data, QA and design roles. Every job links to the company's own posting and shows when it was last checked. 202 open roles right now (92 in Pakistan, 110 global): 45 graduate · 90 junior · 33 mid-level · 34 senior.
 
-Looking beyond the list? [Companies hiring](https://www.sefism.com/jobs/companies/) puts the careers pages of 162 companies in one place. Hiring? Companies can post a role from the jobs page, and every submission is reviewed before it goes live.
+Looking beyond the list? [Companies hiring](https://www.sefism.com/jobs/companies/) puts the careers pages of 164 companies in one place. Hiring? Companies can post a role from the jobs page, and every submission is reviewed before it goes live.
 
 Jobs open and close often, so they live on the site rather than here.
 
@@ -1541,10 +1743,10 @@ Typical monthly pay in 2026, before tax, in PKR (k = thousand), at software hous
 
 ## Universities in Pakistan
 
-27 universities teaching Computer Science, Software Engineering, AI and IT, with campuses, admission windows, entry tests, merit formulas, fees and the companies that recruit from each.
+29 universities teaching Computer Science, Software Engineering, AI and IT, with campuses, admission windows, entry tests, merit formulas, fees and the companies that recruit from each.
 
 <details>
-<summary><b>All 27 universities</b></summary>
+<summary><b>All 29 universities</b></summary>
 
 | University | City | Sector |
 | :-- | :-- | :-- |
@@ -1558,6 +1760,7 @@ Typical monthly pay in 2026, before tax, in PKR (k = thousand), at software hous
 | [Institute of Business Administration, Karachi](https://www.sefism.com/universities/iba-karachi/) | Karachi | Public |
 | [Institute of Space Technology](https://www.sefism.com/universities/ist/) | Islamabad | Public |
 | [International Islamic University, Islamabad](https://www.sefism.com/universities/iiui/) | Islamabad | Public |
+| [Kinnaird College for Women](https://www.sefism.com/universities/kinnaird-college-for-women/) | Lahore | Public |
 | [Lahore University of Management Sciences](https://www.sefism.com/universities/lums/) | Lahore | Private |
 | [Mehran University of Engineering and Technology](https://www.sefism.com/universities/mehran-uet/) | Jamshoro | Public |
 | [Muhammad Ali Jinnah University](https://www.sefism.com/universities/muhammad-ali-jinnah-university/) | Karachi | Private |
@@ -1573,6 +1776,7 @@ Typical monthly pay in 2026, before tax, in PKR (k = thousand), at software hous
 | [University of Engineering and Technology, Taxila](https://www.sefism.com/universities/uet-taxila/) | Taxila | Public |
 | [University of Karachi](https://www.sefism.com/universities/university-of-karachi/) | Karachi | Public |
 | [University of Management and Technology](https://www.sefism.com/universities/umt/) | Lahore | Private |
+| [University of Peshawar](https://www.sefism.com/universities/university-of-peshawar/) | Peshawar | Public |
 | [University of the Punjab](https://www.sefism.com/universities/punjab-university/) | Lahore | Public |
 | [Virtual University of Pakistan](https://www.sefism.com/universities/virtual-university/) | Islamabad | Public |
 
@@ -1654,6 +1858,6 @@ Found a broken link or want something covered? [Open an issue](../../issues) or 
 ---
 
 <div align="center">
-<sub>Generated from <a href="https://www.sefism.com/">sefism.com</a> on 2026-10-31. The site is always the latest version.</sub><br>
+<sub>Generated from <a href="https://www.sefism.com/">sefism.com</a> on 2026-11-12. The site is always the latest version.</sub><br>
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>
 </div>

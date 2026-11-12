@@ -2,15 +2,15 @@
 
 [← Back to the Sefism Library](README.md)
 
-27 universities teaching Computer Science, Software Engineering, AI and IT. Each page covers campuses, degrees, admission windows, entry tests, merit formulas, fees and the companies that recruit from it.
+29 universities teaching Computer Science, Software Engineering, AI and IT. Each page covers campuses, degrees, admission windows, entry tests, merit formulas, fees and the companies that recruit from it.
 
 Browse at [sefism.com/universities](https://www.sefism.com/universities/).
 
 - [Islamabad](#islamabad) (11)
 - [Jamshoro](#jamshoro) (1)
 - [Karachi](#karachi) (5)
-- [Lahore](#lahore) (6)
-- [Peshawar](#peshawar) (1)
+- [Lahore](#lahore) (7)
+- [Peshawar](#peshawar) (2)
 - [Sukkur](#sukkur) (1)
 - [Taxila](#taxila) (1)
 - [Topi](#topi) (1)
@@ -52,6 +52,7 @@ Browse at [sefism.com/universities](https://www.sefism.com/universities/).
 | University | Sector | Campuses |
 | --- | --- | --- |
 | [Information Technology University of the Punjab](https://www.sefism.com/universities/itu/) | Public | Lahore |
+| [Kinnaird College for Women](https://www.sefism.com/universities/kinnaird-college-for-women/) | Public | Lahore |
 | [Lahore University of Management Sciences](https://www.sefism.com/universities/lums/) | Private | Lahore |
 | [University of Central Punjab](https://www.sefism.com/universities/ucp/) | Private | Lahore |
 | [University of Engineering and Technology, Lahore](https://www.sefism.com/universities/uet-lahore/) | Public | Lahore, Faisalabad, Narowal, Gujranwala |
@@ -63,6 +64,7 @@ Browse at [sefism.com/universities](https://www.sefism.com/universities/).
 | University | Sector | Campuses |
 | --- | --- | --- |
 | [University of Engineering & Technology, Peshawar](https://www.sefism.com/universities/uet-peshawar/) | Public | Peshawar, Abbottabad, Kohat |
+| [University of Peshawar](https://www.sefism.com/universities/university-of-peshawar/) | Public | Peshawar |
 
 ## Sukkur
 
@@ -84,6 +86,6 @@ Browse at [sefism.com/universities](https://www.sefism.com/universities/).
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

@@ -2,10 +2,44 @@
 
 [← Back to the Sefism Library](README.md)
 
-74 articles on AI engineering, software engineering and career growth, newest first.
+91 articles on AI engineering, software engineering and career growth, newest first.
 
 Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 
+- **[JavaScript or TypeScript First in 2026? An Honest Answer and a 16 Week Plan](https://www.sefism.com/blog/javascript-or-typescript-first/)**  
+  Should you learn JavaScript or TypeScript first in 2026?
+- **[Go vs Rust for Backend in 2026: Which Should You Use and Learn?](https://www.sefism.com/blog/go-vs-rust-for-backend-in-2026/)**  
+  Go vs Rust for backend services in 2026, compared on memory, concurrency, error handling, the web stack, tooling, performance, where each is used and what it means for jobs, with…
+- **[React vs Vue vs Angular in 2026: Which Should You Learn?](https://www.sefism.com/blog/react-vs-vue-vs-angular-2026/)**  
+  An honest 2026 comparison of React 19, Vue 3 and Angular 22: how each one thinks, where the jobs are, learning curve, performance, what the popularity numbers really mean, and a…
+- **[Swift vs Kotlin in 2026: Which Should You Learn First?](https://www.sefism.com/blog/swift-vs-kotlin-in-2026/)**  
+  Swift and Kotlin compared as of November 2026: how alike the two languages are, where they really differ on value types, memory, concurrency and tooling, where each runs beyond…
+- **[Flutter vs React Native in 2026: An Honest Comparison for Students and Developers](https://www.sefism.com/blog/flutter-vs-react-native-in-2026/)**  
+  Flutter or React Native in 2026?
+- **[C# vs C++ in 2026: Which Should You Learn for Games, Jobs and Performance?](https://www.sefism.com/blog/csharp-vs-cpp/)**  
+  C# or C++?
+- **[Is PHP Still Worth Learning in 2026? An Honest Look](https://www.sefism.com/blog/is-php-still-worth-learning-in-2026/)**  
+  Is PHP dead in 2026?
+- **[uv vs pip vs Poetry vs conda in 2026: Which Python Package Manager Should You Use?](https://www.sefism.com/blog/uv-vs-pip-vs-poetry/)**  
+  A practical comparison of uv, pip, Poetry and conda as of November 2026: what each one is for, current versions, lock files and the new pylock.toml standard, which to choose for…
+- **[How to Learn React in 2026: A Step by Step Path, and What to Skip](https://www.sefism.com/blog/how-to-learn-react-in-2026/)**  
+  The order I would learn React in today: JavaScript first, react.dev on Vite, state and effects properly, the React Compiler, TanStack Query, React Router, React 19 forms,…
+- **[Spring Boot 3 to 4 Migration Guide: What Changed, Java 25 and How to Upgrade Safely](https://www.sefism.com/blog/spring-boot-3-to-4-migration-guide/)**  
+  What changed in Spring Boot 4: Spring Framework 7, Jakarta EE 11, modular starters, Jackson 3, @MockitoBean, Undertow removal, API versioning, HTTP service clients and…
+- **[Next.js vs Express in 2026: Do You Need a Separate Node.js Backend?](https://www.sefism.com/blog/nextjs-vs-express-do-you-need-a-separate-backend/)**  
+  Next.js and Express are not rivals: one is a React framework with a server layer, the other a minimal Node.js web framework.
+- **[Django vs FastAPI in 2026: Which Python Framework Should You Learn?](https://www.sefism.com/blog/django-vs-fastapi-2026/)**  
+  Django or FastAPI?
+- **[Tech layoffs in November 2026: Canva, Squarespace, Block and what juniors should do](https://www.sefism.com/blog/tech-layoffs-november-2026/)**  
+  What Canva, Squarespace, Amazon, Fiserv and Block announced in early November 2026, what the data says about junior developers (fewer hires, not mass firing), and a calm,…
+- **[Pakistan's $4.6B IT exports in FY26: what it means for students and freshers](https://www.sefism.com/blog/pakistan-it-exports-fy26-what-it-means-for-students/)**  
+  Pakistan's IT and ITeS exports hit a record of about $4.6 billion in FY2025-26, freelancers earn about a quarter of it and the 0.25% tax rate runs to 2029.
+- **[Summer 2027 software engineering internships: what is open now and how to apply from Pakistan or India](https://www.sefism.com/blog/summer-2027-software-engineering-internships/)**  
+  Which summer 2027 software engineering internships were open on official careers pages in November 2026, which have closed, the work authorisation reality for students in…
+- **[New tech job titles in 2026, and which ones are really hiring](https://www.sefism.com/blog/new-tech-job-titles-2026/)**  
+  AI engineer, forward deployed engineer, context engineer, agent ops, AI consultant, data annotator, data center technician and more: what each 2026 job title means, the real…
+- **[GitHub Octoverse 2026: AI agents now start 40% of pull requests. What should juniors learn?](https://www.sefism.com/blog/github-octoverse-2026-ai-agents-pull-requests/)**  
+  GitHub's Octoverse 2026 says more than 40% of pull requests now start with an AI agent's draft.
 - **[Self-Awareness for Students: Strengths, Values and What You Want](https://www.sefism.com/blog/self-awareness-for-students-strengths-values-and-what-you-want/)**  
   A practical guide to knowing your strengths, values and energy, separating what you want from what is expected, and using it to choose a degree, a specialisation or a first job.
 - **[How to Stop Procrastinating as a Student: Methods That Work](https://www.sefism.com/blog/how-to-stop-procrastinating-as-a-student/)**  
@@ -25,7 +59,7 @@ Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 - **[How to Handle Rejection as a Student or Job Seeker](https://www.sefism.com/blog/how-to-handle-rejection-as-a-student-or-job-seeker/)**  
   Failed exams, a low CGPA, internship and job rejections, projects that did not work: what to do in the first 48 hours, how to learn without blaming yourself, and how to keep going.
 - **[IT Fresher Hiring in 2026: What TCS and Infosys Numbers Tell You](https://www.sefism.com/blog/it-fresher-hiring-2026-tcs-infosys/)**  
-  TCS has 25,000 fresher offers for FY27 after hiring more than 44,000 in FY26, and Infosys plans about 20,000.
+  TCS onboarded about 24,000 freshers in the first half of FY27 against 25,000 offers, Infosys is holding its 20,000 target, and tech openings hit an 18-month high in October 2026.
 - **[Free IT Courses in Pakistan: DigiSkills, NAVTTC and e-Rozgaar (2026)](https://www.sefism.com/blog/free-it-courses-in-pakistan/)**  
   DigiSkills, NAVTTC's Skills of Tomorrow and Punjab's e-Rozgaar compared: what each offers, eligibility, fees, batch timing, who should take which, and how to turn a free course…
 - **[JEPA vs LLM: Yann LeCun's World Models Explained for Developers](https://www.sefism.com/blog/jepa-vs-llm/)**  
@@ -46,8 +80,8 @@ Read them at [sefism.com/blog](https://www.sefism.com/blog/).
   AI work on freelance platforms is growing and paying more per hour, but templates are not a business.
 - **[Germany Opportunity Card for Software Developers: A 2026 Guide](https://www.sefism.com/blog/germany-opportunity-card-software-developers/)**  
   How Germany's Opportunity Card (Chancenkarte) works for developers: the points, the €13,092 proof of funds, official issue numbers for India and Pakistan, and an honest view of…
-- **[H-1B Changes 2026: What International Students Should Do Now](https://www.sefism.com/blog/h1b-changes-for-international-students/)**  
-  The H-1B lottery is now weighted by wage level, the $100,000 payment is tied up in the courts and the student status rule was paused.
+- **[H-1B and OPT Changes 2026: What International Students Should Do Now](https://www.sefism.com/blog/h1b-changes-for-international-students/)**  
+  The H-1B lottery is now weighted by wage level, two courts vacated the $100,000 payment, DHS proposed a $103,265 H-1B fee and $70,000 OPT fees, and the student status rule is…
 - **[Is Computer Science Still Worth It in 2026? What the US Data Says](https://www.sefism.com/blog/is-computer-science-worth-it/)**  
   CS graduates face higher unemployment than average, yet still out-earn almost every major.
 - **[How to Find a Mentor in Tech: A Practical Guide for 2026](https://www.sefism.com/blog/how-to-find-a-mentor-in-tech/)**  
@@ -157,6 +191,6 @@ Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

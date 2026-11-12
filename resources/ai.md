@@ -2,7 +2,7 @@
 
 [← Back to the Sefism Library](../README.md)
 
-315 resources, each with a short review on Sefism explaining who it is for.
+316 resources, each with a short review on Sefism explaining who it is for.
 
 [← All resource categories](README.md) · [This category on sefism.com](https://www.sefism.com/resources/?category=ai)
 
@@ -13,7 +13,7 @@
 - [Guide](#guide) (67)
 - [Cheat sheet](#cheat-sheet) (14)
 - [Best practices](#best-practices) (4)
-- [Checklist](#checklist) (6)
+- [Checklist](#checklist) (7)
 - [Platform](#platform) (13)
 - [Tool](#tool) (118)
 - [GitHub repo](#github-repo) (19)
@@ -197,6 +197,7 @@
 
 - [AI Agent Security Checklist](https://www.sefism.com/resources/sefism-ai-agent-security-checklist/) · Sefism · Free · Intermediate
 - [AI Feature Launch Checklist](https://www.sefism.com/resources/sefism-ai-feature-launch-checklist/) · Sefism · Free · Intermediate
+- [AI-Generated Pull Request Checklist](https://www.sefism.com/resources/sefism-ai-generated-pull-request-checklist/) · Sefism · Free · Intermediate
 - [EU AI Act Readiness Checklist](https://www.sefism.com/resources/sefism-eu-ai-act-readiness-checklist/) · Sefism · Free · Intermediate
 - [LLM Cost Optimization Checklist](https://www.sefism.com/resources/sefism-llm-cost-optimization-checklist/) · Sefism · Free · Intermediate
 - [LLM Evaluation Checklist](https://www.sefism.com/resources/sefism-llm-evaluation-checklist/) · Sefism · Free · Intermediate
@@ -404,6 +405,6 @@
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-10-31. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>
