@@ -66,6 +66,16 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <sub>Go through a release, a codebase or your career step by step</sub>
 </td>
 <td width="33%" valign="top">
+<a href="#habits-and-routines"><b>Habits</b></a>&nbsp;<sub>107</sub><br>
+<sub>Small habits for study, career, focus and health, each with a goal and a minimum</sub>
+</td>
+<td width="33%" valign="top">
+<a href="#habits-and-routines"><b>Routines</b></a>&nbsp;<sub>86</sub><br>
+<sub>Ready-made morning, study, workday and evening routines, habit by habit</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="#learning-resources"><b>Resources</b></a>&nbsp;<sub>1677</sub><br>
 <sub>Curated courses, books, guides, tools and repos</sub>
 </td>
@@ -73,12 +83,12 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <a href="#blog"><b>Blog</b></a>&nbsp;<sub>96</sub><br>
 <sub>AI engineering, software engineering and careers</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="#pakistani-and-global-tech-companies"><b>Companies</b></a>&nbsp;<sub>509</sub><br>
 <sub>Pakistani and global: hiring process, pay ranges and perks, every claim sourced</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="#jobs"><b>Jobs</b></a><br>
 <sub>Graduate to senior roles, each linked to the company posting and dated</sub>
@@ -87,12 +97,12 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <a href="#salary-guide"><b>Salary guide</b></a>&nbsp;<sub>40</sub><br>
 <sub>What tech roles and stacks pay in Pakistan, plus a take-home pay calculator</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="#universities-in-pakistan"><b>Universities</b></a>&nbsp;<sub>29</sub><br>
 <sub>Computing degrees, admissions, merit and fees</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="#internships"><b>Internships</b></a><br>
 <sub>Open internships, kept current on the site</sub>
@@ -101,8 +111,6 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <a href="#programmes-and-competitions"><b>Programmes</b></a>&nbsp;<sub>29</sub><br>
 <sub>Open source programmes, hackathons and contests for students</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.sefism.com/learn-for-free/"><b>Learn for free</b></a><br>
 <sub>Where to start: roadmaps, cheat sheets, resources and answers in one place</sub>
@@ -1522,6 +1530,45 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 | **Students** | [FYP Team and Supervisor Checklist](https://www.sefism.com/checklists/fyp-team-and-supervisor-checklist/) · [Internship Application Checklist for CS and IT Students](https://www.sefism.com/checklists/internship-application-checklist/) |
 
 <sub>[Browse on sefism.com](https://www.sefism.com/checklists/) · [Every checklist with its chapters](checklists.md)</sub>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+## Habits and routines
+
+107 habits and 86 routines for students and professionals. Every habit has a goal, a minimum for busy days, a cue, why it helps and the common traps. Routines put a few habits in order for a morning, a study session, a workday or an evening. Every habit and routine page is open to read, no account needed. Members track them free on their Today page, with streaks that forgive one missed day.
+
+| Category | Routines |
+| :-- | :-- |
+| **Career and job search** | [Job search evening](https://www.sefism.com/routines/job-search-evening/) · [Getting job-ready](https://www.sefism.com/routines/getting-job-ready/) · [Internship hunt](https://www.sefism.com/routines/internship-hunt/) · [First months in a new job](https://www.sefism.com/routines/first-months-new-job/) · [Career growth week](https://www.sefism.com/routines/career-growth-week/) · [Interview practice](https://www.sefism.com/routines/interview-practice/) · [Interview week](https://www.sefism.com/routines/interview-week/) · [Lead and grow others](https://www.sefism.com/routines/lead-and-grow-others/) · [Customer-facing engineer](https://www.sefism.com/routines/customer-facing-engineer/) · [Breaking into a non-coding tech role](https://www.sefism.com/routines/non-coding-tech-role/) · [Bouncing back after a layoff](https://www.sefism.com/routines/after-a-layoff/) · [Career switch plan](https://www.sefism.com/routines/career-switch-plan/) · [Job abroad plan](https://www.sefism.com/routines/job-abroad-plan/) · [The first job blueprint](https://www.sefism.com/routines/first-job-blueprint/) · [Your first 30 days after graduation](https://www.sefism.com/routines/first-30-days-after-graduation/) · [CV and profile polish](https://www.sefism.com/routines/cv-and-profile-polish/) · [A calmer job search](https://www.sefism.com/routines/calmer-job-search/) |
+| **Engineering and building** | [Build in public](https://www.sefism.com/routines/build-in-public/) · [Daily coding practice](https://www.sefism.com/routines/daily-coding-practice/) · [Engineer’s workday](https://www.sefism.com/routines/engineer-workday/) · [Open source Saturday](https://www.sefism.com/routines/open-source-saturday/) · [Frontend builder](https://www.sefism.com/routines/frontend-builder/) · [Backend builder](https://www.sefism.com/routines/backend-builder/) · [AI builder](https://www.sefism.com/routines/ai-builder/) · [Data practice](https://www.sefism.com/routines/data-practice/) · [Cloud lab](https://www.sefism.com/routines/cloud-lab/) · [Security practice](https://www.sefism.com/routines/security-practice/) · [Pattern drills](https://www.sefism.com/routines/pattern-drills/) · [Contest training](https://www.sefism.com/routines/contest-training/) · [Clean code practice](https://www.sefism.com/routines/clean-code-practice/) · [Test automation practice](https://www.sefism.com/routines/test-automation-practice/) · [Mobile app builder](https://www.sefism.com/routines/mobile-app-builder/) · [Design practice](https://www.sefism.com/routines/design-practice/) · [Full stack builder](https://www.sefism.com/routines/full-stack-builder/) · [Machine learning practice](https://www.sefism.com/routines/ml-practice/) · [AI-assisted coding](https://www.sefism.com/routines/ai-assisted-coding/) · [Data pipeline builder](https://www.sefism.com/routines/data-pipeline-builder/) · [Data science practice](https://www.sefism.com/routines/data-science-practice/) · [Query practice](https://www.sefism.com/routines/query-practice/) · [Debugging practice](https://www.sefism.com/routines/debugging-practice/) · [From junior to senior](https://www.sefism.com/routines/junior-to-senior/) |
+| **Study and learning** | [Student morning](https://www.sefism.com/routines/student-morning/) · [Focused study session](https://www.sefism.com/routines/focused-study-session/) · [Exam week](https://www.sefism.com/routines/exam-week/) · [Lecture day](https://www.sefism.com/routines/lecture-day/) · [Final year project week](https://www.sefism.com/routines/final-year-project-week/) · [Daily learning loop](https://www.sefism.com/routines/daily-learning-loop/) · [Language learning](https://www.sefism.com/routines/language-learning/) · [Learning a programming language](https://www.sefism.com/routines/learning-a-programming-language/) · [First programming steps](https://www.sefism.com/routines/first-programming-steps/) · [Study abroad application](https://www.sefism.com/routines/study-abroad-application/) · [From tutorials to building](https://www.sefism.com/routines/from-tutorials-to-building/) · [Technical reading](https://www.sefism.com/routines/technical-reading/) · [Weekly tech exploration](https://www.sefism.com/routines/weekly-tech-exploration/) · [Remember what you learn](https://www.sefism.com/routines/remember-what-you-learn/) |
+| **Personal brand and networking** | [Personal brand week](https://www.sefism.com/routines/personal-brand-week/) · [Build relationships that lead to referrals](https://www.sefism.com/routines/referral-relationships/) · [LinkedIn presence](https://www.sefism.com/routines/linkedin-presence/) · [Teach what you learn](https://www.sefism.com/routines/technical-content-creator/) · [Portfolio builder](https://www.sefism.com/routines/portfolio-builder/) |
+| **Freelancing and earning** | [Freelance week](https://www.sefism.com/routines/freelance-week/) · [Build and sell](https://www.sefism.com/routines/build-and-sell/) · [Client site builder](https://www.sefism.com/routines/client-site-builder/) |
+| **Focus and productivity** | [Developer morning](https://www.sefism.com/routines/developer-morning/) · [Workday shutdown](https://www.sefism.com/routines/workday-shutdown/) · [Sunday reset](https://www.sefism.com/routines/sunday-reset/) · [Remote workday start](https://www.sefism.com/routines/remote-workday-start/) · [Digital balance](https://www.sefism.com/routines/digital-balance/) · [Phone-free morning](https://www.sefism.com/routines/phone-free-morning/) · [Deep work days](https://www.sefism.com/routines/deep-work-days/) |
+| **Mind and wellbeing** | [Evening wind-down](https://www.sefism.com/routines/evening-wind-down/) · [Reset after a hard day](https://www.sefism.com/routines/hard-day-reset/) · [Calm evening](https://www.sefism.com/routines/calm-evening/) · [Time for you](https://www.sefism.com/routines/time-for-you/) · [Confidence builder](https://www.sefism.com/routines/confidence-builder/) · [Self-reflection](https://www.sefism.com/routines/self-reflection/) · [Your path and your family](https://www.sefism.com/routines/your-path-and-your-family/) · [Speak up practice](https://www.sefism.com/routines/speak-up-practice/) · [Burnout prevention](https://www.sefism.com/routines/burnout-prevention/) |
+| **Health and energy** | [Energy basics](https://www.sefism.com/routines/energy-basics/) · [Better sleep](https://www.sefism.com/routines/better-sleep/) · [Healthy desk day](https://www.sefism.com/routines/healthy-desk-day/) · [Fitness basics](https://www.sefism.com/routines/fitness-basics/) |
+| **Money and home** | [Living on your own](https://www.sefism.com/routines/living-on-your-own/) · [Money basics](https://www.sefism.com/routines/money-basics/) · [Weekend home reset](https://www.sefism.com/routines/weekend-reset/) |
+
+<details>
+<summary><b>All 107 habits</b></summary>
+
+**Study and learning** (32): [Review yesterday's notes](https://www.sefism.com/habits/review-yesterdays-notes/) · [Test yourself before rereading](https://www.sefism.com/habits/test-yourself/) · [Solve one coding problem](https://www.sefism.com/habits/solve-one-coding-problem/) · [Read 10 pages of a technical book](https://www.sefism.com/habits/read-ten-pages/) · [Explain one idea in your own words](https://www.sefism.com/habits/explain-it-back/) · [Plan the week ahead](https://www.sefism.com/habits/plan-the-week/) · [Review flashcards with spaced repetition](https://www.sefism.com/habits/review-flashcards/) · [Mix problem types when you practise](https://www.sefism.com/habits/mix-practice-problems/) · [Preview before class](https://www.sefism.com/habits/preview-before-class/) · [Study in 25 minute sprints](https://www.sefism.com/habits/timed-study-sprint/) · [Ask one question](https://www.sefism.com/habits/ask-one-question/) · [Practise a language for 10 minutes](https://www.sefism.com/habits/practise-a-language/) · [Work on your final year project](https://www.sefism.com/habits/work-on-fyp/) · [Send your supervisor a weekly update](https://www.sefism.com/habits/update-your-supervisor/) · [Work through one roadmap topic](https://www.sefism.com/habits/work-through-roadmap-topic/) · [Review one cheat sheet section](https://www.sefism.com/habits/review-a-cheat-sheet/) · [Build one small piece of UI](https://www.sefism.com/habits/build-one-ui-piece/) · [Build or improve one API endpoint](https://www.sefism.com/habits/build-one-endpoint/) · [Write one test for your code](https://www.sefism.com/habits/write-one-test/) · [Run one small AI experiment](https://www.sefism.com/habits/run-one-ai-experiment/) · [Practise one database query](https://www.sefism.com/habits/practise-one-database-query/) · [Answer one question with real data](https://www.sefism.com/habits/answer-one-data-question/) · [Do one small cloud or DevOps lab](https://www.sefism.com/habits/do-one-cloud-lab/) · [Solve one security practice challenge](https://www.sefism.com/habits/solve-one-security-challenge/) · [Do one exercise in the language you are learning](https://www.sefism.com/habits/do-one-language-exercise/) · [Take part in one timed contest](https://www.sefism.com/habits/join-a-timed-contest/) · [Critique or redesign one screen](https://www.sefism.com/habits/critique-one-design/) · [Research one university programme or scholarship](https://www.sefism.com/habits/research-one-programme/) · [Investigate one bug to its root cause](https://www.sefism.com/habits/debug-one-bug/) · [Refactor one small piece of code](https://www.sefism.com/habits/refactor-one-piece/) · [Read the official docs for one tool](https://www.sefism.com/habits/read-official-docs/) · [Try one new tool or technology](https://www.sefism.com/habits/try-one-new-tool/)
+
+**Career growth** (30): [Push code to a side project](https://www.sefism.com/habits/commit-to-a-side-project/) · [Write one line in a learning log](https://www.sefism.com/habits/learning-log/) · [Update your wins document](https://www.sefism.com/habits/update-wins-document/) · [Reach out to one person](https://www.sefism.com/habits/reach-out-to-one-person/) · [Share one thing you learned](https://www.sefism.com/habits/share-what-you-learned/) · [Read two job posts for your next role](https://www.sefism.com/habits/read-job-posts/) · [Send one tailored application](https://www.sefism.com/habits/send-one-application/) · [Review one pull request carefully](https://www.sefism.com/habits/review-a-pull-request/) · [Write it down as you build](https://www.sefism.com/habits/document-as-you-go/) · [Prepare for your 1:1](https://www.sefism.com/habits/prepare-for-one-on-one/) · [Contribute to open source](https://www.sefism.com/habits/contribute-to-open-source/) · [Write for 15 minutes](https://www.sefism.com/habits/write-for-fifteen-minutes/) · [Ask for feedback on one thing](https://www.sefism.com/habits/ask-for-feedback/) · [Help someone one step behind you](https://www.sefism.com/habits/help-someone-behind-you/) · [Add one story to your interview story bank](https://www.sefism.com/habits/write-interview-story/) · [Practise one interview answer out loud](https://www.sefism.com/habits/practise-answer-aloud/) · [Solve a problem while thinking aloud](https://www.sefism.com/habits/think-aloud-coding/) · [Do a mock interview](https://www.sefism.com/habits/mock-interview/) · [Explain one of your projects in two minutes](https://www.sefism.com/habits/explain-your-project/) · [Research one company you want to join](https://www.sefism.com/habits/research-a-company/) · [Write notes after an interview](https://www.sefism.com/habits/reflect-after-interview/) · [Read one real career question](https://www.sefism.com/habits/read-a-career-question/) · [Fix one item from a checklist](https://www.sefism.com/habits/fix-one-checklist-item/) · [Check new jobs and internships](https://www.sefism.com/habits/check-new-openings/) · [Send one freelance proposal or client message](https://www.sefism.com/habits/send-one-proposal/) · [Talk to one user or potential customer](https://www.sefism.com/habits/talk-to-one-user/) · [Read one engineering article](https://www.sefism.com/habits/read-an-engineering-article/) · [Improve one section of your CV](https://www.sefism.com/habits/improve-one-cv-section/) · [Leave thoughtful comments on posts in your field](https://www.sefism.com/habits/comment-thoughtfully/) · [Polish one portfolio piece](https://www.sefism.com/habits/polish-one-portfolio-piece/)
+
+**Focus and planning** (12): [Pick today's top 3](https://www.sefism.com/habits/pick-top-three/) · [One deep work block, phone away](https://www.sefism.com/habits/deep-work-block/) · [Check messages at set times](https://www.sefism.com/habits/messages-at-set-times/) · [Phone charges outside the bedroom](https://www.sefism.com/habits/phone-out-of-bedroom/) · [End-of-day shutdown](https://www.sefism.com/habits/shutdown-ritual/) · [Plan tomorrow tonight](https://www.sefism.com/habits/plan-tomorrow/) · [Weekly review](https://www.sefism.com/habits/weekly-review/) · [Start with the hardest task](https://www.sefism.com/habits/hardest-task-first/) · [Social media in one window a day](https://www.sefism.com/habits/social-media-window/) · [Check your screen time](https://www.sefism.com/habits/check-screen-time/) · [Clear your inbox to a short list](https://www.sefism.com/habits/process-inbox/) · [Keep the first hour phone-free](https://www.sefism.com/habits/phone-free-first-hour/)
+
+**Health and energy** (13): [Glass of water after waking](https://www.sefism.com/habits/water-after-waking/) · [Walk for 10 minutes](https://www.sefism.com/habits/ten-minute-walk/) · [Exercise for 20 minutes](https://www.sefism.com/habits/exercise-twenty-minutes/) · [Take screen breaks](https://www.sefism.com/habits/screen-breaks/) · [Wake up at the same time](https://www.sefism.com/habits/same-wake-up-time/) · [Screens off 30 minutes before bed](https://www.sefism.com/habits/screens-off-before-bed/) · [Get outside in daylight](https://www.sefism.com/habits/morning-daylight/) · [Go to bed at the same time](https://www.sefism.com/habits/same-bedtime/) · [No caffeine in the late afternoon](https://www.sefism.com/habits/no-caffeine-late/) · [Strength training](https://www.sefism.com/habits/strength-training/) · [Stretch for five minutes](https://www.sefism.com/habits/stretch-five-minutes/) · [Fruit or vegetables with every meal](https://www.sefism.com/habits/fruit-and-vegetables/) · [Take calls while walking](https://www.sefism.com/habits/walk-while-on-calls/)
+
+**Mind and connection** (9): [Write three good things](https://www.sefism.com/habits/three-good-things/) · [Five minute journal](https://www.sefism.com/habits/five-minute-journal/) · [Two minutes of slow breathing](https://www.sefism.com/habits/slow-breathing/) · [Message someone you care about](https://www.sefism.com/habits/message-someone-you-care-about/) · [Read something just for fun](https://www.sefism.com/habits/read-for-fun/) · [Send a thank-you message](https://www.sefism.com/habits/send-a-thank-you/) · [Keep worries for a set time](https://www.sefism.com/habits/worry-time/) · [Talk to yourself like a friend](https://www.sefism.com/habits/kind-self-talk/) · [Make time for a hobby](https://www.sefism.com/habits/time-for-a-hobby/)
+
+**Money** (5): [Note today's spending](https://www.sefism.com/habits/note-spending/) · [Weekly money check](https://www.sefism.com/habits/weekly-money-check/) · [Save a fixed amount each week](https://www.sefism.com/habits/save-every-week/) · [Have a no-spend day](https://www.sefism.com/habits/no-spend-day/) · [Learn about money for 10 minutes](https://www.sefism.com/habits/learn-about-money/)
+
+**Home and life** (6): [Make your bed](https://www.sefism.com/habits/make-your-bed/) · [Ten minute tidy](https://www.sefism.com/habits/ten-minute-tidy/) · [Clear your desk at the end of the day](https://www.sefism.com/habits/clear-your-desk/) · [Plan the week’s meals](https://www.sefism.com/habits/plan-weekly-meals/) · [Cook a simple meal](https://www.sefism.com/habits/cook-a-simple-meal/) · [Weekly life admin](https://www.sefism.com/habits/weekly-life-admin/)
+
+</details>
+
+<sub>[Habits on sefism.com](https://www.sefism.com/habits/) · [Routines on sefism.com](https://www.sefism.com/routines/) · [Every habit with its goal and minimum](habits.md) · [Every routine, habit by habit](routines.md)</sub>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
