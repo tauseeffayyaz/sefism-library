@@ -2,10 +2,20 @@
 
 [← Back to the Sefism Library](README.md)
 
-91 articles on AI engineering, software engineering and career growth, newest first.
+96 articles on AI engineering, software engineering and career growth, newest first.
 
 Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 
+- **[Interview Practice Routine: How to Prepare for a Software Engineer Interview in 4 Weeks](https://www.sefism.com/blog/interview-practice-routine/)**  
+  A four-week interview practice routine you run on your own: a STAR story bank, answering out loud and recording yourself, thinking aloud while coding, mock interviews with peers,…
+- **[How to Build Habits That Stick: A Practical Guide for Students and Professionals](https://www.sefism.com/blog/how-to-build-habits-that-stick/)**  
+  How to build habits that last: a tiny minimum for every habit, cues and if-then plans, environment design, weekly targets versus daily streaks, the never-miss-twice rule, pausing…
+- **[How to Fix Your Sleep Schedule as a Student (Even Before Exams)](https://www.sefism.com/blog/how-to-fix-your-sleep-schedule-as-a-student/)**  
+  An evidence-based guide to fixing a late or irregular sleep schedule: anchor your wake-up time, shift bedtime in small steps, use morning light, cut late caffeine, nap well and…
+- **[Daily Routine for Students: A Realistic Plan That Survives Exam Season](https://www.sefism.com/blog/daily-routine-for-students/)**  
+  A daily routine for university and college students that still works on bad days: a class-day schedule, a study-session routine, exam-week changes, weekends, hostel and home…
+- **[Daily Routine for Software Engineers: Protect Deep Work, Keep Your Evenings](https://www.sefism.com/blog/daily-routine-for-software-engineers/)**  
+  A realistic workday routine for software engineers in the office, hybrid or remote: a morning start, one protected deep work block, batched messages and reviews, a healthy desk…
 - **[JavaScript or TypeScript First in 2026? An Honest Answer and a 16 Week Plan](https://www.sefism.com/blog/javascript-or-typescript-first/)**  
   Should you learn JavaScript or TypeScript first in 2026?
 - **[Go vs Rust for Backend in 2026: Which Should You Use and Learn?](https://www.sefism.com/blog/go-vs-rust-for-backend-in-2026/)**  
@@ -191,6 +201,6 @@ Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

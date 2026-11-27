@@ -2,16 +2,16 @@
 
 [← Back to the Sefism Library](README.md)
 
-290 real questions developers ask about starting out, learning, job hunting and growing a career, each with a written answer. Anonymised: no names, universities or employers.
+298 real questions developers ask about starting out, learning, job hunting and growing a career, each with a written answer. Anonymised: no names, universities or employers.
 
 Browse them all at [sefism.com/questions](https://www.sefism.com/questions/).
 
 - [Starting out](#starting-out) (43)
 - [Switching into tech](#switching-into-tech) (8)
-- [Job search](#job-search) (55)
-- [Learning and skills](#learning-and-skills) (98)
-- [Career growth](#career-growth) (60)
-- [Confidence and consistency](#confidence-and-consistency) (26)
+- [Job search](#job-search) (56)
+- [Learning and skills](#learning-and-skills) (100)
+- [Career growth](#career-growth) (62)
+- [Confidence and consistency](#confidence-and-consistency) (29)
 
 ## Starting out
 
@@ -100,6 +100,7 @@ _Applications, shortlisting, technical rounds and remote work._
 - [Is JavaScript enough to get a job in 2026?](https://www.sefism.com/questions/is-javascript-enough-to-get-a-job-in-2026/) · asked 11 times
 - [Is Unity and C# enough to get a game developer job?](https://www.sefism.com/questions/is-unity-and-csharp-enough-to-get-a-game-developer-job/) · asked 11 times
 - [How do I know when I am actually ready to apply for software engineering jobs?](https://www.sefism.com/questions/how-to-know-when-you-are-ready-to-apply-for-jobs/) · asked 10 times
+- [How do I practise for interviews while working full-time?](https://www.sefism.com/questions/how-do-i-practise-for-interviews-while-working-full-time/) · asked 10 times
 - [How long does it take to get a first developer job after graduating or learning to code?](https://www.sefism.com/questions/how-long-does-it-take-to-find-a-first-developer-job/) · asked 10 times
 - [Is FastAPI enough to get a backend job?](https://www.sefism.com/questions/is-fastapi-enough-to-get-a-backend-job/) · asked 10 times
 - [When do summer internships open, and how early should I apply?](https://www.sefism.com/questions/when-do-summer-internships-open/) · asked 10 times
@@ -148,6 +149,7 @@ _What to learn, in what order, and how to learn it properly._
 - [Is Java worth learning in 2026?](https://www.sefism.com/questions/is-java-worth-learning-in-2026/) · asked 13 times
 - [Is Node.js still worth learning for backend in 2026?](https://www.sefism.com/questions/is-nodejs-worth-learning-for-backend-in-2026/) · asked 13 times
 - [Should I learn Python or JavaScript first?](https://www.sefism.com/questions/should-i-learn-python-or-javascript-first/) · asked 13 times
+- [How do I fix my sleep before exams?](https://www.sefism.com/questions/how-do-i-fix-my-sleep-before-exams/) · asked 12 times
 - [How do I know if code written by an AI tool is actually correct?](https://www.sefism.com/questions/how-to-check-if-ai-generated-code-is-correct/) · asked 12 times
 - [How do I use AI to become a better engineer instead of becoming dependent on it?](https://www.sefism.com/questions/how-to-use-ai-to-become-a-better-engineer/) · asked 12 times
 - [How many hours a day should I code to become a software engineer?](https://www.sefism.com/questions/how-many-hours-a-day-should-i-code/) · asked 12 times
@@ -175,6 +177,7 @@ _What to learn, in what order, and how to learn it properly._
 - [Is Swift worth learning in 2026?](https://www.sefism.com/questions/is-swift-worth-learning-in-2026/) · asked 11 times
 - [PHP or Node.js for my first backend job?](https://www.sefism.com/questions/php-or-nodejs-for-my-first-backend-job/) · asked 11 times
 - [Should I learn Dart before Flutter, or learn both together?](https://www.sefism.com/questions/should-i-learn-dart-before-flutter/) · asked 11 times
+- [What is a good daily routine for a computer science student?](https://www.sefism.com/questions/what-is-a-good-daily-routine-for-a-computer-science-student/) · asked 11 times
 - [What is the best way to learn coding for free?](https://www.sefism.com/questions/best-way-to-learn-coding-for-free/) · asked 11 times
 - [When should I stop taking courses and start building things?](https://www.sefism.com/questions/when-to-stop-taking-courses-and-start-building/) · asked 11 times
 - [Do I need Docker and Kubernetes as a junior developer?](https://www.sefism.com/questions/do-junior-developers-need-docker-and-kubernetes/) · asked 10 times
@@ -243,6 +246,7 @@ _Changing direction, changing companies, and what comes next._
 
 - [Is a UK master's still worth it in 2026?](https://www.sefism.com/questions/is-a-uk-masters-worth-it-in-2026/) · asked 14 times
 - [Which freelance skills is AI replacing, and what should I switch to?](https://www.sefism.com/questions/which-freelance-skills-is-ai-replacing/) · asked 14 times
+- [How do I balance a full-time developer job and learning new skills?](https://www.sefism.com/questions/how-do-i-balance-a-full-time-job-and-learning-new-skills/) · asked 13 times
 - [How do I negotiate my salary when switching to a new developer job?](https://www.sefism.com/questions/how-to-negotiate-salary-when-switching-developer-jobs/) · asked 13 times
 - [How do I stay relevant as a developer as AI tools improve?](https://www.sefism.com/questions/how-to-stay-relevant-as-a-developer-as-ai-improves/) · asked 12 times
 - [How often should I switch jobs as a developer?](https://www.sefism.com/questions/how-often-should-a-developer-switch-jobs/) · asked 12 times
@@ -258,6 +262,7 @@ _Changing direction, changing companies, and what comes next._
 - [How do I learn to write clean code as a junior developer?](https://www.sefism.com/questions/how-to-learn-to-write-clean-code-as-a-junior-developer/) · asked 9 times
 - [Is data annotation a real career or just gig work?](https://www.sefism.com/questions/is-data-annotation-a-real-career/) · asked 9 times
 - [Should I register as a freelancer with PSEB, and is it worth it?](https://www.sefism.com/questions/pseb-freelancer-registration-is-it-worth-it/) · asked 9 times
+- [What does a good daily routine look like for a remote developer?](https://www.sefism.com/questions/what-does-a-good-daily-routine-look-like-for-a-remote-developer/) · asked 9 times
 - [What is the difference between a forward deployed engineer, a solutions engineer and a sales engineer?](https://www.sefism.com/questions/forward-deployed-engineer-vs-solutions-engineer-vs-sales-engineer/) · asked 9 times
 - [Can I make a career with AI image and video generation?](https://www.sefism.com/questions/can-i-make-a-career-with-ai-image-and-video-generation/) · asked 8 times
 - [How do I ask for help at work without making people think I am incompetent?](https://www.sefism.com/questions/how-to-ask-for-help-without-looking-incompetent/) · asked 8 times
@@ -322,10 +327,13 @@ _Staying on track, and the feeling of not being good enough._
 - [How do I avoid burnout while learning to code alongside university or a job?](https://www.sefism.com/questions/how-to-avoid-burnout-while-learning-to-code/) · asked 9 times
 - [How do I learn to code while working a full-time job that is not in tech?](https://www.sefism.com/questions/how-to-learn-to-code-while-working-a-full-time-non-tech-job/) · asked 9 times
 - [I have been learning to code for months and I still hate it. Should I quit software engineering?](https://www.sefism.com/questions/learning-to-code-for-months-and-still-hate-it/) · asked 9 times
+- [I keep breaking my streak. How do I restart a habit?](https://www.sefism.com/questions/i-keep-breaking-my-streak-how-do-i-restart-a-habit/) · asked 9 times
 - [Is it normal to feel anxious about layoffs as a junior developer?](https://www.sefism.com/questions/anxious-about-layoffs-as-a-junior-developer/) · asked 9 times
+- [How many habits should I start at once?](https://www.sefism.com/questions/how-many-habits-should-i-start-at-once/) · asked 8 times
 - [My family wants me to choose a different career than tech. How do I handle the pressure?](https://www.sefism.com/questions/how-to-handle-family-pressure-about-your-career-choice/) · asked 8 times
 - [How do I stop overthinking my future in tech and just focus on learning?](https://www.sefism.com/questions/how-to-stop-overthinking-your-future-in-tech/) · asked 7 times
 - [I feel anxious whenever I have to code in front of someone. How do I get comfortable being evaluated?](https://www.sefism.com/questions/how-to-stop-feeling-anxious-when-coding-in-front-of-someone/) · asked 7 times
+- [Should I wake up at 5am to be more productive?](https://www.sefism.com/questions/should-i-wake-up-at-5am-to-be-more-productive/) · asked 7 times
 - [How do I deal with feeling I am not good enough for a tech career?](https://www.sefism.com/questions/how-to-deal-with-feeling-not-good-enough-for-tech/) · asked 6 times
 - [How do I stay consistent when learning to code?](https://www.sefism.com/questions/how-to-stay-consistent-when-learning-to-code/) · asked 6 times
 - [I am afraid to ask questions in class or in online developer communities. How do I get over the fear of looking stupid?](https://www.sefism.com/questions/afraid-to-ask-questions-in-class-or-online-developer-communities/) · asked 6 times
@@ -335,6 +343,6 @@ _Staying on track, and the feeling of not being good enough._
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

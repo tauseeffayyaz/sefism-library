@@ -27,7 +27,7 @@ Modern React best practices for 2026: pure components, lean state, fewer effects
 
 Modern CSS best practices: cascade layers, low specificity, custom properties, Grid and Flexbox layout, responsive design, container queries, :has() and nesting, plus Tailwind CSS v4 tips.
 
-- **Chapters:** 9, with 37 practices
+- **Chapters:** 9, with 38 practices
 - **For:** frontend and full stack developers
 
 ### [TypeScript Best Practices](https://www.sefism.com/best-practices/typescript-best-practices/)
@@ -41,7 +41,7 @@ Modern TypeScript best practices for 2026: strict settings, TypeScript 7, modeli
 
 Next.js 16 App Router best practices: Server Components, Cache Components and use cache, secure Server Actions, proxy.ts, metadata and images.
 
-- **Chapters:** 7, with 33 practices
+- **Chapters:** 7, with 34 practices
 - **For:** full stack and frontend developers
 
 ### [Node.js API Best Practices](https://www.sefism.com/best-practices/nodejs-api-best-practices/)
@@ -69,7 +69,7 @@ Code review best practices for reviewers and authors: the approval standard, wha
 
 Write smaller, faster, safer Docker images: multi-stage Dockerfiles, layer caching, non-root users, build secrets, health checks and Compose.
 
-- **Chapters:** 6, with 28 practices
+- **Chapters:** 6, with 29 practices
 - **For:** backend and full-stack developers
 
 ### [PostgreSQL Best Practices](https://www.sefism.com/best-practices/postgresql-best-practices/)
@@ -104,7 +104,7 @@ Testing best practices for unit, integration and end-to-end tests: test design, 
 
 Flutter best practices for 2026: sound null safety, cheap build methods, layered architecture, smooth frames, go_router, accessibility, testing and safe releases.
 
-- **Chapters:** 8, with 41 practices
+- **Chapters:** 8, with 43 practices
 - **For:** Flutter and mobile developers
 
 ### [Spring Boot Best Practices](https://www.sefism.com/best-practices/spring-boot-best-practices/)
@@ -171,7 +171,7 @@ Know when production is hurting users and why: SLOs, golden signals, metric nami
 
 How to build data pipelines you can re-run, test and trust: idempotent tasks, orchestrator hygiene, layered transformations, data tests, freshness, ownership and monitoring.
 
-- **Chapters:** 6, with 23 practices
+- **Chapters:** 6, with 24 practices
 - **For:** data and backend engineers building pipelines
 
 ### [Data Analysis Best Practices](https://www.sefism.com/best-practices/data-analysis-best-practices/)
@@ -215,7 +215,7 @@ Keep API keys, passwords and tokens out of git, logs and browser bundles: secret
 
 Build sign-in that holds up: password rules from NIST, Argon2id hashing, login throttling, MFA and passkeys, secure sessions and safe account recovery.
 
-- **Chapters:** 6, with 25 practices
+- **Chapters:** 6, with 26 practices
 - **For:** developers who build sign-in and accounts
 
 ### [Secure Coding Best Practices](https://www.sefism.com/best-practices/secure-coding-best-practices/)
@@ -259,7 +259,7 @@ Make threat modeling a routine part of building features: the four questions, da
 
 How to build LLM apps and agents that hold up in production: prompts, evals, prompt injection, tool permissions, cost, logging and privacy.
 
-- **Chapters:** 7, with 31 practices
+- **Chapters:** 7, with 33 practices
 - **For:** developers building with LLM APIs
 - **Free in full**
 
@@ -267,7 +267,7 @@ How to build LLM apps and agents that hold up in production: prompts, evals, pro
 
 How to write prompts that work the same way on the hundredth input as on the first: clear instructions, structure, examples, reasoning, output control and testing.
 
-- **Chapters:** 6, with 24 practices
+- **Chapters:** 6, with 25 practices
 - **For:** developers writing prompts for LLM features
 
 ### [Best Practices for Building AI Agents](https://www.sefism.com/best-practices/ai-agent-best-practices/)
@@ -281,7 +281,7 @@ How to design AI agents that finish real tasks: when to use one, tool design, co
 
 How to get reliable code from AI coding assistants and agents: instruction files, task prompts, verification, review, security, dependencies and session hygiene.
 
-- **Chapters:** 6, with 24 practices
+- **Chapters:** 6, with 25 practices
 - **For:** developers using AI coding assistants
 
 ## Career
@@ -348,7 +348,7 @@ Freelancing best practices for developers: pick a niche, find clients, price hou
 
 Build and grow a small software product as a developer: validate demand, scope the MVP, price and package, onboard and activate users, track MRR and churn, support, ship steadily, know when to stop.
 
-- **Chapters:** 8, with 32 practices
+- **Chapters:** 8, with 33 practices
 - **For:** developers building their own software product
 
 ## Students
@@ -357,7 +357,7 @@ Build and grow a small software product as a developer: validate demand, scope t
 
 Choose and scope a final year project, then write a proposal with a clear problem, testable objectives, a short literature review, method, feasibility, timeline and risks.
 
-- **Chapters:** 8, with 29 practices
+- **Chapters:** 8, with 30 practices
 - **For:** final year and capstone students in computing
 - **Free in full**
 
@@ -379,6 +379,6 @@ Present and defend your final year project well: clear slides, a live demo with 
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

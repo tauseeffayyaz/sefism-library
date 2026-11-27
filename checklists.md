@@ -9,8 +9,8 @@
 - [Data and ML](#data-and-ml) (4)
 - [Security](#security) (5)
 - [AI](#ai) (7)
-- [Career](#career) (12)
-- [Build and earn](#build-and-earn) (5)
+- [Career](#career) (11)
+- [Build and earn](#build-and-earn) (6)
 - [Students](#students) (2)
 
 ## Stacks and tools
@@ -26,7 +26,7 @@ A practical web accessibility checklist built on WCAG 2.2 level AA, with a sever
 
 A practical web performance checklist built on Core Web Vitals: LCP, INP and CLS, with a severity and a concrete way to verify every check.
 
-- **Chapters:** 8, with 35 checks
+- **Chapters:** 8, with 37 checks
 - **For:** web developers shipping to production
 
 ### [Pull Request Checklist: Before You Open a PR](https://www.sefism.com/checklists/pull-request-checklist/)
@@ -42,7 +42,7 @@ A pull request checklist to run before you ask for review: scope and size, a cle
 
 Prepare for and handle production incidents: on-call, severity levels, declaring, roles, mitigation, security containment, status updates and blameless postmortems.
 
-- **Chapters:** 7, with 37 checks
+- **Chapters:** 7, with 38 checks
 - **For:** engineering teams that run production systems
 
 ### [Production Readiness Checklist](https://www.sefism.com/checklists/production-readiness-checklist/)
@@ -56,21 +56,21 @@ Check a service before it takes real traffic: ownership, SLOs, capacity, timeout
 
 Verify a workload and its cluster before real traffic: requests and limits, probes, PDBs, spread, Pod Security, RBAC, network policies, secrets, images, autoscaling, upgrades and backups.
 
-- **Chapters:** 9, with 46 checks
+- **Chapters:** 9, with 48 checks
 - **For:** teams taking a workload to production on Kubernetes
 
 ### [Cloud Cost Optimization Checklist](https://www.sefism.com/checklists/cloud-cost-optimization-checklist/)
 
 FinOps for engineers: tagging and allocation, budgets and anomaly alerts, rightsizing, scheduling, commitments, storage lifecycle, egress, idle resources and unit cost metrics.
 
-- **Chapters:** 9, with 37 checks
+- **Chapters:** 9, with 40 checks
 - **For:** engineers who own cloud workloads and their bill
 
 ### [Disaster Recovery Checklist](https://www.sefism.com/checklists/disaster-recovery-checklist/)
 
 Backups and DR you can prove: RPO and RTO per system, backup coverage, off-site and immutable copies, restore tests, zone and region choices, runbooks, drills, dependencies and communication.
 
-- **Chapters:** 7, with 39 checks
+- **Chapters:** 7, with 40 checks
 - **For:** teams responsible for data and uptime
 
 ### [Software Supply Chain Security Checklist](https://www.sefism.com/checklists/software-supply-chain-security-checklist/)
@@ -114,7 +114,7 @@ An analytics dashboard checklist for launch day: purpose and audience, metric de
 
 A data privacy checklist for people who build with personal data: inventory, minimization, PII classification, pseudonymization, retention, access, transfers, logging, vendors and breaches.
 
-- **Chapters:** 11, with 40 checks
+- **Chapters:** 11, with 41 checks
 - **For:** engineers and analysts handling personal data
 
 ## Security
@@ -123,7 +123,7 @@ A data privacy checklist for people who build with personal data: inventory, min
 
 A practical web application security checklist built on the OWASP Top 10:2025 and ASVS 5.0, with a severity and a way to verify every check.
 
-- **Chapters:** 8, with 35 checks
+- **Chapters:** 9, with 39 checks
 - **For:** web developers shipping to production
 - **Free in full**
 
@@ -131,7 +131,7 @@ A practical web application security checklist built on the OWASP Top 10:2025 an
 
 Check your REST or GraphQL API against the OWASP API Security Top 10: authentication, object authorization, rate limits, input validation, SSRF, CORS and logging.
 
-- **Chapters:** 7, with 35 checks
+- **Chapters:** 7, with 38 checks
 - **For:** backend and full-stack developers
 
 ### [Linux Server Hardening Checklist](https://www.sefism.com/checklists/linux-server-hardening-checklist/)
@@ -152,7 +152,7 @@ Lock down an AWS account: root user, IAM Identity Center, roles instead of keys,
 
 Check an Android or iOS app against OWASP MASVS: data storage, network security, authentication, platform interaction, code quality, resilience and privacy.
 
-- **Chapters:** 8, with 36 checks
+- **Chapters:** 8, with 37 checks
 - **For:** Android, iOS and cross-platform developers
 
 ## AI
@@ -182,14 +182,14 @@ An AI feature launch checklist: use case fit, evals, UX for errors, disclosure, 
 
 An AI agent and MCP security checklist: least-privilege tools, MCP server auth, prompt injection through tool output, approvals, sandboxing, secrets, audit logs and supply chain.
 
-- **Chapters:** 8, with 37 checks
+- **Chapters:** 8, with 39 checks
 - **For:** developers shipping agents, tools and MCP servers
 
 ### [AI-Generated Pull Request Checklist](https://www.sefism.com/checklists/ai-generated-pull-request-checklist/)
 
 A checklist for pull requests drafted by a coding agent, for the author who opens it and the reviewer who approves it: scope, tests, packages, security, data changes, disclosure and the review itself.
 
-- **Chapters:** 7, with 26 checks
+- **Chapters:** 7, with 27 checks
 - **For:** authors and reviewers of agent pull requests
 
 ### [EU AI Act Readiness Checklist](https://www.sefism.com/checklists/eu-ai-act-readiness-checklist/)
@@ -212,7 +212,7 @@ An LLM cost optimization checklist: cost per request, model routing, prompt cach
 
 Check your LinkedIn profile section by section: photo, headline, About, Experience, Featured, Skills, custom URL, Open to Work, posting and privacy.
 
-- **Chapters:** 7, with 30 checks
+- **Chapters:** 7, with 33 checks
 - **For:** developers, students and fresh graduates
 - **Free in full**
 
@@ -220,7 +220,7 @@ Check your LinkedIn profile section by section: photo, headline, About, Experien
 
 Run your first developer job search like a pipeline: a target list, a weekly application rhythm, referrals, proof of work, follow ups, basic offer checks and a routine that keeps you sane.
 
-- **Chapters:** 8, with 27 checks
+- **Chapters:** 8, with 29 checks
 - **For:** CS, IT and SE graduates looking for a first job
 
 ### [GitHub Profile Checklist for Developers](https://www.sefism.com/checklists/github-profile-checklist/)
@@ -234,28 +234,21 @@ Check your GitHub profile part by part: name, photo and bio, profile README, pin
 
 What to do before day one, in week one and by day 30, 60 and 90 in a new developer job: setup, codebase, first PR, your manager, questions and feedback.
 
-- **Chapters:** 7, with 32 checks
+- **Chapters:** 7, with 33 checks
 - **For:** new hires, interns and fresh graduates
-
-### [Freelance Developer Client Checklist](https://www.sefism.com/checklists/freelance-developer-client-checklist/)
-
-Run every freelance client project the same safe way: qualify the client, scope, proposal, contract, deposits, international payments, changes, handover and red flags.
-
-- **Chapters:** 8, with 35 checks
-- **For:** freelance and part-time developers
 
 ### [Open Source Contribution Checklist](https://www.sefism.com/checklists/open-source-contribution-checklist/)
 
 Make your first and next open source contributions the way maintainers expect: pick a healthy project, read the rules, claim an issue, fork, open a clean pull request and handle review.
 
-- **Chapters:** 8, with 38 checks
+- **Chapters:** 8, with 39 checks
 - **For:** students and developers new to open source
 
 ### [Remote Developer Job Checklist](https://www.sefism.com/checklists/remote-job-checklist/)
 
 Land a remote developer job safely and do well in it: spot fake employers, read the contract, get paid across borders, set up your workspace, work across time zones and asynchronously.
 
-- **Chapters:** 8, with 38 checks
+- **Chapters:** 8, with 39 checks
 - **For:** developers working remotely for teams abroad
 
 ### [Relocating Abroad for a Tech Job: Developer Checklist](https://www.sefism.com/checklists/relocating-abroad-developer-checklist/)
@@ -283,7 +276,7 @@ Prepare for a layoff before it happens and act well if it does: emergency fund, 
 
 Move into software from another field step by step: choose a direction, follow a learning plan, build proof of skill, use your previous domain, network, plan your runway and target a first role.
 
-- **Chapters:** 7, with 31 checks
+- **Chapters:** 7, with 33 checks
 - **For:** people moving into software from another career
 
 ### [Developer Portfolio Website Checklist](https://www.sefism.com/checklists/portfolio-website-checklist/)
@@ -299,21 +292,28 @@ Check your developer portfolio site end to end: clear intro, 3 to 5 strong proje
 
 Launch a mobile app on the App Store and Google Play: accounts, build rules, review guidelines, privacy labels, Data safety, listing, in-app purchases, testing, crashes and staged rollout.
 
-- **Chapters:** 9, with 37 checks
+- **Chapters:** 9, with 39 checks
 - **For:** developers shipping their own or a client's mobile app
+
+### [Freelance Developer Client Checklist](https://www.sefism.com/checklists/freelance-developer-client-checklist/)
+
+Run every freelance client project the same safe way: qualify the client, scope, proposal, contract, deposits, international payments, changes, handover and red flags.
+
+- **Chapters:** 8, with 36 checks
+- **For:** freelance and part-time developers
 
 ### [Getting Paid Internationally Checklist for Freelancers](https://www.sefism.com/checklists/getting-paid-internationally-checklist/)
 
 Get paid by foreign clients safely: agree currency and fees, send proper invoices, choose a payment platform available in your country, keep records for tax and follow your own country's rules.
 
-- **Chapters:** 6, with 26 checks
+- **Chapters:** 6, with 28 checks
 - **For:** freelancers and contractors paid from abroad
 
 ### [Freelance Platform Profile Checklist](https://www.sefism.com/checklists/freelance-platform-profile-checklist/)
 
 Build a freelance profile that wins work on Upwork, Fiverr, Toptal or Contra: niche, title, overview, portfolio, rates, first jobs, proposals, reviews, and each platform's rules and fees.
 
-- **Chapters:** 9, with 31 checks
+- **Chapters:** 9, with 32 checks
 - **For:** developers starting on freelance marketplaces
 
 ### [Selling Digital Products Checklist for Developers](https://www.sefism.com/checklists/selling-digital-products-checklist/)
@@ -327,7 +327,7 @@ Sell templates, starter kits, e-books, courses or plugins the safe way: product 
 
 Launch a side project or indie product properly: validate the idea, cut scope, build a landing page, take payments, handle tax basics and legal pages, measure, launch, support users and iterate.
 
-- **Chapters:** 8, with 36 checks
+- **Chapters:** 8, with 37 checks
 - **For:** developers launching a side project or indie product
 
 ## Students
@@ -344,11 +344,11 @@ Run your final year project team well: pick teammates, choose a supervisor, meet
 
 Apply for software internships properly: a one page CV, projects with links, a real listing, early tailored applications, a tracker, assessments and checking the offer before you say yes.
 
-- **Chapters:** 5, with 23 checks
+- **Chapters:** 5, with 24 checks
 - **For:** CS, IT and SE students applying for internships
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

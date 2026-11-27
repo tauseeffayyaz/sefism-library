@@ -35,7 +35,7 @@ _Start here if you are new or your basics are patchy._
 For someone starting from zero, or self-taught with gaps, who wants to write code a team can trust. By the end you write, test and ship small programs in Python, JavaScript, Java, C++ or C#, use Git and the terminal daily, and can reason about memory, data structures and the cost of your code.
 
 **Choose your language:** Python · JavaScript · Java · C++ · C#  
-**Inside:** 6 stages · about 305 hours · 6 AI study prompts · 9 projects
+**Inside:** 6 stages · about 146 hours · 6 AI study prompts · 9 projects
 
 <details><summary>The path (Python shown) and what you can do at the end</summary>
 
@@ -61,7 +61,7 @@ For someone starting from zero, or self-taught with gaps, who wants to write cod
 For developers and students who can write code but freeze when a problem has no obvious library call. By the end you reason about cost before coding, pick the right data structure, recognise common problem shapes, and work an unfamiliar problem to a correct, efficient solution under time pressure, which also carries you through coding rounds.
 
 **Choose your language:** Python · Java · C++ · JavaScript  
-**Inside:** 8 stages · about 300 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 153 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Python shown) and what you can do at the end</summary>
 
@@ -88,7 +88,7 @@ For developers and students who can write code but freeze when a problem has no 
 For university students whose degree covers the syllabus but not the job: what to do alongside your courses, from first year to final year. By the end you have finished projects on GitHub, a steady problem-solving habit, real experience and applications going out every week.
 
 **Choose your degree stage:** First or second year · Third year · Final year or graduated  
-**Inside:** 8 stages · about 545 hours · 7 AI study prompts · 9 projects
+**Inside:** 8 stages · about 257 hours · 7 AI study prompts · 9 projects
 
 <details><summary>The path (First or second year shown) and what you can do at the end</summary>
 
@@ -115,7 +115,7 @@ For university students whose degree covers the syllabus but not the job: what t
 
 For computer science and software engineering students who want to understand the core subjects they are examined on, and for self-taught developers filling the same gaps. By the end you can explain how a program runs on real hardware, design with objects, reason about processes, networks and databases, and prove it with small systems projects instead of memorised answers.
 
-**Inside:** 8 stages · about 216 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 126 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -142,7 +142,7 @@ For computer science and software engineering students who want to understand th
 For students and early-career engineers who want to use a relational database properly, on PostgreSQL, MySQL or SQL Server. By the end you can query and change data confidently, design a sound schema, read a query plan and use SQL safely from application code.
 
 **Choose your database:** PostgreSQL · MySQL · SQL Server  
-**Inside:** 9 stages · about 114 hours · 9 AI study prompts · 4 projects
+**Inside:** 9 stages · about 88 hours · 9 AI study prompts · 4 projects
 
 <details><summary>The path (PostgreSQL shown) and what you can do at the end</summary>
 
@@ -171,7 +171,7 @@ For students and early-career engineers who want to use a relational database pr
 For students and early-career engineers who want to use MongoDB properly from JavaScript, Python or Java, not just store JSON in it. By the end you can query and change documents confidently, model data around your queries, index and aggregate with evidence, and run MongoDB safely from application code.
 
 **Choose your language:** JavaScript · Python · Java  
-**Inside:** 8 stages · about 82 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 72 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (JavaScript shown) and what you can do at the end</summary>
 
@@ -199,7 +199,7 @@ For students and early-career engineers who want to use MongoDB properly from Ja
 For students and developers who use Claude Code, Cursor or GitHub Copilot and want to get real work done without losing the skills that make them engineers. By the end you can set up your tool with good project context, prompt for small checkable changes, review and test everything it writes, run agents safely and ship a real project with an honest write-up.
 
 **Choose your tool:** Claude Code · Cursor · GitHub Copilot  
-**Inside:** 10 stages · about 81 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 73 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Claude Code shown) and what you can do at the end</summary>
 
@@ -229,7 +229,7 @@ For students and developers who use Claude Code, Cursor or GitHub Copilot and wa
 For students and early-career engineers who can make code work in Java, Python, TypeScript or C# and now want it to stay easy to read, test and change. By the end you can structure classes with OOP and SOLID, use the 23 classic design patterns with judgement, refactor safely, sketch a design in UML and take a small system from requirements to working code.
 
 **Choose your language:** Java · Python · TypeScript · C#  
-**Inside:** 10 stages · about 112 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 91 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path (Java shown) and what you can do at the end</summary>
 
@@ -259,7 +259,7 @@ For students and early-career engineers who can make code work in Java, Python, 
 For students who want to play competitive programming as a sport, on Codeforces, AtCoder and in ICPC, from a first contest to a regional with their university team. By the end you can write fast, correct C++ under a timer, recognise the standard techniques at your rating, learn from every contest by upsolving and play a five-hour team round with a plan.
 
 **Choose your level:** Beginner · Intermediate · Advanced  
-**Inside:** 10 stages · about 184 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 121 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path (Beginner shown) and what you can do at the end</summary>
 
@@ -289,7 +289,7 @@ For students who want to play competitive programming as a sport, on Codeforces,
 For students and early-career engineers who want to be at home in a Unix shell, whether they work on Windows with WSL, on a Mac or on Linux. By the end you can set up a machine from scratch, move around and fix things in the terminal, use Git and GitHub the way teams do, automate small jobs with scripts and look after a small server over SSH.
 
 **Choose your computer:** Windows · macOS · Linux  
-**Inside:** 8 stages · about 88 hours · 8 AI study prompts · 3 projects
+**Inside:** 8 stages · about 73 hours · 8 AI study prompts · 3 projects
 
 <details><summary>The path (Windows shown) and what you can do at the end</summary>
 
@@ -320,7 +320,7 @@ _Go deep in one programming language._
 
 For people who can already write basic programs and want to master JavaScript itself: the language under every framework, in the browser and on Node.js. By the end you can explain what your code does at the level of closures, prototypes, the event loop and modules, test and profile it, and ship a published package and a real project in plain JavaScript.
 
-**Inside:** 10 stages · about 265 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 148 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -352,7 +352,7 @@ For people who can already write basic programs and want to master JavaScript it
 
 For JavaScript developers who want to master TypeScript itself: the type system, narrowing, generics, type-level programming, tsconfig and typing real applications and libraries, on TypeScript 7. By the end you can type a production codebase or a published package precisely, migrate JavaScript safely and explain every type decision you made.
 
-**Inside:** 9 stages · about 235 hours · 9 AI study prompts · 4 projects
+**Inside:** 9 stages · about 132 hours · 9 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -382,7 +382,7 @@ For JavaScript developers who want to master TypeScript itself: the type system,
 
 For people who can already write basic programs and want to master Python itself: its object model, idioms, typing, packaging, testing, concurrency and performance, on Python 3.14 and 3.15. By the end you write Python that experienced reviewers call idiomatic, ship it as a tested, typed, installable package, and know which part of the ecosystem to reach for in web, data, automation or AI work.
 
-**Inside:** 10 stages · about 262 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 153 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -414,7 +414,7 @@ For people who can already write basic programs and want to master Python itself
 
 For people who can already write basic programs and want to master modern Java: the language up to Java 25, its standard library, the JVM, concurrency with virtual threads, builds, testing and profiling. By the end you can write idiomatic, tested, fast Java, explain what the JVM is doing underneath, and show a finished project that proves it.
 
-**Inside:** 10 stages · about 260 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 147 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -445,7 +445,7 @@ For people who can already write basic programs and want to master modern Java: 
 
 For people who can already program and want to master C# itself: the type system, modern idioms, LINQ, async, memory and the .NET runtime, testing and tooling. By the end you can write idiomatic, fast and well-tested C# 15 on .NET 11 or .NET 10, and you know where to take it next, from ASP.NET Core APIs to desktop apps and Unity games.
 
-**Inside:** 9 stages · about 240 hours · 9 AI study prompts · 4 projects
+**Inside:** 9 stages · about 134 hours · 9 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -475,7 +475,7 @@ For people who can already program and want to master C# itself: the type system
 
 For people who can already program and want to master modern C++: value semantics, RAII and ownership, the standard library, templates and concepts, undefined behaviour and the tools that catch it, CMake and packages, concurrency and performance. By the end you can write safe, fast C++20 and C++23 that builds anywhere, and you know how it is used in games, embedded systems, finance and systems software.
 
-**Inside:** 9 stages · about 270 hours · 9 AI study prompts · 4 projects
+**Inside:** 9 stages · about 144 hours · 9 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -505,7 +505,7 @@ For people who can already program and want to master modern C++: value semantic
 
 For developers who can already program and want to master Go itself: its toolchain, type system, slices and maps, interfaces, errors, generics, goroutines and channels, testing and the net/http services Go is famous for. By the end you can write idiomatic, tested, profiled Go and explain why it behaves the way it does, from slice aliasing to goroutine leaks.
 
-**Inside:** 10 stages · about 280 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 154 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -536,7 +536,7 @@ For developers who can already program and want to master Go itself: its toolcha
 
 For developers who can already program and want to master Swift itself: value types, optionals, protocols and generics, memory with ARC and Swift 6 concurrency with actors and Sendable, not just enough to copy SwiftUI code. By the end you can write idiomatic, data-race-safe Swift, package and test it with SwiftPM and Swift Testing, build a small SwiftUI app and use the same language on a server or the command line.
 
-**Inside:** 9 stages · about 255 hours · 9 AI study prompts · 4 projects
+**Inside:** 9 stages · about 139 hours · 9 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -566,7 +566,7 @@ For developers who can already program and want to master Swift itself: value ty
 
 For developers who can already program and want to master Kotlin itself: null safety, data and sealed classes, functional collections, extensions, generics and coroutines with Flow, not just enough to follow an Android tutorial. By the end you can write idiomatic, well-tested Kotlin, build it with Gradle Kotlin DSL, write a small Jetpack Compose screen, run Kotlin on a server with Ktor or Spring and explain where Kotlin Multiplatform fits.
 
-**Inside:** 9 stages · about 260 hours · 9 AI study prompts · 4 projects
+**Inside:** 9 stages · about 142 hours · 9 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -596,7 +596,7 @@ For developers who can already program and want to master Kotlin itself: null sa
 
 For developers who already write code in some language and want to master Dart itself: its sound type system, classes and patterns, async model, isolates and tooling, for Flutter apps and beyond. By the end you can write idiomatic, tested Dart, publish a package, and ship a command-line tool and a small server that share code with a Flutter app.
 
-**Inside:** 10 stages · about 214 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 135 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -627,7 +627,7 @@ For developers who already write code in some language and want to master Dart i
 
 For developers who can already program and want to master Rust: cargo, ownership, borrowing and lifetimes, enums and pattern matching, traits and generics, error handling, iterators, smart pointers, concurrency and async with Tokio, testing and the crates ecosystem. By the end you can write safe, idiomatic, tested Rust, read the borrow checker instead of fighting it, and explain where unsafe code fits.
 
-**Inside:** 10 stages · about 300 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 161 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -658,7 +658,7 @@ For developers who can already program and want to master Rust: cargo, ownership
 
 For people who can already write basic programs and want to master modern PHP 8, the language behind most of the web, WordPress and Laravel. By the end you can write strictly typed, tested and statically analysed PHP, package it with Composer, keep it safe from SQL injection, XSS and CSRF, and run it fast in production.
 
-**Inside:** 10 stages · about 265 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 149 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -694,7 +694,7 @@ _Ship real apps for the web and phones._
 For beginners and career switchers who want to build the parts of the web people use, and for backend developers filling in the browser side. By the end you can ship a typed, tested, accessible and fast app in React, Vue or Angular, deployed with real users on it.
 
 **Choose your framework:** React · Vue · Angular  
-**Inside:** 7 stages · about 395 hours · 7 AI study prompts · 6 projects
+**Inside:** 7 stages · about 185 hours · 7 AI study prompts · 6 projects
 
 <details><summary>The path (React shown) and what you can do at the end</summary>
 
@@ -721,7 +721,7 @@ For beginners and career switchers who want to build the parts of the web people
 For people who can already write a little code and want to build the server side of real products in Node.js, Python, Java, C#, Go, PHP or Rust. By the end you can design a schema and an API, secure it, make it fast, test and ship it in containers, and explain the architecture choices behind it.
 
 **Choose your stack:** Node.js · Python · Java · C# · Go · PHP · Rust  
-**Inside:** 7 stages · about 435 hours · 7 AI study prompts · 9 projects
+**Inside:** 7 stages · about 205 hours · 7 AI study prompts · 9 projects
 
 <details><summary>The path (Node.js shown) and what you can do at the end</summary>
 
@@ -748,7 +748,7 @@ For people who can already write a little code and want to build the server side
 For developers who want to build and run a complete web product on their own, from the React interface to the database and the server it runs on, in Next.js, MERN, Django with React or Spring Boot with React. By the end you can model data, build a secure API and UI, deploy to Linux or AWS and ship every change through CI.
 
 **Choose your stack:** Next.js and PostgreSQL · MERN · Django and React · Spring Boot and React  
-**Inside:** 7 stages · about 445 hours · 7 AI study prompts · 8 projects
+**Inside:** 7 stages · about 212 hours · 7 AI study prompts · 8 projects
 
 <details><summary>The path (Next.js and PostgreSQL shown) and what you can do at the end</summary>
 
@@ -775,7 +775,7 @@ For developers who want to build and run a complete web product on their own, fr
 For programmers who want to build and ship real Android and iOS apps with Flutter, React Native, Kotlin or Swift. By the end you can build a multi-screen app that works offline, uses device features, is tested and accessible, and is live in a store with real users.
 
 **Choose your platform:** Flutter · React Native · Android · iOS  
-**Inside:** 7 stages · about 325 hours · 7 AI study prompts · 9 projects
+**Inside:** 7 stages · about 158 hours · 7 AI study prompts · 9 projects
 
 <details><summary>The path (Flutter shown) and what you can do at the end</summary>
 
@@ -802,7 +802,7 @@ For programmers who want to build and ship real Android and iOS apps with Flutte
 For students and early-career developers who want to build business websites and online stores for real clients on WordPress, Shopify or Webflow. By the end you can set up domains and hosting, build and customise a site on your platform, run a store, make it fast, findable and accessible, keep it safe after launch and sell the work as a freelancer or small agency.
 
 **Choose your platform:** WordPress · Shopify · Webflow  
-**Inside:** 8 stages · about 202 hours · 8 AI study prompts · 3 projects
+**Inside:** 8 stages · about 116 hours · 8 AI study prompts · 3 projects
 
 <details><summary>The path (WordPress shown) and what you can do at the end</summary>
 
@@ -830,7 +830,7 @@ For students and early-career developers who want to build business websites and
 For students and early-career engineers who want to design interfaces that people can actually use, either as a product designer or as a developer who designs. By the end you can research a problem, design and test screens in Figma, meet accessibility basics, work inside a design system, and show the work in a portfolio case study or ship it in clean, responsive code.
 
 **Choose your path:** Product designer · Developer who designs  
-**Inside:** 8 stages · about 144 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 95 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Product designer shown) and what you can do at the end</summary>
 
@@ -858,7 +858,7 @@ For students and early-career engineers who want to design interfaces that peopl
 For students and developers who want to make and ship their own games in Unity, Godot or Unreal Engine, starting from small finished projects rather than a dream game. By the end you have programmed games in your engine, understand game maths, feel and design, can make or source art and sound legally, have released games on itch.io, and know what shipping on Steam or mobile and working in a studio involve.
 
 **Choose your engine:** Unity · Godot · Unreal Engine  
-**Inside:** 8 stages · about 214 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 122 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Unity shown) and what you can do at the end</summary>
 
@@ -887,7 +887,7 @@ For students and developers who want to make and ship their own games in Unity, 
 For computer engineering, electrical engineering and CS students who want to build real devices on Arduino and ESP32, STM32 or Raspberry Pi. By the end you can write C for hardware, wire sensors safely, use UART, I2C and SPI, structure firmware with an RTOS, send data over MQTT to a dashboard and show a working device with measured results.
 
 **Choose your board:** Arduino and ESP32 · STM32 · Raspberry Pi  
-**Inside:** 10 stages · about 280 hours · 10 AI study prompts · 8 projects
+**Inside:** 10 stages · about 154 hours · 10 AI study prompts · 8 projects
 
 <details><summary>The path (Arduino and ESP32 shown) and what you can do at the end</summary>
 
@@ -917,7 +917,7 @@ For computer engineering, electrical engineering and CS students who want to bui
 For people who want a .NET developer job, the stack behind banks, telecoms and enterprise software houses across Pakistan, the Gulf, India and beyond. By the end you can build, test, secure and ship a production-ready ASP.NET Core application with EF Core and SQL Server, with a Web API, Angular, React or Blazor front end, and explain the choices behind it.
 
 **Choose your stack:** Web API · Full stack with Angular · Full stack with React · Blazor  
-**Inside:** 10 stages · about 395 hours · 10 AI study prompts · 9 projects
+**Inside:** 10 stages · about 198 hours · 10 AI study prompts · 9 projects
 
 <details><summary>The path (Web API shown) and what you can do at the end</summary>
 
@@ -1012,7 +1012,7 @@ _Master one framework, from first app to production._
 
 For developers who know JavaScript and want to master React itself, not just copy patterns from tutorials: how rendering really works, hooks without the usual bugs, data, routing, forms, testing and performance on React 19. By the end you can build, test and ship a production React application, explain why it re-renders, and pick the right tool for state, data and styling without guessing.
 
-**Inside:** 10 stages · about 243 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 142 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1043,7 +1043,7 @@ For developers who know JavaScript and want to master React itself, not just cop
 
 For developers who know React and want to master Next.js itself: the App Router, Server and Client Components, Cache Components and revalidation, Server Actions, auth, SEO, testing and deployment. By the end you can build, secure, test and ship a production Next.js 16 app on Vercel or your own servers, and explain why each part renders where it does.
 
-**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 143 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1074,7 +1074,7 @@ For developers who know React and want to master Next.js itself: the App Router,
 
 For developers who know JavaScript and want to master Vue 3, from the first single-file component to a server-rendered Nuxt app in production. By the end you can design typed components and composables, manage routing and state with Vue Router and Pinia, test it all with Vitest, and ship a fast, secure Vue or Nuxt app you can explain line by line.
 
-**Inside:** 10 stages · about 230 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 136 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1106,7 +1106,7 @@ For developers who know JavaScript and want to master Vue 3, from the first sing
 
 For developers who know JavaScript and TypeScript and want to master modern Angular, the framework behind many enterprise, banking and government front ends. By the end you can build a signal-based, zoneless Angular 22 app with standalone components, dependency injection, routing, Signal Forms or reactive forms, HttpClient, tests, server rendering and a production setup you can explain.
 
-**Inside:** 10 stages · about 220 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 133 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1138,7 +1138,7 @@ For developers who know JavaScript and TypeScript and want to master modern Angu
 
 For developers who know JavaScript and want to master Node.js as a backend runtime: the event loop, modules and npm, files and streams, HTTP and Express 5, validation, databases, auth, testing with node:test, performance and deployment. By the end you can build, test, secure, profile and ship a production Node.js API and explain how the runtime behaves under load.
 
-**Inside:** 10 stages · about 243 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 143 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1169,7 +1169,7 @@ For developers who know JavaScript and want to master Node.js as a backend runti
 
 For Python developers who want to build and ship real web applications and APIs with Django, from the first project to a secured, tested deployment. By the end you can model data with the ORM, keep queries fast, build an admin and forms, secure users and permissions, expose a Django REST Framework API and deploy it all with production settings.
 
-**Inside:** 10 stages · about 224 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 137 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1200,7 +1200,7 @@ For Python developers who want to build and ship real web applications and APIs 
 
 For Python developers who want to build typed, well-documented APIs with FastAPI, including the backends that serve AI models and LLM features, and take them from a first endpoint to production. By the end you can design Pydantic models, structure dependencies, use async correctly, persist data with SQLModel or SQLAlchemy, secure it with OAuth2 and JWT, stream responses, test everything and deploy it in containers.
 
-**Inside:** 10 stages · about 189 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 123 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1232,7 +1232,7 @@ For Python developers who want to build typed, well-documented APIs with FastAPI
 
 For Java developers who want to master Spring Boot from a first app to a production service: dependency injection, auto-configuration, REST APIs, Spring Data JPA, transactions, Spring Security, testing, observability and deployment on Spring Boot 4. By the end you can build, test, secure, observe and ship a Spring Boot service, and explain what the framework is doing for you at every step.
 
-**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 138 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1263,7 +1263,7 @@ For Java developers who want to master Spring Boot from a first app to a product
 
 For people who already know modern PHP and want to build and ship real applications with Laravel 13, the most popular PHP framework. By the end you can build a secure, tested Laravel app with Eloquent, policies, queues and an API, choose between Blade, Livewire and Inertia, and deploy it to production.
 
-**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 139 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1294,7 +1294,7 @@ For people who already know modern PHP and want to build and ship real applicati
 
 For developers who already know some Dart and want to master Flutter, from how widgets really work to an app live on Google Play and the App Store. By the end you can build, structure, test, profile and ship a production Flutter app, and explain the choices behind its state, navigation, data and release setup.
 
-**Inside:** 10 stages · about 235 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 138 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1326,7 +1326,7 @@ For developers who already know some Dart and want to master Flutter, from how w
 
 For developers who know React and want to master React Native itself: the New Architecture, Expo and development builds, navigation, native device APIs, animation, testing, performance and shipping through EAS to the App Store and Google Play. By the end you can build, test, release and update a production React Native app, and explain what runs on which thread and why.
 
-**Inside:** 10 stages · about 210 hours · 10 AI study prompts · 4 projects
+**Inside:** 10 stages · about 129 hours · 10 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1362,7 +1362,7 @@ _Go deep in one area of engineering._
 For developers who can already ship a web or backend app and want to build products on large language models. By the end you can build, evaluate and run an LLM feature with retrieval, tools and agents, and explain what it costs, how you measured it and where it fails.
 
 **Choose your language:** Python · TypeScript  
-**Inside:** 8 stages · about 265 hours · 8 AI study prompts · 8 projects
+**Inside:** 8 stages · about 139 hours · 8 AI study prompts · 8 projects
 
 <details><summary>The path (Python shown) and what you can do at the end</summary>
 
@@ -1390,7 +1390,7 @@ For developers who can already ship a web or backend app and want to build produ
 For programmers and students who want to train models on data rather than only call someone else's API. By the end you can clean a real dataset, choose and honestly evaluate a classical or deep learning model, and ship it as a reproducible, monitored service.
 
 **Choose your focus:** General machine learning · Computer vision · NLP  
-**Inside:** 7 stages · about 425 hours · 7 AI study prompts · 13 projects
+**Inside:** 7 stages · about 200 hours · 7 AI study prompts · 13 projects
 
 <details><summary>The path (General machine learning shown) and what you can do at the end</summary>
 
@@ -1416,7 +1416,7 @@ For programmers and students who want to train models on data rather than only c
 
 For engineers who can build a service and want to reason about how systems behave at scale, under failure and across teams. By the end you can take a vague product requirement to a defensible architecture and explain every trade-off in it.
 
-**Inside:** 7 stages · about 285 hours · 7 AI study prompts · 6 projects
+**Inside:** 7 stages · about 142 hours · 7 AI study prompts · 6 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1442,7 +1442,7 @@ For engineers who can build a service and want to reason about how systems behav
 
 For developers and sysadmins who want to own how software gets built, shipped and kept running. By the end you can take an application from a Git repository to a monitored, automatically deployed service on AWS and Kubernetes, and run the incident when it breaks.
 
-**Inside:** 7 stages · about 385 hours · 7 AI study prompts · 6 projects
+**Inside:** 7 stages · about 180 hours · 7 AI study prompts · 6 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1469,7 +1469,7 @@ For developers and sysadmins who want to own how software gets built, shipped an
 For students and early-career engineers who want a first job in security, as a SOC analyst, in application security, in AI security or on the road to penetration testing. By the end you understand the foundations, run a safe home lab, have hands-on work in your chosen path to show, and know which certifications and entry routes are worth your time.
 
 **Choose your path:** Defensive (SOC) · Penetration testing · Application security  
-**Inside:** 8 stages · about 265 hours · 8 AI study prompts · 9 projects
+**Inside:** 8 stages · about 139 hours · 8 AI study prompts · 9 projects
 
 <details><summary>The path (Defensive (SOC) shown) and what you can do at the end</summary>
 
@@ -1497,7 +1497,7 @@ For students and early-career engineers who want a first job in security, as a S
 For students and early-career engineers who want to turn data into decisions as a data or BI analyst, whether you start from Excel and Power BI, Tableau or Python. By the end you can take a vague business question, answer it with spreadsheets, SQL, basic statistics and your chosen tool, and present a clear recommendation backed by a portfolio of real projects.
 
 **Choose your tool:** Excel and Power BI · Tableau · Python  
-**Inside:** 8 stages · about 238 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 128 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Excel and Power BI shown) and what you can do at the end</summary>
 
@@ -1526,7 +1526,7 @@ For students and early-career engineers who want to turn data into decisions as 
 For students and early-career engineers who want to work in software quality, from careful manual testing to automated suites with Playwright, Selenium or API tools. By the end you can design tests from requirements, write bug reports that get fixed, automate the important flows in a maintainable suite that runs in CI, and show all of it in a portfolio.
 
 **Choose your tool:** Playwright · Selenium · API testing  
-**Inside:** 8 stages · about 282 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 151 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Playwright shown) and what you can do at the end</summary>
 
@@ -1554,7 +1554,7 @@ For students and early-career engineers who want to work in software quality, fr
 For students and early-career engineers who know some Python and SQL and want to build the pipelines that move, model and serve data, on AWS, Google Cloud or Azure. By the end you can design a warehouse model, run batch and streaming pipelines with Spark, Airflow, dbt and Kafka, deploy them on your cloud and prove they are tested, observable and affordable.
 
 **Choose your cloud:** AWS · Google Cloud · Azure  
-**Inside:** 8 stages · about 200 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 115 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (AWS shown) and what you can do at the end</summary>
 
@@ -1583,7 +1583,7 @@ For students and early-career engineers who know some Python and SQL and want to
 For students and early-career engineers who want to become data scientists and are lost in long courses with no clear order. By the end you can clean real data, test ideas with statistics and experiments, build and evaluate models, and show it all in a portfolio that answers real questions.
 
 **Choose your focus:** Business data science · Towards ML engineering · Statistics and R  
-**Inside:** 10 stages · about 215 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 132 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Business data science shown) and what you can do at the end</summary>
 
@@ -1613,7 +1613,7 @@ For students and early-career engineers who want to become data scientists and a
 For developers who can already call a model API and want to build AI agents that hold up in real use, in Python or TypeScript. By the end you can write the agent loop by hand, pick and use a framework with reason, publish an MCP server, and prove your agent works with evals, guardrails and traces.
 
 **Choose your language:** Python · TypeScript  
-**Inside:** 10 stages · about 100 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 88 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Python shown) and what you can do at the end</summary>
 
@@ -1643,7 +1643,7 @@ For developers who can already call a model API and want to build AI agents that
 For developers and ML learners who can train a model or call an LLM but have never shipped one and kept it running. By the end you can package, version, track, serve, test, monitor and retrain a model or an LLM feature, and prove it with a monitored service in production.
 
 **Choose your focus:** Classic ML · LLM apps  
-**Inside:** 10 stages · about 265 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 149 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Classic ML shown) and what you can do at the end</summary>
 
@@ -1673,7 +1673,7 @@ For developers and ML learners who can train a model or call an LLM but have nev
 For students and early-career engineers who want to learn one cloud in depth, on AWS, Azure or Google Cloud, and pair each certification with real hands-on work. By the end you can secure an account, build networks, compute, storage and databases, keep costs under control, describe it all as code and show a deployed three-tier app to prove it.
 
 **Choose your cloud:** AWS · Azure · Google Cloud  
-**Inside:** 10 stages · about 174 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 116 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (AWS shown) and what you can do at the end</summary>
 
@@ -1703,7 +1703,7 @@ For students and early-career engineers who want to learn one cloud in depth, on
 For DevOps engineers who already deploy to the cloud and Kubernetes and want the next step, into site reliability or platform engineering. By the end you can set SLOs and alert on them, run an incident and its postmortem, operate Kubernetes and Terraform at scale with GitOps, and build or improve the internal platform other teams ship on.
 
 **Choose your path:** Site reliability · Platform engineering  
-**Inside:** 10 stages · about 194 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 124 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Site reliability shown) and what you can do at the end</summary>
 
@@ -1733,7 +1733,7 @@ For DevOps engineers who already deploy to the cloud and Kubernetes and want the
 For students, IT graduates and support engineers who want to build and run networks, on the enterprise Cisco path, in cloud networking or in network security. By the end you can design and troubleshoot a routed, switched and secured network in a lab, pass the CCNA with understanding rather than memory, automate routine work with Python and Ansible, and walk into a NOC or junior network role ready to be useful.
 
 **Choose your path:** Enterprise (Cisco) · Cloud networking · Network security  
-**Inside:** 10 stages · about 180 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 119 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Enterprise (Cisco) shown) and what you can do at the end</summary>
 
@@ -1763,7 +1763,7 @@ For students, IT graduates and support engineers who want to build and run netwo
 For developers and security learners who want to secure LLM applications and AI agents, or to test them as a red-teamer. By the end you can threat model an AI feature, defend it in layers against prompt injection, lock down agents, tools and MCP servers, check the data and model supply chain, test it within clear rules, watch it in production and show all of it in a portfolio.
 
 **Choose your path:** App and agent security · Red-teaming and evaluation  
-**Inside:** 9 stages · about 230 hours · 9 AI study prompts · 12 projects
+**Inside:** 9 stages · about 131 hours · 9 AI study prompts · 12 projects
 
 <details><summary>The path (App and agent security shown) and what you can do at the end</summary>
 
@@ -1794,7 +1794,7 @@ For developers and security learners who want to secure LLM applications and AI 
 For engineers, data people and students from law, risk, audit or business who want to work on making AI systems accountable, safe and lawful. By the end you can read the main AI rules, build an AI inventory, check data and models, design human oversight, map a system to the EU AI Act and show a governance portfolio project.
 
 **Choose your background:** Technical · Policy and compliance  
-**Inside:** 8 stages · about 114 hours · 8 AI study prompts · 9 projects
+**Inside:** 8 stages · about 83 hours · 8 AI study prompts · 9 projects
 
 <details><summary>The path (Technical shown) and what you can do at the end</summary>
 
@@ -1823,7 +1823,7 @@ For engineers, data people and students from law, risk, audit or business who wa
 For cloud and DevOps engineers, analysts and students who want to understand, explain and reduce a cloud bill on AWS, Azure or Google Cloud, including the fast-growing AI and GPU part of it. By the end you can read a bill line by line, allocate it to teams, buy commitments safely, cut waste, forecast and catch spikes, and run a monthly cost review that engineers and finance both trust.
 
 **Choose your cloud:** AWS · Azure · Google Cloud  
-**Inside:** 9 stages · about 82 hours · 9 AI study prompts · 8 projects
+**Inside:** 9 stages · about 74 hours · 9 AI study prompts · 8 projects
 
 <details><summary>The path (AWS shown) and what you can do at the end</summary>
 
@@ -1857,7 +1857,7 @@ _Get hired, get seen and grow._
 
 For students, graduates and working engineers who are ready to look for a software job and want a plan instead of mass applying. By the end you have a sharp one-page resume, proof of work that backs it up, a steady application rhythm with referrals, rehearsed answers for every round and the words to negotiate an offer.
 
-**Inside:** 7 stages · about 146 hours · 7 AI study prompts · 3 projects
+**Inside:** 7 stages · about 90 hours · 7 AI study prompts · 3 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1882,7 +1882,7 @@ For students, graduates and working engineers who are ready to look for a softwa
 
 For students and engineers who want recruiters, peers and future teammates to find them for the right reasons, without turning into an influencer. By the end you have a clear niche, a profile that works as a landing page, a steady rhythm of useful posts and a network built on real conversations.
 
-**Inside:** 6 stages · about 70 hours · 5 AI study prompts · 1 project
+**Inside:** 6 stages · about 54 hours · 5 AI study prompts · 1 project
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1907,7 +1907,7 @@ For students and engineers who want recruiters, peers and future teammates to fi
 
 For students and engineers who can already build small programs and want to contribute to real open source projects, from a first pull request to a mentored programme. By the end you work confidently in someone else's codebase, have merged pull requests you can point to, and can run a small project of your own.
 
-**Inside:** 6 stages · about 158 hours · 6 AI study prompts · 6 projects
+**Inside:** 6 stages · about 90 hours · 6 AI study prompts · 6 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1932,7 +1932,7 @@ For students and engineers who can already build small programs and want to cont
 
 For engineers with a few years of experience who ship reliably and want the scope, ownership and influence of a senior role. By the end you have a written bar for the next level, own problems nobody else did, turn debates into documented decisions, grow the people around you and have the evidence to show it.
 
-**Inside:** 6 stages · about 145 hours · 6 AI study prompts
+**Inside:** 6 stages · about 85 hours · 6 AI study prompts
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -1958,7 +1958,7 @@ For engineers with a few years of experience who ship reliably and want the scop
 For senior engineers who already own designs and influence their team, and want the next step: staff engineer, engineering manager, or an honest trial of both. By the end you own architecture across teams, lead projects and incidents, influence the wider organisation, and have evidence for the path you choose.
 
 **Choose your path:** Staff engineer · Engineering manager · Not sure yet  
-**Inside:** 5 stages · about 180 hours · 4 AI study prompts
+**Inside:** 5 stages · about 92 hours · 4 AI study prompts
 
 <details><summary>The path (Not sure yet shown) and what you can do at the end</summary>
 
@@ -1982,7 +1982,7 @@ For senior engineers who already own designs and influence their team, and want 
 
 For students and graduates who have accepted, or just started, their first software job and want to do well in it rather than just survive. By the end you can find your way around a new codebase and team, ship reviewed pull requests safely, keep your manager informed, look after yourself and walk into your first review and raise conversation with evidence.
 
-**Inside:** 8 stages · about 74 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 64 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -2010,7 +2010,7 @@ For students and graduates who have accepted, or just started, their first softw
 For CS and engineering students and graduates anywhere who are thinking about a masters or PhD abroad and want a plan instead of rumours from agents and group chats. By the end you have a clear reason and budget, a shortlist of programmes that fit, a funding plan, test scores, strong documents, a visa file built from official pages and a plan for your time there.
 
 **Choose your destination:** Europe · United States · United Kingdom · Canada and Australia · East Asia  
-**Inside:** 8 stages · about 150 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 97 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Europe shown) and what you can do at the end</summary>
 
@@ -2038,7 +2038,7 @@ For CS and engineering students and graduates anywhere who are thinking about a 
 For people moving into tech from a non-CS degree, another career or self-study, who want a realistic plan rather than a crash course. By the end you have a target role that uses your background, a learning plan that fits your life, proof a stranger can check, a clear story and a list of real doors to knock on.
 
 **Choose your starting point:** A non-CS degree · Another career · Self-taught, no degree  
-**Inside:** 8 stages · about 133 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 87 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (A non-CS degree shown) and what you can do at the end</summary>
 
@@ -2066,7 +2066,7 @@ For people moving into tech from a non-CS degree, another career or self-study, 
 For students and early-career people who like technology but want a role where code is not the main output: product management, business analysis, technical writing or developer relations. By the end you understand the landscape, have the technical literacy these roles need, can do the core work of your chosen role, and have public work samples and a realistic plan to get your first role.
 
 **Choose your role:** Product manager · Technical writer · Developer relations · Business analyst  
-**Inside:** 7 stages · about 173 hours · 7 AI study prompts · 6 projects
+**Inside:** 7 stages · about 101 hours · 7 AI study prompts · 6 projects
 
 <details><summary>The path (Product manager shown) and what you can do at the end</summary>
 
@@ -2091,7 +2091,7 @@ For students and early-career people who like technology but want a role where c
 
 For students, junior and experienced engineers worried about layoffs and what AI means for their jobs, and for anyone who has just been laid off. By the end you can read the evidence calmly, see your own risk, make yourself harder to cut, use AI to raise your value, build a safety net, and handle a layoff and the search after it with a plan.
 
-**Inside:** 7 stages · about 115 hours · 7 AI study prompts
+**Inside:** 7 stages · about 76 hours · 7 AI study prompts
 
 <details><summary>The path and what you can do at the end</summary>
 
@@ -2120,7 +2120,7 @@ For students, junior and experienced engineers worried about layoffs and what AI
 For software engineers and students who like people and messy real problems as much as code, and want a customer-facing engineering role: forward deployed engineer, solutions engineer or sales engineer. By the end you can run discovery, integrate with a customer's systems, prototype and demo fast, deploy AI on real customer data, write for non-engineers and plan a realistic way into the role.
 
 **Choose your role:** Forward deployed engineer · Solutions engineer · Sales engineer  
-**Inside:** 10 stages · about 165 hours · 10 AI study prompts · 5 projects
+**Inside:** 10 stages · about 109 hours · 10 AI study prompts · 5 projects
 
 <details><summary>The path (Forward deployed engineer shown) and what you can do at the end</summary>
 
@@ -2150,7 +2150,7 @@ For software engineers and students who like people and messy real problems as m
 For students, graduates and working engineers who want to relocate for a tech job in the Gulf, Germany and the EU, the UK and Ireland, or East Asia. By the end you can decide whether and where to move with real numbers, read the visa rules from official pages, get your documents attested, present a profile employers abroad shortlist, find employers that sponsor, compare offers and settle in safely.
 
 **Choose your destination:** Gulf · Germany and the EU · UK and Ireland · East Asia  
-**Inside:** 7 stages · about 62 hours · 7 AI study prompts · 5 projects
+**Inside:** 7 stages · about 56 hours · 7 AI study prompts · 5 projects
 
 <details><summary>The path (Gulf shown) and what you can do at the end</summary>
 
@@ -2183,7 +2183,7 @@ _Freelance, work remotely or sell what you build._
 For students and early-career engineers who want to earn from their skills with paying clients on Upwork, on Fiverr or directly through LinkedIn and referrals. By the end you have one clear service with proof behind it, a storefront where clients find you, the habits to price, scope, deliver and get paid safely, and a plan to turn first clients into steady work.
 
 **Choose your platform:** Upwork · Fiverr · Direct clients  
-**Inside:** 8 stages · about 81 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 69 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Upwork shown) and what you can do at the end</summary>
 
@@ -2210,7 +2210,7 @@ For students and early-career engineers who want to earn from their skills with 
 For students, graduates and working engineers who want to work for a company in another country without moving, as an employee through an employer of record or as a long-term contractor. By the end you can tell which remote roles you are actually eligible for, reach them through the right channels, get through an async hiring process, spot a scam before it costs you, and get paid and grow once you are in.
 
 **Choose your work type:** Full-time role · Contract  
-**Inside:** 8 stages · about 66 hours · 8 AI study prompts · 4 projects
+**Inside:** 8 stages · about 62 hours · 8 AI study prompts · 4 projects
 
 <details><summary>The path (Full-time role shown) and what you can do at the end</summary>
 
@@ -2239,7 +2239,7 @@ For students, graduates and working engineers who want to work for a company in 
 For students and early-career engineers who want to build workflow automations that real businesses pay for, using n8n, Make or Zapier. By the end you can connect apps and APIs, shape data, handle failures, add AI steps safely, protect client data, and scope, price and hand over the work.
 
 **Choose your tool:** n8n · Make · Zapier  
-**Inside:** 8 stages · about 147 hours · 8 AI study prompts · 3 projects
+**Inside:** 8 stages · about 95 hours · 8 AI study prompts · 3 projects
 
 <details><summary>The path (n8n shown) and what you can do at the end</summary>
 
@@ -2267,7 +2267,7 @@ For students and early-career engineers who want to build workflow automations t
 For students and early-career engineers who want to build a small product of their own and sell it: a SaaS, a digital product such as a template or starter kit, or a mobile app. By the end you have validated a real problem, shipped a first version, set up a way to get paid that works in your country, launched it in the right places and know from your numbers whether to keep going.
 
 **Choose your product:** SaaS · Digital products · Mobile app  
-**Inside:** 8 stages · about 175 hours · 8 AI study prompts · 5 projects
+**Inside:** 8 stages · about 108 hours · 8 AI study prompts · 5 projects
 
 <details><summary>The path (SaaS shown) and what you can do at the end</summary>
 
@@ -2294,7 +2294,7 @@ For students and early-career engineers who want to build a small product of the
 For students and graduates who want paid remote work helping AI companies build their data: labelling images, text and audio, or writing, rating and fixing model answers in your field or in code. By the end you understand what the work is and who pays for it, can spot the scams, have the core skills platforms test, know how to apply, get paid and stay safe, and have a plan to move up into reviewer, specialist, data or ML roles.
 
 **Choose your path:** Data annotation · AI trainer  
-**Inside:** 6 stages · about 61 hours · 6 AI study prompts · 8 projects
+**Inside:** 6 stages · about 49 hours · 6 AI study prompts · 8 projects
 
 <details><summary>The path (Data annotation shown) and what you can do at the end</summary>
 
@@ -2321,7 +2321,7 @@ For students and graduates who want paid remote work helping AI companies build 
 For students and early-career creatives who want to earn by making ads, explainers, shorts, product shots, thumbnails and brand visuals with AI tools. By the end you can plan work that sells, direct the tools with consistent results, stay inside each tool's terms and each platform's rules, and package, sell and deliver the work like a professional.
 
 **Choose your service:** AI video · AI images and design  
-**Inside:** 8 stages · about 125 hours · 8 AI study prompts · 3 projects
+**Inside:** 8 stages · about 89 hours · 8 AI study prompts · 3 projects
 
 <details><summary>The path (AI video shown) and what you can do at the end</summary>
 
@@ -2573,6 +2573,6 @@ For students and early-career people who procrastinate, lose hours to their phon
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-12. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>
