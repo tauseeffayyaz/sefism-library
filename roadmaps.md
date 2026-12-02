@@ -11,7 +11,7 @@ Every roadmap puts the concepts in a clear order, so you always know what to lea
 - **AI study prompts that test you.** Paste a stage's prompt into any AI assistant and it quizzes you, from easy to hard, and explains only what you got wrong.
 - **Picked resources, not a pile.** Each stage has at most a few: one to learn from (always with a free option), one to practise on, one to keep open as a reference.
 - **Checklists and projects.** Doing stages come with concrete checklists, and every roadmap ends in real projects from the FYP library.
-- **Your pace, your budget.** Set your hours per week and the plan turns into weeks. Choose free-only and paid picks are hidden. Follow up to 88 roadmaps at once and tick off stages as you go.
+- **Your pace, your budget.** Set your hours per week and the plan turns into weeks. Choose free-only and paid picks are hidden. Follow up to 200 roadmaps at once and tick off stages as you go.
 
 A real stage prompt:
 
@@ -914,7 +914,7 @@ For computer engineering, electrical engineering and CS students who want to bui
 
 ### [.NET developer](https://www.sefism.com/roadmaps/dotnet/)
 
-For people who want a .NET developer job, the stack behind banks, telecoms and enterprise software houses across Pakistan, the Gulf, India and beyond. By the end you can build, test, secure and ship a production-ready ASP.NET Core application with EF Core and SQL Server, with a Web API, Angular, React or Blazor front end, and explain the choices behind it.
+For people who want a .NET developer job, the stack behind banks, telecoms and enterprise software houses around the world. By the end you can build, test, secure and ship a production-ready ASP.NET Core application with EF Core and SQL Server, with a Web API, Angular, React or Blazor front end, and explain the choices behind it.
 
 **Choose your stack:** Web API · Full stack with Angular · Full stack with React · Blazor  
 **Inside:** 10 stages · about 198 hours · 10 AI study prompts · 9 projects
@@ -2461,14 +2461,14 @@ For students and early-career people who feel alone, have moved to a hostel, a n
 
 ### [Family expectations and your own path](https://www.sefism.com/roadmaps/family-expectations/)
 
-For students and early-career people whose family wants a different degree, career, city or life for them than the one they want, in Pakistan, India, Bangladesh and family-centred cultures everywhere. By the end you can understand where the pressure comes from, get clear on what you want, build a calm case with evidence, have the conversation, agree a compromise or trial, set boundaries with respect, and live with a choice when one has to be made.
+For students and early-career people whose family wants a different degree, career, city or life for them than the one they want, in family-centred cultures everywhere. By the end you can understand where the pressure comes from, get clear on what you want, build a calm case with evidence, have the conversation, agree a compromise or trial, set boundaries with respect, and live with a choice when one has to be made.
 
 **Inside:** 7 stages · about 40 hours · 7 AI study prompts
 
 <details><summary>The path and what you can do at the end</summary>
 
 1. **Why your family pushes**: Love and fear, usually together, Status, relatives and "log kya kahenge", The world your parents grew up in, Money, sacrifice and security, The information gap
-2. **Name the pressure you are under**: Doctor, engineer, CSS or nothing, Switching from the "safe" degree, Going abroad, or not being allowed to, Marriage timing and career, Being the eldest, and supporting siblings
+2. **Name the pressure you are under**: Doctor, engineer, civil service or nothing, Switching from the "safe" degree, Going abroad, or not being allowed to, Marriage timing and career, Being the eldest, and supporting siblings
 3. **Understand before you argue**: Listen to understand, not to reply, Find the goal you share, Do you want it, or want to escape?, Test your interest with small experiments, What you will accept, and what you will not
 4. **Build your case with evidence**: Real salaries and real demand, Show them real people, A plan on one page, Your plan B, Answer their fears one by one
 5. **Prepare for and have the conversation**: Choose the time and the place, Your opening lines, Practise with role-play, When it gets heated, One conversation is rarely enough
@@ -2573,6 +2573,6 @@ For students and early-career people who procrastinate, lose hours to their phon
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-12-02. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>

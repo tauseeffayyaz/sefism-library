@@ -15,7 +15,7 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <a href="#free-membership"><img src="https://img.shields.io/badge/Membership-Free-5865f2?style=flat-square" alt="Membership: Free"></a>
 <a href="#roadmaps"><img src="https://img.shields.io/badge/Roadmaps-87-5865f2?style=flat-square" alt="Roadmaps: 87"></a>
 <a href="#cheat-sheets"><img src="https://img.shields.io/badge/Cheat%20sheets-98-5865f2?style=flat-square" alt="Cheat sheets: 98"></a>
-<a href="#career-questions"><img src="https://img.shields.io/badge/Questions-298-5865f2?style=flat-square" alt="Questions: 298"></a>
+<a href="#career-questions"><img src="https://img.shields.io/badge/Questions-319-5865f2?style=flat-square" alt="Questions: 319"></a>
 <a href="#final-year-project-ideas"><img src="https://img.shields.io/badge/FYP%20ideas-472-5865f2?style=flat-square" alt="FYP ideas: 472"></a>
 <a href="#learning-resources"><img src="https://img.shields.io/badge/Resources-1677-5865f2?style=flat-square" alt="Resources: 1677"></a>
 
@@ -42,7 +42,7 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <sub>The key concepts of a topic on a few pages, with code</sub>
 </td>
 <td width="33%" valign="top">
-<a href="#career-questions"><b>Career questions</b></a>&nbsp;<sub>298</sub><br>
+<a href="#career-questions"><b>Career questions</b></a>&nbsp;<sub>319</sub><br>
 <sub>Real questions from developers, answered in writing</sub>
 </td>
 </tr>
@@ -80,7 +80,7 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <sub>Curated courses, books, guides, tools and repos</sub>
 </td>
 <td width="33%" valign="top">
-<a href="#blog"><b>Blog</b></a>&nbsp;<sub>96</sub><br>
+<a href="#blog"><b>Blog</b></a>&nbsp;<sub>102</sub><br>
 <sub>AI engineering, software engineering and careers</sub>
 </td>
 <td width="33%" valign="top">
@@ -110,10 +110,6 @@ career questions answered, final year project ideas, curated resources, jobs, an
 <td width="33%" valign="top">
 <a href="#programmes-and-competitions"><b>Programmes</b></a>&nbsp;<sub>29</sub><br>
 <sub>Open source programmes, hackathons and contests for students</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://www.sefism.com/learn-for-free/"><b>Learn for free</b></a><br>
-<sub>Where to start: roadmaps, cheat sheets, resources and answers in one place</sub>
 </td>
 </tr>
 </table>
@@ -196,7 +192,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 <b>Checklists and projects</b><br><sub>Hands-on stages have checklists, and every roadmap ends in real projects.</sub>
 </td>
 <td width="33%" valign="top">
-<b>Your pace</b><br><sub>Set hours per week, go free-only, follow up to 88 roadmaps and tick off stages.</sub>
+<b>Your pace</b><br><sub>Set hours per week, go free-only, follow up to 200 roadmaps and tick off stages.</sub>
 </td>
 </tr>
 </table>
@@ -472,17 +468,19 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Career questions
 
-298 real questions developers ask, each with a written answer. Anonymised: no names, universities or employers. Most asked first.
+319 real questions developers ask, each with a written answer. Anonymised: no names, universities or employers. Most asked first.
 
 <details open>
-<summary><b>Starting out</b> &nbsp;<sub>43 questions · Students and fresh graduates working out the first step.</sub></summary>
+<summary><b>Starting out</b> &nbsp;<sub>49 questions · Students and fresh graduates working out the first step.</sub></summary>
 
 - [Everyone around me has internships, GitHub projects and achievements, and I have almost nothing. What should I do?](https://www.sefism.com/questions/everyone-has-internships-and-projects-and-i-have-almost-nothing/)
 - [Fiverr or Upwork: which is better for a beginner freelancer?](https://www.sefism.com/questions/fiverr-or-upwork-for-beginners/)
 - [GCC, service company or product company: which is best for a fresher in India?](https://www.sefism.com/questions/gcc-service-company-or-product-company-for-a-fresher/)
+- [Is freelancing still worth starting in Pakistan now that AI can do so much?](https://www.sefism.com/questions/is-freelancing-still-worth-starting-in-pakistan-with-ai/)
 - [What should I learn first to become a software engineer in 2026?](https://www.sefism.com/questions/what-to-learn-first-to-become-a-software-engineer/)
 - [How do I choose between frontend, backend, mobile, cloud, cybersecurity, data and AI without trying them all for years?](https://www.sefism.com/questions/how-to-choose-between-frontend-backend-mobile-cloud-security-data-and-ai/)
 - [I am halfway through my computer science degree and still do not know what career I want. Am I already behind?](https://www.sefism.com/questions/halfway-through-cs-degree-and-do-not-know-what-career-i-want/)
+- [Is it a bad time to graduate in computer science?](https://www.sefism.com/questions/is-it-a-bad-time-to-graduate-in-computer-science/)
 - [What does proof of work mean for a fresher developer?](https://www.sefism.com/questions/what-does-proof-of-work-mean-for-a-fresher-developer/)
 - [Which programming language should I learn first?](https://www.sefism.com/questions/which-programming-language-to-learn-first/)
 - [I am graduating soon and feel like I learned four years of theory but cannot actually build software. What now?](https://www.sefism.com/questions/graduating-with-theory-but-cannot-build-software/)
@@ -496,6 +494,8 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Can I use AI coding tools at my internship, and what should I never paste into them?](https://www.sefism.com/questions/can-i-use-ai-coding-tools-at-my-internship/)
 - [How do I become a business analyst in tech?](https://www.sefism.com/questions/how-to-become-a-business-analyst-in-tech/)
 - [How do I become an embedded systems engineer as a computer or electrical engineering student?](https://www.sefism.com/questions/how-to-become-an-embedded-systems-engineer/)
+- [Is network engineering still a good career now that AI is everywhere?](https://www.sefism.com/questions/is-network-engineering-a-good-career-with-ai/)
+- [Is non-tech freelancing, like writing or virtual assistance, a good way to start?](https://www.sefism.com/questions/is-non-tech-freelancing-a-good-way-to-start/)
 - [Should I do a CS degree, a bootcamp or teach myself to code?](https://www.sefism.com/questions/cs-degree-vs-bootcamp-vs-self-taught/)
 - [Should I focus on getting good grades or on building real-world skills?](https://www.sefism.com/questions/should-i-focus-on-grades-or-real-world-skills/)
 - [Which is better for a career: BSCS, BSSE or BS AI?](https://www.sefism.com/questions/bscs-vs-bsse-vs-bs-ai/)
@@ -504,6 +504,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I choose between a software house and a product company for my first job?](https://www.sefism.com/questions/software-house-or-product-company-for-first-job/)
 - [My university teaches outdated technologies. How do I become job-ready without ignoring my degree?](https://www.sefism.com/questions/university-teaches-outdated-technologies-how-to-become-job-ready/)
 - [Should I spend my free time building projects, solving DSA, contributing to open source or networking?](https://www.sefism.com/questions/projects-dsa-open-source-or-networking-where-to-spend-free-time/)
+- [How do I get into GPU cluster or AI infrastructure operations as a fresh graduate?](https://www.sefism.com/questions/how-to-get-into-ai-infrastructure-operations-as-a-fresh-graduate/)
 - [I am good with computers but not good at math. Can I still have a successful career in software engineering or AI?](https://www.sefism.com/questions/can-i-have-a-career-in-software-or-ai-if-i-am-bad-at-math/)
 - [I have too many interests in tech. How do I choose one path without feeling like I am closing other doors?](https://www.sefism.com/questions/how-to-choose-one-path-when-you-have-too-many-interests-in-tech/)
 - [Should I learn TypeScript or Python first in 2026?](https://www.sefism.com/questions/should-i-learn-typescript-or-python-first/)
@@ -511,6 +512,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [What does an AI consultant do, and can a fresher become one?](https://www.sefism.com/questions/what-does-an-ai-consultant-do-and-can-a-fresher-become-one/)
 - [What should I do in winter break as a CS student?](https://www.sefism.com/questions/what-to-do-in-winter-break-as-a-cs-student/)
 - [Which final year project will actually help me get a job?](https://www.sefism.com/questions/which-final-year-project-helps-you-get-a-job/)
+- [Can an electrical engineering graduate get a job in AI data centers?](https://www.sefism.com/questions/electrical-engineering-graduate-ai-data-center-jobs/)
 - [How do I get into AI security as a student or junior engineer?](https://www.sefism.com/questions/how-to-get-into-ai-security/)
 - [I enjoy technology but hate competitive programming. Does that mean software engineering is not for me?](https://www.sefism.com/questions/i-enjoy-technology-but-hate-competitive-programming/)
 - [Is it worth doing a final year project in AI if I'm not good at math?](https://www.sefism.com/questions/ai-final-year-project-if-not-good-at-math/)
@@ -538,7 +540,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Job search</b> &nbsp;<sub>56 questions · Applications, shortlisting, technical rounds and remote work.</sub></summary>
+<summary><b>Job search</b> &nbsp;<sub>61 questions · Applications, shortlisting, technical rounds and remote work.</sub></summary>
 
 - [How do I get a job in Europe from Pakistan or India?](https://www.sefism.com/questions/how-to-get-a-tech-job-in-europe-from-pakistan-or-india/)
 - [How do I receive freelance payments in Pakistan?](https://www.sefism.com/questions/how-to-receive-freelance-payments-in-pakistan/)
@@ -546,11 +548,13 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Can a fresher get a software job in Dubai?](https://www.sefism.com/questions/software-jobs-in-dubai-for-freshers/)
 - [How do I get a developer job with no experience when every job asks for experience?](https://www.sefism.com/questions/how-to-get-a-developer-job-with-no-experience/)
 - [Where are the junior developer jobs in 2026 if entry-level roles are shrinking?](https://www.sefism.com/questions/where-are-junior-developer-jobs-in-2026/)
+- [Why do companies only hire senior developers now?](https://www.sefism.com/questions/why-do-companies-only-hire-senior-developers-now/)
 - [Can I go to Germany for work without IELTS?](https://www.sefism.com/questions/can-i-work-in-germany-without-ielts/)
 - [Do I need TypeScript to get a developer job?](https://www.sefism.com/questions/do-i-need-typescript-to-get-a-developer-job/)
 - [How do I answer "what are your salary expectations" for my first developer job in Pakistan?](https://www.sefism.com/questions/how-to-answer-salary-expectations-first-job-pakistan/)
 - [How do I find companies that sponsor visas for software engineers?](https://www.sefism.com/questions/how-to-find-companies-that-sponsor-visas/)
 - [How do I find remote internships that are real?](https://www.sefism.com/questions/how-to-find-real-remote-internships/)
+- [How do I get my first freelance client when I have no reviews?](https://www.sefism.com/questions/how-to-get-first-freelance-client-with-no-reviews/)
 - [How do I get my first order on Fiverr?](https://www.sefism.com/questions/how-to-get-your-first-order-on-fiverr/)
 - [Is Python enough to get a job in 2026?](https://www.sefism.com/questions/is-python-enough-to-get-a-job-in-2026/)
 - [Can a fresher get a cloud engineering job, or do I need to start in support or DevOps first?](https://www.sefism.com/questions/can-a-fresher-get-a-cloud-engineer-job/)
@@ -558,8 +562,10 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How can I get a software engineering job abroad from Pakistan with visa sponsorship?](https://www.sefism.com/questions/how-to-get-a-software-job-abroad-from-pakistan/)
 - [How do I answer "tell me about yourself" in a software engineering interview?](https://www.sefism.com/questions/how-to-answer-tell-me-about-yourself-in-a-tech-interview/)
 - [How do I check if a job offer from abroad is a scam?](https://www.sefism.com/questions/how-to-check-if-a-job-offer-from-abroad-is-a-scam/)
+- [How do I get a job in a data center with no experience?](https://www.sefism.com/questions/how-to-get-a-data-center-job-with-no-experience/)
 - [How many internships should I apply to before I hear back?](https://www.sefism.com/questions/how-many-internships-to-apply-to-before-hearing-back/)
 - [Is JavaScript enough to get a job in 2026?](https://www.sefism.com/questions/is-javascript-enough-to-get-a-job-in-2026/)
+- [Is the software developer job market recovering in 2026?](https://www.sefism.com/questions/is-the-software-developer-job-market-recovering-in-2026/)
 - [Is Unity and C# enough to get a game developer job?](https://www.sefism.com/questions/is-unity-and-csharp-enough-to-get-a-game-developer-job/)
 - [How do I know when I am actually ready to apply for software engineering jobs?](https://www.sefism.com/questions/how-to-know-when-you-are-ready-to-apply-for-jobs/)
 - [How do I practise for interviews while working full-time?](https://www.sefism.com/questions/how-do-i-practise-for-interviews-while-working-full-time/)
@@ -579,6 +585,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do off-campus drives work, and are they worth it?](https://www.sefism.com/questions/how-off-campus-drives-work/)
 - [How many jobs should I apply to per day as a junior developer?](https://www.sefism.com/questions/how-many-jobs-should-i-apply-to-per-day/)
 - [I am a fresh graduate applying everywhere and hearing nothing back. What am I doing wrong?](https://www.sefism.com/questions/applying-to-jobs-as-a-fresh-graduate-and-hearing-nothing-back/)
+- [Should I apply for AI engineer jobs as a fresher because that is where the hiring is?](https://www.sefism.com/questions/should-freshers-apply-for-ai-engineer-jobs/)
 - [How do I get a cybersecurity job in Saudi Arabia?](https://www.sefism.com/questions/cybersecurity-jobs-in-saudi-arabia/)
 - [How do I get a software job in Saudi Arabia from Pakistan or Egypt?](https://www.sefism.com/questions/how-to-get-a-software-job-in-saudi-arabia-from-pakistan-or-egypt/)
 - [I get interviews but keep failing the technical round. How do I fix that?](https://www.sefism.com/questions/i-get-interviews-but-keep-failing-the-technical-round/)
@@ -600,7 +607,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Learning and skills</b> &nbsp;<sub>100 questions · What to learn, in what order, and how to learn it properly.</sub></summary>
+<summary><b>Learning and skills</b> &nbsp;<sub>103 questions · What to learn, in what order, and how to learn it properly.</sub></summary>
 
 - [Is React still worth learning in 2026?](https://www.sefism.com/questions/is-react-still-worth-learning-in-2026/)
 - [Which AI tools do employers expect junior developers to know in 2026?](https://www.sefism.com/questions/which-ai-tools-should-junior-developers-know-in-2026/)
@@ -648,6 +655,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How long does it take to learn Spring Boot well enough for a job?](https://www.sefism.com/questions/how-long-does-it-take-to-learn-spring-boot-for-a-job/)
 - [Riverpod or Bloc: which Flutter state management should I learn first?](https://www.sefism.com/questions/riverpod-or-bloc-which-flutter-state-management-should-i-learn/)
 - [Should I use Firebase or Supabase for my app?](https://www.sefism.com/questions/firebase-or-supabase/)
+- [Why does fixing AI-generated code sometimes take me longer than writing it myself?](https://www.sefism.com/questions/why-does-fixing-ai-generated-code-take-longer/)
 - [Are certifications like AWS or Google Cloud worth it for getting a tech job?](https://www.sefism.com/questions/are-certifications-like-aws-and-google-cloud-worth-it/)
 - [Do I need a vector database for my AI project?](https://www.sefism.com/questions/do-i-need-a-vector-database/)
 - [How do I learn to read a large codebase when I can handle small projects but get lost in real ones?](https://www.sefism.com/questions/how-to-read-and-understand-a-large-codebase/)
@@ -660,6 +668,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Should I learn AI and machine learning, or become a strong software engineer first?](https://www.sefism.com/questions/should-i-learn-ai-ml-or-software-engineering-first/)
 - [Should I learn LangGraph, CrewAI or the OpenAI Agents SDK first, or build AI agents without a framework?](https://www.sefism.com/questions/should-i-learn-an-agent-framework-or-build-agents-from-scratch/)
 - [Should I learn plain PHP before Laravel?](https://www.sefism.com/questions/should-i-learn-plain-php-before-laravel/)
+- [Should I switch from computer science to a data science or AI degree because of AI?](https://www.sefism.com/questions/should-i-switch-from-computer-science-to-data-science-or-ai/)
 - [Should I use C++ or Python for DSA and LeetCode?](https://www.sefism.com/questions/should-i-use-cpp-or-python-for-dsa/)
 - [What is vibe coding, and can it get me a job?](https://www.sefism.com/questions/what-is-vibe-coding-and-can-it-get-me-a-job/)
 - [How can students benefit from Pakistan's National AI Policy?](https://www.sefism.com/questions/how-to-benefit-from-pakistans-national-ai-policy/)
@@ -686,6 +695,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Is Kotlin only for Android, or can I use it for backend too?](https://www.sefism.com/questions/is-kotlin-only-for-android/)
 - [My university taught old PHP. How do I learn modern PHP?](https://www.sefism.com/questions/how-to-learn-modern-php-after-old-university-php/)
 - [Should I learn Spring or Spring Boot first?](https://www.sefism.com/questions/should-i-learn-spring-or-spring-boot-first/)
+- [Should I still read documentation when AI can answer my coding questions?](https://www.sefism.com/questions/should-i-still-read-documentation-if-ai-answers-my-questions/)
 - [Why is Rust so hard to learn, and how do I get past the borrow checker?](https://www.sefism.com/questions/why-is-rust-so-hard-to-learn/)
 - [Can I deploy Next.js without Vercel?](https://www.sefism.com/questions/can-i-deploy-nextjs-without-vercel/)
 - [Do I need to learn RxJS for Angular in 2026?](https://www.sefism.com/questions/do-i-need-to-learn-rxjs-for-angular-in-2026/)
@@ -706,19 +716,22 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Career growth</b> &nbsp;<sub>62 questions · Changing direction, changing companies, and what comes next.</sub></summary>
+<summary><b>Career growth</b> &nbsp;<sub>67 questions · Changing direction, changing companies, and what comes next.</sub></summary>
 
 - [Is a UK master's still worth it in 2026?](https://www.sefism.com/questions/is-a-uk-masters-worth-it-in-2026/)
 - [Which freelance skills is AI replacing, and what should I switch to?](https://www.sefism.com/questions/which-freelance-skills-is-ai-replacing/)
 - [How do I balance a full-time developer job and learning new skills?](https://www.sefism.com/questions/how-do-i-balance-a-full-time-job-and-learning-new-skills/)
 - [How do I negotiate my salary when switching to a new developer job?](https://www.sefism.com/questions/how-to-negotiate-salary-when-switching-developer-jobs/)
+- [How do I set career goals for next year as a student?](https://www.sefism.com/questions/how-to-set-career-goals-for-next-year-as-a-student/)
 - [How do I stay relevant as a developer as AI tools improve?](https://www.sefism.com/questions/how-to-stay-relevant-as-a-developer-as-ai-improves/)
 - [How often should I switch jobs as a developer?](https://www.sefism.com/questions/how-often-should-a-developer-switch-jobs/)
 - [Can I freelance or do side projects alongside a full-time developer job?](https://www.sefism.com/questions/can-i-freelance-alongside-a-full-time-developer-job/)
 - [How do I get promoted from junior to mid-level developer?](https://www.sefism.com/questions/how-to-get-promoted-from-junior-to-mid-level-developer/)
+- [How much should I charge as a beginner freelancer?](https://www.sefism.com/questions/how-much-should-i-charge-as-a-beginner-freelancer/)
 - [Should I become an AI engineer or stay a full stack developer?](https://www.sefism.com/questions/ai-engineer-or-full-stack-developer/)
 - [How do I start an n8n automation side business?](https://www.sefism.com/questions/how-to-start-an-n8n-automation-side-business/)
 - [Should I do a master's abroad or get work experience first?](https://www.sefism.com/questions/should-i-do-a-masters-abroad-or-get-work-experience-first/)
+- [Should I do a master's to wait out the job market?](https://www.sefism.com/questions/should-i-do-a-masters-to-wait-out-the-job-market/)
 - [How do I ask for a raise as a software engineer?](https://www.sefism.com/questions/how-to-ask-for-a-raise-as-a-software-engineer/)
 - [How do I become an MLOps engineer?](https://www.sefism.com/questions/how-to-become-an-mlops-engineer/)
 - [How do I get a job at Google or Microsoft from Pakistan?](https://www.sefism.com/questions/how-to-get-a-job-at-google-or-microsoft-from-pakistan/)
@@ -732,7 +745,9 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [How do I ask for help at work without making people think I am incompetent?](https://www.sefism.com/questions/how-to-ask-for-help-without-looking-incompetent/)
 - [How do I move into AI engineering, data science or DevOps?](https://www.sefism.com/questions/how-to-move-into-ai-data-science-or-devops/)
 - [How do I survive my first 90 days in a new developer job?](https://www.sefism.com/questions/first-90-days-in-a-new-developer-job/)
+- [Should I tell my team when my code was written with AI?](https://www.sefism.com/questions/should-i-tell-my-team-when-code-was-written-with-ai/)
 - [What is the difference between an SDE 1 and SDE 2?](https://www.sefism.com/questions/sde-1-vs-sde-2/)
+- [What should I write in a year-end self review at work?](https://www.sefism.com/questions/what-to-write-in-a-year-end-self-review/)
 - [Will OPT really cost $70,000? What the DHS fee proposal means for students](https://www.sefism.com/questions/will-opt-cost-70000-dhs-fee-proposal/)
 - [I was laid off from my developer job. What should I do now?](https://www.sefism.com/questions/laid-off-as-a-software-engineer-what-to-do-next/)
 - [Is a sales engineer or solutions engineer job a step down for a software engineer?](https://www.sefism.com/questions/is-sales-engineer-or-solutions-engineer-a-step-down-from-software-engineering/)
@@ -774,11 +789,12 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 </details>
 
 <details>
-<summary><b>Confidence and consistency</b> &nbsp;<sub>29 questions · Staying on track, and the feeling of not being good enough.</sub></summary>
+<summary><b>Confidence and consistency</b> &nbsp;<sub>31 questions · Staying on track, and the feeling of not being good enough.</sub></summary>
 
 - [AI is improving so fast. Is it still worth becoming a software engineer?](https://www.sefism.com/questions/is-software-engineering-still-worth-it-with-ai/)
 - [Why does everyone seem ahead of me when I look at LinkedIn?](https://www.sefism.com/questions/why-does-everyone-seem-ahead-of-me-on-linkedin/)
 - [How do I stay motivated when I am unemployed after graduation?](https://www.sefism.com/questions/how-to-stay-motivated-while-unemployed-after-graduation/)
+- [I feel like I wasted this year. How do I restart in January?](https://www.sefism.com/questions/i-wasted-this-year-how-do-i-restart/)
 - [I know what I need to do, but I feel overwhelmed by how much there is to learn. Where do I begin?](https://www.sefism.com/questions/where-to-begin-when-there-is-too-much-to-learn/)
 - [How do I stop comparing my progress with people who started coding years before me?](https://www.sefism.com/questions/how-to-stop-comparing-yourself-with-people-who-started-coding-earlier/)
 - [I feel AI is moving too fast to keep up. What should I focus on?](https://www.sefism.com/questions/ai-is-moving-too-fast-what-to-focus-on/)
@@ -796,6 +812,7 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 - [Is it normal to feel anxious about layoffs as a junior developer?](https://www.sefism.com/questions/anxious-about-layoffs-as-a-junior-developer/)
 - [How many habits should I start at once?](https://www.sefism.com/questions/how-many-habits-should-i-start-at-once/)
 - [My family wants me to choose a different career than tech. How do I handle the pressure?](https://www.sefism.com/questions/how-to-handle-family-pressure-about-your-career-choice/)
+- [Fewer students are studying computer science now. Is that good for me?](https://www.sefism.com/questions/fewer-students-studying-computer-science-is-that-good-for-me/)
 - [How do I stop overthinking my future in tech and just focus on learning?](https://www.sefism.com/questions/how-to-stop-overthinking-your-future-in-tech/)
 - [I feel anxious whenever I have to code in front of someone. How do I get comfortable being evaluated?](https://www.sefism.com/questions/how-to-stop-feeling-anxious-when-coding-in-front-of-someone/)
 - [Should I wake up at 5am to be more productive?](https://www.sefism.com/questions/should-i-wake-up-at-5am-to-be-more-productive/)
@@ -814,20 +831,26 @@ Sefism is free: no subscription, no paywall, no sales call. [Create an account](
 
 ## Blog
 
-96 articles on AI engineering, software engineering and career growth.
+102 articles on AI engineering, software engineering and career growth.
 
 | Latest articles |
 | :-- |
-| **[Interview Practice Routine: How to Prepare for a Software Engineer Interview in 4 Weeks](https://www.sefism.com/blog/interview-practice-routine/)**<br><sub>A four-week interview practice routine you run on your own: a STAR story bank, answering out loud and recording yourself, thinking aloud while…</sub> |
-| **[How to Build Habits That Stick: A Practical Guide for Students and Professionals](https://www.sefism.com/blog/how-to-build-habits-that-stick/)**<br><sub>How to build habits that last: a tiny minimum for every habit, cues and if-then plans, environment design, weekly targets versus daily streaks, the…</sub> |
-| **[How to Fix Your Sleep Schedule as a Student (Even Before Exams)](https://www.sefism.com/blog/how-to-fix-your-sleep-schedule-as-a-student/)**<br><sub>An evidence-based guide to fixing a late or irregular sleep schedule: anchor your wake-up time, shift bedtime in small steps, use morning light, cut…</sub> |
-| **[Daily Routine for Students: A Realistic Plan That Survives Exam Season](https://www.sefism.com/blog/daily-routine-for-students/)**<br><sub>A daily routine for university and college students that still works on bad days: a class-day schedule, a study-session routine, exam-week changes…</sub> |
-| **[Daily Routine for Software Engineers: Protect Deep Work, Keep Your Evenings](https://www.sefism.com/blog/daily-routine-for-software-engineers/)**<br><sub>A realistic workday routine for software engineers in the office, hybrid or remote: a morning start, one protected deep work block, batched messages…</sub> |
-| **[JavaScript or TypeScript First in 2026? An Honest Answer and a 16 Week Plan](https://www.sefism.com/blog/javascript-or-typescript-first/)**<br><sub>Should you learn JavaScript or TypeScript first in 2026? What TypeScript really is, what TypeScript 7 and Node.js type stripping changed, the case…</sub> |
+| **[A year-end career review: look back at 2026 and plan 2027](https://www.sefism.com/blog/year-end-career-review-2026/)**<br><sub>A simple year-end career review for students and developers: collect evidence of what you did in 2026, read three market lessons, answer 14 review…</sub> |
+| **[Stack Overflow Developer Survey 2026: developers use AI daily but trust it only when they can check it](https://www.sefism.com/blog/stack-overflow-developer-survey-2026-ai-trust/)**<br><sub>What the 2026 Stack Overflow Developer Survey says about AI agents, daily use and trust: 30,903 responses, 66% using coding assistants or agents…</sub> |
+| **[Is the Software Job Market Getting Better? A December 2026 Data Check](https://www.sefism.com/blog/software-engineering-job-market-december-2026/)**<br><sub>US software job postings are up about 23% on the year, but most of the growth is senior and AI work while entry-level postings stay scarce. What…</sub> |
+| **[Pakistan's freelancers earned $760m in four months, up 47%: what's growing and what AI changes](https://www.sefism.com/blog/pakistan-freelance-earnings-up-47-percent-2026/)**<br><sub>Pakistani freelancers earned about $760 million in July to October 2026, up 47%, with a record $210 million in October. Non-IT work nearly doubled…</sub> |
+| **[Computer Science Enrollment Is Falling in 2026: What It Means If You Study CS Now](https://www.sefism.com/blog/computer-science-enrollment-decline-2026/)**<br><sub>US undergraduate computer science enrollment fell 12.4% in fall 2026, the biggest drop of any subject. What the Clearinghouse, CRA and university…</sub> |
+| **[AI data center jobs: the infrastructure careers the AI boom is creating](https://www.sefism.com/blog/ai-data-center-jobs-careers-2026/)**<br><sub>Big Tech is spending hundreds of billions on AI data centers in 2026, and hiring follows. The roles it creates (technician, electrical, network…</sub> |
 
 <details>
-<summary><b>All 96 articles</b></summary>
+<summary><b>All 102 articles</b></summary>
 
+- [Interview Practice Routine: How to Prepare for a Software Engineer Interview in 4 Weeks](https://www.sefism.com/blog/interview-practice-routine/)
+- [How to Build Habits That Stick: A Practical Guide for Students and Professionals](https://www.sefism.com/blog/how-to-build-habits-that-stick/)
+- [How to Fix Your Sleep Schedule as a Student (Even Before Exams)](https://www.sefism.com/blog/how-to-fix-your-sleep-schedule-as-a-student/)
+- [Daily Routine for Students: A Realistic Plan That Survives Exam Season](https://www.sefism.com/blog/daily-routine-for-students/)
+- [Daily Routine for Software Engineers: Protect Deep Work, Keep Your Evenings](https://www.sefism.com/blog/daily-routine-for-software-engineers/)
+- [JavaScript or TypeScript First in 2026? An Honest Answer and a 16 Week Plan](https://www.sefism.com/blog/javascript-or-typescript-first/)
 - [Go vs Rust for Backend in 2026: Which Should You Use and Learn?](https://www.sefism.com/blog/go-vs-rust-for-backend-in-2026/)
 - [React vs Vue vs Angular in 2026: Which Should You Learn?](https://www.sefism.com/blog/react-vs-vue-vs-angular-2026/)
 - [Swift vs Kotlin in 2026: Which Should You Learn First?](https://www.sefism.com/blog/swift-vs-kotlin-in-2026/)
@@ -1918,6 +1941,6 @@ Found a broken link or want something covered? [Open an issue](../../issues) or 
 ---
 
 <div align="center">
-<sub>Generated from <a href="https://www.sefism.com/">sefism.com</a> on 2026-11-27. The site is always the latest version.</sub><br>
+<sub>Generated from <a href="https://www.sefism.com/">sefism.com</a> on 2026-12-02. The site is always the latest version.</sub><br>
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>
 </div>

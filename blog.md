@@ -2,10 +2,22 @@
 
 [← Back to the Sefism Library](README.md)
 
-96 articles on AI engineering, software engineering and career growth, newest first.
+102 articles on AI engineering, software engineering and career growth, newest first.
 
 Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 
+- **[A year-end career review: look back at 2026 and plan 2027](https://www.sefism.com/blog/year-end-career-review-2026/)**  
+  A simple year-end career review for students and developers: collect evidence of what you did in 2026, read three market lessons, answer 14 review questions, pick one to three…
+- **[Stack Overflow Developer Survey 2026: developers use AI daily but trust it only when they can check it](https://www.sefism.com/blog/stack-overflow-developer-survey-2026-ai-trust/)**  
+  What the 2026 Stack Overflow Developer Survey says about AI agents, daily use and trust: 30,903 responses, 66% using coding assistants or agents, 48% trusting AI only when they…
+- **[Is the Software Job Market Getting Better? A December 2026 Data Check](https://www.sefism.com/blog/software-engineering-job-market-december-2026/)**  
+  US software job postings are up about 23% on the year, but most of the growth is senior and AI work while entry-level postings stay scarce.
+- **[Pakistan's freelancers earned $760m in four months, up 47%: what's growing and what AI changes](https://www.sefism.com/blog/pakistan-freelance-earnings-up-47-percent-2026/)**  
+  Pakistani freelancers earned about $760 million in July to October 2026, up 47%, with a record $210 million in October.
+- **[Computer Science Enrollment Is Falling in 2026: What It Means If You Study CS Now](https://www.sefism.com/blog/computer-science-enrollment-decline-2026/)**  
+  US undergraduate computer science enrollment fell 12.4% in fall 2026, the biggest drop of any subject.
+- **[AI data center jobs: the infrastructure careers the AI boom is creating](https://www.sefism.com/blog/ai-data-center-jobs-careers-2026/)**  
+  Big Tech is spending hundreds of billions on AI data centers in 2026, and hiring follows.
 - **[Interview Practice Routine: How to Prepare for a Software Engineer Interview in 4 Weeks](https://www.sefism.com/blog/interview-practice-routine/)**  
   A four-week interview practice routine you run on your own: a STAR story bank, answering out loud and recording yourself, thinking aloud while coding, mock interviews with peers,…
 - **[How to Build Habits That Stick: A Practical Guide for Students and Professionals](https://www.sefism.com/blog/how-to-build-habits-that-stick/)**  
@@ -201,6 +213,6 @@ Read them at [sefism.com/blog](https://www.sefism.com/blog/).
 
 ---
 
-Generated from [sefism.com](https://www.sefism.com/) on 2026-11-27. The site is always the latest version.
+Generated from [sefism.com](https://www.sefism.com/) on 2026-12-02. The site is always the latest version.
 
 <sub>Sefism is an independent project by Tauseef Fayyaz. It is not affiliated with, endorsed by, or operated on behalf of any current or former employer. All views are my own.</sub>
