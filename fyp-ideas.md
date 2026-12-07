@@ -8,12 +8,12 @@ Browse and filter them at [sefism.com/fyp-ideas](https://www.sefism.com/fyp-idea
 
 - [Web](#web) (97)
 - [Mobile](#mobile) (48)
-- [AI & ML](#ai-ml) (63)
-- [Data & Analytics](#data-analytics) (54)
-- [IoT & Embedded](#iot-embedded) (41)
+- [AI & ML](#ai--ml) (63)
+- [Data & Analytics](#data--analytics) (54)
+- [IoT & Embedded](#iot--embedded) (41)
 - [Security](#security) (44)
-- [Cloud & DevOps](#cloud-devops) (47)
-- [Games & XR](#games-xr) (30)
+- [Cloud & DevOps](#cloud--devops) (47)
+- [Games & XR](#games--xr) (30)
 - [Other](#other) (48)
 
 ## Web
